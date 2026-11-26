@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kendellen's Kiosk</title>
+<meta name="description" content="Live football picks board and team-news wire.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700;800&family=IBM+Plex+Sans+Condensed:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: a trading terminal: scrolling ticker tape, a quote panel for the next pick, then an order book (queue) and a fills blotter (settled). Single dark world on purpose. */
+:root {
+  --pitch: #04070b;
+  --panel: #0a1018;
+  --line: #1c2733;
+  --chalk: #d6e2ee;
+  --dim: #66798c;
+  --floodlight: #ffb000;
+  --won: #00e676;
+  --lost: #ff4d5e;
+  --display: "JetBrains Mono", ui-monospace, monospace;
+  --body: "IBM Plex Sans Condensed", "Arial Narrow", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; }
+body {
+  background: var(--pitch);
+  background-image:
+    repeating-linear-gradient(0deg, rgba(255,255,255,0.025) 0 1px, transparent 1px 3px),
+    linear-gradient(rgba(28,39,51,0.35) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(28,39,51,0.35) 1px, transparent 1px);
+  background-size: auto, 32px 32px, 32px 32px;
+  color: var(--chalk);
+  font: 14px/1.4 var(--body);
+  display: flex; flex-direction: column;
+  overflow: hidden;
+}
+header {
+  display: flex; align-items: center; gap: 10px;
+  padding: 12px 16px 10px;
+  border-bottom: 1px solid var(--line);
+  app-region: drag; -webkit-app-region: drag;
+}
+header h1 { font: 800 15px/1 var(--display); letter-spacing: 0.14em; text-transform: uppercase; margin: 0; flex: 1; color: var(--floodlight); }
+header h1 small { color: var(--dim); font-weight: 500; letter-spacing: 0.06em; margin-left: 6px; }
+.clock { font: 500 12px var(--mono); color: var(--chalk); font-variant-numeric: tabular-nums; }
+
+/* ticker tape */
+.tape { overflow: hidden; border-bottom: 1px solid var(--line); background: #000; white-space: nowrap; font: 500 12.5px/30px var(--mono); }
+.tape-track { display: inline-flex; animation: tape 40s linear infinite; }
+.tape:hover .tape-track { animation-play-state: paused; }
+@keyframes tape { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+.tape-item { padding: 0 18px; border-right: 1px solid var(--line); display: inline-flex; gap: 8px; }
+.tape-item .sym { color: var(--chalk); font-weight: 700; }
+.tape-item .px { color: var(--floodlight); }
+.up { color: var(--won); } .down { color: var(--lost); } .flat { color: var(--dim); } .warn { color: var(--floodlight); }
+li.row.out { opacity: 0.55; }
+li.row.out .t b { text-decoration: line-through; text-decoration-color: var(--lost); }
+.price.out { color: var(--lost); text-shadow: none; }
+.price.drift { color: var(--floodlight); text-shadow: none; }
+.benched { margin-top: 8px; padding: 4px 8px; background: rgba(255,77,94,0.15); border: 1px solid var(--lost); color: var(--lost); font: 700 11px var(--mono); letter-spacing: 0.06em; }
+.xi-ok { margin-top: 8px; color: var(--won); font: 600 11px var(--mono); }
+.live { width: 8px; height: 8px; border-radius: 50%; background: var(--won); box-shadow: 0 0 0 0 rgba(74,222,128,0.6); animation: pulse 2s infinite; }
+.live.stale { background: var(--dim); animation: none; }
+@keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(74,222,128,0.6);} 70% { box-shadow: 0 0 0 9px rgba(74,222,128,0);} 100% { box-shadow: 0 0 0 0 rgba(74,222,128,0);} }
+header button, .btn {
+  app-region: no-drag; -webkit-app-region: no-drag;
+  background: transparent; color: var(--dim); border: 1px solid var(--line); border-radius: 6px;
+  font: 500 12px var(--body); padding: 4px 8px; cursor: pointer;
+}
+header button:hover, .btn:hover { color: var(--chalk); border-color: var(--dim); }
+button:focus-visible { outline: 2px solid var(--floodlight); outline-offset: 2px; }
+main { flex: 1; overflow-y: auto; padding: 14px 16px 18px; display: flex; flex-direction: column; gap: 16px; }
+
+.tally { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.tally div { background: var(--panel); border: 1px solid var(--line); border-radius: 2px; padding: 8px 10px; }
+.tally b { display: block; font: 700 22px/1 var(--mono); font-variant-numeric: tabular-nums; }
+.tally span { color: var(--dim); font: 500 10px var(--mono); text-transform: uppercase; letter-spacing: 0.1em; }
+
+.hero { position: relative; border: 1px solid var(--line); border-top: 2px solid var(--floodlight); border-radius: 2px; overflow: hidden; }
+.hero::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(180deg, transparent, rgba(255,176,0,0.06) 50%, transparent); height: 40%; animation: sweep 4s linear infinite; }
+@keyframes sweep { from { transform: translateY(-100%); } to { transform: translateY(260%); } }
+.hero-inner { background: var(--panel); padding: 12px 14px 10px; min-height: 168px; }
+.slide { animation: slideIn 0.45s steps(6, end); }
+@keyframes slideIn { from { opacity: 0; clip-path: inset(0 100% 0 0); } to { opacity: 1; clip-path: inset(0 0 0 0); } }
+.scout-tag { display: inline-block; font: 700 10.5px var(--mono); letter-spacing: 0.1em; text-transform: uppercase; padding: 2px 6px; border-radius: 1px; color: #000; }
+.sym-big { font: 800 13px var(--mono); color: var(--dim); margin-top: 10px; letter-spacing: 0.06em; }
+.hero .pick { font: 700 22px/1.15 var(--mono); margin: 2px 0 4px; text-wrap: balance; text-transform: uppercase; }
+.hero .fixture { color: var(--dim); font-family: var(--mono); font-size: 12px; }
+.hero-row { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; margin-top: 12px; }
+.price { font: 800 44px/1 var(--mono); color: var(--won); font-variant-numeric: tabular-nums; text-shadow: 0 0 18px rgba(0,230,118,0.35); }
+.price.tick { animation: tick 0.6s ease-out; }
+@keyframes tick { 0% { background: rgba(0,230,118,0.35); } 100% { background: transparent; } }
+.price small { font: 500 12px var(--body); color: var(--dim); display: block; text-align: right; }
+.countdown { font: 500 15px var(--mono); font-variant-numeric: tabular-nums; }
+.countdown.soon { color: var(--floodlight); }
+.countdown.live-now { color: var(--won); }
+.reason { color: var(--dim); font-size: 12.5px; margin-top: 10px; border-top: 1px dashed var(--line); padding-top: 8px; }
+.dots { display: flex; gap: 5px; justify-content: center; margin-top: 10px; }
+.dots i { width: 6px; height: 6px; border-radius: 50%; background: var(--line); }
+.dots i.on { background: var(--floodlight); }
+
+h2 { font: 700 11px/1 var(--mono); letter-spacing: 0.16em; text-transform: uppercase; color: var(--floodlight); margin: 0 0 6px; display: flex; justify-content: space-between; }
+h2 span { color: var(--dim); font-weight: 500; }
+ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0; border: 1px solid var(--line); }
+li.row {
+  display: grid; grid-template-columns: 3px 1fr auto; gap: 10px; align-items: center;
+  background: var(--panel); border-bottom: 1px solid var(--line); padding: 6px 10px 6px 0; overflow: hidden;
+}
+li.row:nth-child(even) { background: #070c12; }
+li.row:last-child { border-bottom: 0; }
+li.row:hover { background: #111a24; }
+li.row .t b { font-family: var(--mono); font-size: 12.5px; text-transform: uppercase; }
+li.row .stripe { align-self: stretch; }
+li.row .t { min-width: 0; }
+li.row .t b { display: block; font-weight: 600; overflow-wrap: anywhere; }
+li.row .t span { color: var(--dim); font-size: 12px; }
+li.row .r { text-align: right; font: 500 13px var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap; }
+li.row.new { animation: glow 2.4s ease-out 2; }
+@keyframes glow { 0% { box-shadow: 0 0 0 0 rgba(245,200,75,0.7);} 100% { box-shadow: 0 0 0 10px rgba(245,200,75,0);} }
+.res { font: 700 11px var(--mono); padding: 1px 5px; border-radius: 1px; }
+.res.won { background: var(--won); color: var(--pitch); }
+.res.lost { background: var(--lost); color: var(--pitch); }
+.res.void { background: var(--line); color: var(--chalk); }
+.empty { color: var(--dim); background: var(--panel); padding: 14px; text-align: center; font: 12px var(--mono); }
+header button, .btn { border-radius: 2px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.06em; font-size: 10.5px; }
+.badges { display: inline-flex; gap: 2px; flex: none; }
+.t-top { display: flex; align-items: center; gap: 8px; min-width: 0; }
+/* newswire */
+.wire { display: flex; flex-direction: column; gap: 10px; }
+.fx-group { border: 1px solid var(--line); background: var(--panel); }
+.fx-head { display: grid; grid-template-columns: 44px 1fr; gap: 10px; align-items: center; padding: 8px 10px; border-bottom: 1px solid var(--line); }
+.crest { width: 44px; height: 44px; border-radius: 2px; position: relative; overflow: hidden; display: grid; place-items: center; font: 800 11px var(--mono); color: #fff; text-shadow: 0 1px 2px rgba(0,0,0,0.8); letter-spacing: 0.04em; }
+.crest::after { content: ""; position: absolute; inset: 0; background: repeating-linear-gradient(0deg, rgba(0,0,0,0.12) 0 1px, transparent 1px 3px); }
+.crest span { position: relative; z-index: 1; }
+.fx-head b { font: 700 12.5px var(--mono); text-transform: uppercase; display: block; }
+.fx-head small { color: var(--dim); font: 11px var(--mono); }
+.story { padding: 8px 10px; border-bottom: 1px dashed var(--line); display: grid; grid-template-columns: 72px 1fr; gap: 10px; align-items: start; }
+.story-body { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.art svg { display: block; }
+blockquote.pull { margin: 2px 0 0; padding-left: 8px; border-left: 2px solid #7cc4ff; color: var(--chalk); font: italic 12px var(--body); }
+.story:last-child { border-bottom: 0; }
+.story .meta { display: flex; gap: 8px; align-items: center; font: 10.5px var(--mono); color: var(--dim); flex-wrap: wrap; }
+.story .kind { font: 700 9.5px var(--mono); letter-spacing: 0.08em; text-transform: uppercase; padding: 1px 5px; border: 1px solid currentColor; border-radius: 1px; }
+.kind.injury, .kind.lineup { color: var(--lost); }
+.kind.team-news, .kind.referee { color: var(--floodlight); }
+.kind.press, .kind.preview, .kind.other { color: #7cc4ff; }
+.story a.hl { color: var(--chalk); font-weight: 600; text-decoration: none; }
+.story a.hl:hover { text-decoration: underline; color: var(--floodlight); }
+.story p { margin: 0; color: var(--dim); font-size: 12.5px; }
+.story .affects { font: 600 10.5px var(--mono); color: var(--floodlight); }
+.watch { align-self: flex-start; font: 700 10.5px var(--mono); color: #000; background: var(--floodlight); padding: 3px 8px; border-radius: 1px; text-decoration: none; text-transform: uppercase; letter-spacing: 0.06em; }
+.watch:hover { filter: brightness(1.1); }
+.tape.news { border-top: 1px solid var(--line); border-bottom: 0; font-size: 12px; }
+.tape.news .tape-track { animation-duration: 90s; }
+.tape.news .tag { color: #000; background: var(--floodlight); font-weight: 800; padding: 0 6px; margin-right: 4px; }
+.status { color: var(--dim); font: 10.5px var(--mono); display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+.status .err { color: var(--lost); }
+.bar { display: flex; gap: 8px; flex-wrap: wrap; }
+canvas#fx { position: fixed; inset: 0; pointer-events: none; z-index: 5; }
+@media (prefers-reduced-motion: reduce) {
+  .hero::after, .live, .slide, li.row.new, .tape-track, .price.tick { animation: none !important; }
+}
+</style>
+</head>
+<body>
+<header>
+  <span class="live stale" id="liveDot" title="Data loaded"></span>
+  <h1>Kendellen's Kiosk<small>KEEPS</small></h1>
+  <span class="clock" id="clock">--:--:--</span>
+</header>
+<div class="tape" aria-label="Ticker of KEEPs"><div class="tape-track" id="tape"></div></div>
+<main>
+  <section class="tally" aria-label="Summary">
+    <div><b id="tUpcoming">0</b><span>Upcoming KEEPs</span></div>
+    <div><b id="tRecord">0–0</b><span>Settled W–L–V</span></div>
+    <div><b id="tPL">+0.00u</b><span>Profit / loss</span></div>
+  </section>
+  <section>
+    <h2>Quote · next up <span id="heroPos"></span></h2>
+    <div class="hero"><div class="hero-inner" id="hero"></div></div>
+  </section>
+  <section>
+    <h2>Order book <span>by kick-off</span></h2>
+    <ul id="queue"></ul>
+  </section>
+  <section>
+    <h2>Newswire <span id="wireTime"></span></h2>
+    <div class="wire" id="wire"></div>
+  </section>
+  <section>
+    <h2>Fills <span>settled KEEPs</span></h2>
+    <ul id="settled"></ul>
+  </section>
+  <div class="status"><span id="statusText">Loading picks…</span><span id="statusErr" class="err"></span></div>
+  <p class="status">For information and entertainment only. Not betting advice. Prices are Bet365 at the time of scouting and may have moved. 18+ · BeGambleAware.org</p>
+</main>
+<div class="tape news" aria-label="News ticker"><div class="tape-track" id="newsTape"></div></div>
+<script>
+const $ = (id) => document.getElementById(id);
+let news = { updatedAt: "", fixtures: [] };
+let lastLoaded = null;
+let upcoming = [], settled = [], heroIndex = 0;
+const ROTATE_MS = 7000;
+function parseKO(s) {
+  const m = /^(\d{4})-(\d{2})-(\d{2})[ T](\d{2}):(\d{2})/.exec(s || "");
+  if (!m) return null;
+  return new Date(+m[1], +m[2] - 1, +m[3], +m[4], +m[5]); // UK time; same clock as Ireland
+}
+const pickLabel = (p) => (p.who && p.who !== "Match" ? `${p.who} ` : "") + `${p.market} ${p.line}`.trim();
+
+// Ticker-style symbol, e.g. "STYLES.SHT O0.5"
+const MKT = [[/fouls won/i, "FWN"], [/foul/i, "FLS"], [/shots on target|sot/i, "SOT"], [/shot/i, "SHT"], [/booking/i, "BKP"], [/card/i, "CRD"], [/corner/i, "CRN"], [/pass/i, "PAS"], [/save/i, "SAV"], [/total points/i, "PTS"], [/xg/i, "XGA"], [/goal|score/i, "GLS"]];
+function symbol(p) {
+  const base = (p.who && p.who !== "Match" ? p.who : p.fixture).replace(/\(.*?\)/g, "").trim();
+  const words = base.split(/\s+/).filter(Boolean);
+  const name = (words.length > 1 && !/ v /i.test(base) ? words[words.length - 1] : words[0] || "MATCH").replace(/[^A-Za-z]/g, "").slice(0, 7).toUpperCase();
+  const code = (MKT.find(([re]) => re.test(p.market)) || [null, "MKT"])[1];
+  const ln = (p.line || "").replace(/over\s*/i, "O").replace(/under\s*/i, "U").replace(/\s+/g, "");
+  return `${name}.${code} ${ln}`.trim();
+}
+// Live Bet365 price against the price the scout recorded.
+function liveInfo(p) {
+  const odds = p.live?.odds;
+  if (!odds || !p.price) return null;
+  const diff = odds - p.price;
+  const dir = Math.abs(diff) < 0.005 ? "flat" : diff < 0 ? "short" : "drift";
+  const out = odds < MIN_ODDS ? `BELOW ${MIN_ODDS.toFixed(2)}` : odds > MAX_ODDS ? `ABOVE ${MAX_ODDS.toFixed(2)}` : "";
+  return { odds, dir, out, arrow: dir === "short" ? "▼" : dir === "drift" ? "▲" : "■", cls: out ? "down" : dir === "short" ? "up" : dir === "drift" ? "warn" : "flat" };
+}
+const shownPrice = (p) => liveInfo(p)?.odds ?? p.price;
+function changeOf(p) {
+  if (p.result === "won") return { text: `▲ +${(p.pl ?? (p.price ? p.price - 1 : 0)).toFixed(2)}`, cls: "up" };
+  if (p.result === "lost") return { text: `▼ ${(p.pl ?? -1).toFixed(2)}`, cls: "down" };
+  if (p.result === "void") return { text: "■ VOID", cls: "flat" };
+  if (p.xi === "benched") return { text: "✖ BENCHED", cls: "down" };
+  const li = liveInfo(p);
+  if (li && li.out) return { text: `${li.arrow} ${li.out}`, cls: "down" };
+  if (li && li.dir !== "flat") return { text: `${li.arrow} was ${p.price.toFixed(2)}`, cls: li.cls };
+  return { text: p.ko ? `KO ${p.ko.toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" })}` : "KO TBC", cls: "flat" };
+}
+function renderTape(items) {
+  const track = $("tape"); track.replaceChildren();
+  const list = items.length ? items : [];
+  if (!list.length) { track.append(el("span", "tape-item", "NO KEEPS ON THE BOARD · WAITING FOR THE NEXT SCOUT RUN")); return; }
+  for (let k = 0; k < 2; k++) for (const p of list) {
+    const it = el("span", "tape-item");
+    const ch = changeOf(p);
+    const b = badgePair(p, 16); b.style.alignSelf = "center";
+    const sp = shownPrice(p);
+    it.append(b, el("span", "sym", symbol(p)), el("span", "px", sp ? sp.toFixed(2) : "—"), el("span", ch.cls, ch.text));
+    it.style.boxShadow = `inset 0 -2px 0 ${p.scout.color}`;
+    track.append(it);
+  }
+  track.style.animationDuration = `${Math.max(20, list.length * 5)}s`;
+}
+setInterval(() => { $("clock").textContent = new Date().toLocaleTimeString("en-GB"); }, 1000);
+
+// ---------- newswire ----------
+const safeColor = (c, d) => (typeof c === "string" && /^#[0-9a-f]{6}$/i.test(c) ? c : d);
+const safeUrl = (u) => (typeof u === "string" && /^https:\/\//i.test(u) ? u : "");
+const initials = (n) => String(n || "?").replace(/\(.*?\)/g, "").split(/\s+/).filter((w) => w && !/^(fc|afc|cf|sc|the)$/i.test(w)).map((w) => w[0]).join("").slice(0, 3).toUpperCase();
+const KINDS = ["injury", "lineup", "team-news", "referee", "press", "preview"];
+
+// Fallback kit colours (primary, secondary) when the news file hasn't supplied them.
+const KITS = {
+  "arsenal": ["#ef0107", "#ffffff"], "aston villa": ["#670e36", "#95bfe5"], "bournemouth": ["#da291c", "#000000"],
+  "brentford": ["#e30613", "#ffffff"], "brighton": ["#0057b8", "#ffffff"], "burnley": ["#6c1d45", "#99d6ea"],
+  "chelsea": ["#034694", "#ffffff"], "crystal palace": ["#1b458f", "#c4122e"], "everton": ["#003399", "#ffffff"],
+  "fulham": ["#ffffff", "#000000"], "ipswich": ["#0044a9", "#ffffff"], "leeds": ["#ffffff", "#1d428a"],
+  "leicester": ["#003090", "#fdbe11"], "liverpool": ["#c8102e", "#00b2a9"], "man city": ["#6cabdd", "#1c2c5b"],
+  "manchester city": ["#6cabdd", "#1c2c5b"], "man utd": ["#da291c", "#fbe122"], "manchester united": ["#da291c", "#fbe122"],
+  "newcastle": ["#241f20", "#ffffff"], "nottingham forest": ["#dd0000", "#ffffff"], "southampton": ["#d71920", "#ffffff"],
+  "sunderland": ["#eb172b", "#ffffff"], "tottenham": ["#ffffff", "#132257"], "spurs": ["#ffffff", "#132257"],
+  "west ham": ["#7a263a", "#1bb1e7"], "wolves": ["#fdb913", "#231f20"], "coventry": ["#6cace4", "#ffffff"],
+  "west brom": ["#122f67", "#ffffff"], "wba": ["#122f67", "#ffffff"], "bolton": ["#ffffff", "#263c7e"],
+  "birmingham": ["#0000ff", "#ffffff"], "stoke": ["#e03a3e", "#ffffff"], "millwall": ["#001e5a", "#ffffff"],
+  "barcelona": ["#a50044", "#004d98"], "real madrid": ["#ffffff", "#febe10"], "atletico madrid": ["#cb3524", "#272e61"],
+  "atlético madrid": ["#cb3524", "#272e61"], "villarreal": ["#ffe667", "#005187"], "bayern": ["#dc052d", "#ffffff"],
+  "bayern munich": ["#dc052d", "#ffffff"], "psg": ["#004170", "#da291c"], "roma": ["#8e1f2f", "#f0bc42"],
+  "lille": ["#e01e13", "#20325f"], "slavia praha": ["#ffffff", "#e30613"], "sabah": ["#0b3d91", "#ffffff"],
+  "viking": ["#002f6c", "#ffffff"], "juventus": ["#000000", "#ffffff"], "inter": ["#0068a8", "#000000"],
+  "ac milan": ["#fb090b", "#000000"], "napoli": ["#12a0d7", "#ffffff"], "dortmund": ["#fde100", "#000000"],
+};
+function kitFor(name) {
+  const n = String(name || "").toLowerCase().replace(/\(.*?\)/g, "").replace(/\b(fc|afc|cf|sc|sk)\b/g, "").replace(/\s+/g, " ").trim();
+  if (KITS[n]) return KITS[n];
+  const key = Object.keys(KITS).filter((k) => n.includes(k)).sort((a, b) => b.length - a.length)[0];
+  return key ? KITS[key] : null;
+}
+function crest(team) {
+  const kit = kitFor(team?.name);
+  const c1 = safeColor(team?.color, kit?.[0] || "#334155"), c2 = safeColor(team?.color2, kit?.[1] || "#0f172a");
+  const d = el("div", "crest"); d.style.background = `linear-gradient(135deg, ${c1} 0 55%, ${c2} 55% 100%)`;
+  const lum = (h) => { const n = parseInt(h.slice(1), 16); return (0.299 * (n >> 16) + 0.587 * ((n >> 8) & 255) + 0.114 * (n & 255)) / 255; };
+  const label = el("span", null, initials(team?.name));
+  if (lum(c1) > 0.6) { label.style.color = "#000"; label.style.textShadow = "0 1px 1px rgba(255,255,255,0.6)"; }
+  d.append(label);
+  return d;
+}
+// ---------- story illustrations (drawn by the kiosk; no outside images) ----------
+const SVGNS = "http://www.w3.org/2000/svg";
+function svgEl(tag, attrs, text) {
+  const e = document.createElementNS(SVGNS, tag);
+  for (const [k, v] of Object.entries(attrs || {})) e.setAttribute(k, String(v));
+  if (text != null) e.textContent = text;
+  return e;
+}
+const POS = { GK: [8, 28], LB: [22, 10], LWB: [26, 8], CB: [20, 28], RB: [22, 46], RWB: [26, 48], DM: [32, 28], CDM: [32, 28], CM: [40, 28], LM: [42, 10], RM: [42, 46], AM: [50, 28], CAM: [50, 28], LW: [56, 10], RW: [56, 46], ST: [62, 28], CF: [62, 28], F: [62, 28], W: [56, 10] };
+function pitchBase(svg) {
+  svg.append(
+    svgEl("rect", { x: 1, y: 1, width: 70, height: 54, rx: 2, fill: "#0b2a1c", stroke: "#2e5c45" }),
+    svgEl("line", { x1: 36, y1: 1, x2: 36, y2: 55, stroke: "#2e5c45" }),
+    svgEl("circle", { cx: 36, cy: 28, r: 7, fill: "none", stroke: "#2e5c45" }),
+    svgEl("rect", { x: 1, y: 16, width: 10, height: 24, fill: "none", stroke: "#2e5c45" }),
+    svgEl("rect", { x: 61, y: 16, width: 10, height: 24, fill: "none", stroke: "#2e5c45" }),
+  );
+}
+function storyArt(s, f) {
+  const g = s.graphic && typeof s.graphic === "object" ? s.graphic : {};
+  const svg = svgEl("svg", { viewBox: "0 0 72 56", width: 72, height: 56, role: "img", "aria-hidden": "true" });
+  const kind = KINDS.includes(s.type) ? s.type : "other";
+  const team = g.team === "away" ? f.away : f.home;
+  const kit = safeColor(team?.color, (kitFor(team?.name) || ["#94a3b8"])[0]);
+  const kit2 = safeColor(team?.color2, (kitFor(team?.name) || [0, "#0f172a"])[1]);
+  if (kind === "injury" || (kind === "team-news" && g.position)) {
+    pitchBase(svg);
+    const pos = POS[String(g.position || "").toUpperCase()] || [36, 28];
+    const col = g.status === "doubtful" ? "#ffb000" : g.status === "fit" || g.status === "back" ? "#00e676" : "#ff4d5e";
+    svg.append(svgEl("circle", { cx: pos[0], cy: pos[1], r: 9, fill: col, opacity: 0.25 }, null));
+    const dot = svgEl("circle", { cx: pos[0], cy: pos[1], r: 4.5, fill: col, stroke: "#000", "stroke-width": 1 });
+    dot.append(svgEl("animate", { attributeName: "r", values: "4.5;6;4.5", dur: "1.6s", repeatCount: "indefinite" }));
+    svg.append(dot);
+    if (g.position) svg.append(svgEl("text", { x: 69, y: 52, "text-anchor": "end", fill: "#d6e2ee", "font-size": 8, "font-family": "monospace", "font-weight": 700 }, String(g.position).toUpperCase().slice(0, 3)));
+  } else if (kind === "lineup" || ((kind === "team-news" || kind === "preview") && g.formation)) {
+    pitchBase(svg);
+    const rows = String(g.formation || "4-4-2").split("-").map((n) => Math.min(6, Math.max(1, parseInt(n, 10) || 0))).slice(0, 5);
+    const pts = [[7, 28]];
+    rows.forEach((n, ri) => { const x = 16 + (ri + 1) * (50 / (rows.length + 0.6)); for (let k = 0; k < n; k++) pts.push([x, 6 + (44 / (n + 1)) * (k + 1)]); });
+    pts.forEach(([x, y]) => svg.append(svgEl("circle", { cx: x.toFixed(1), cy: y.toFixed(1), r: 3, fill: kit, stroke: kit2, "stroke-width": 1.2 })));
+    if (g.formation) svg.append(svgEl("text", { x: 69, y: 9, "text-anchor": "end", fill: "#ffb000", "font-size": 7.5, "font-family": "monospace", "font-weight": 700 }, String(g.formation).slice(0, 9)));
+  } else if (kind === "referee") {
+    svg.append(svgEl("rect", { x: 1, y: 1, width: 70, height: 54, rx: 2, fill: "#0a1018", stroke: "#1c2733" }));
+    const y = svgEl("rect", { x: 10, y: 10, width: 17, height: 24, rx: 2, fill: "#ffd400", transform: "rotate(-10 18 22)" });
+    const r = svgEl("rect", { x: 22, y: 12, width: 17, height: 24, rx: 2, fill: "#ff3b3b", transform: "rotate(8 30 24)" });
+    svg.append(y, r);
+    const cpg = Number(g.refCardsPerGame);
+    svg.append(svgEl("text", { x: 56, y: 28, "text-anchor": "middle", fill: "#d6e2ee", "font-size": 14, "font-family": "monospace", "font-weight": 800 }, isFinite(cpg) && cpg > 0 ? cpg.toFixed(1) : "?"));
+    svg.append(svgEl("text", { x: 56, y: 40, "text-anchor": "middle", fill: "#66798c", "font-size": 6.5, "font-family": "monospace" }, "CARDS/G"));
+    svg.append(svgEl("text", { x: 36, y: 51, "text-anchor": "middle", fill: "#66798c", "font-size": 6, "font-family": "monospace" }, String(g.referee || "").slice(0, 18).toUpperCase()));
+  } else if (kind === "press") {
+    svg.append(svgEl("rect", { x: 1, y: 1, width: 70, height: 54, rx: 2, fill: "#0a1018", stroke: "#1c2733" }));
+    svg.append(svgEl("rect", { x: 29, y: 8, width: 14, height: 22, rx: 7, fill: "#7cc4ff" }));
+    svg.append(svgEl("path", { d: "M23 24 a13 13 0 0 0 26 0", fill: "none", stroke: "#7cc4ff", "stroke-width": 2.5 }));
+    svg.append(svgEl("line", { x1: 36, y1: 37, x2: 36, y2: 46, stroke: "#7cc4ff", "stroke-width": 2.5 }));
+    svg.append(svgEl("line", { x1: 28, y1: 47, x2: 44, y2: 47, stroke: "#7cc4ff", "stroke-width": 2.5 }));
+    [0, 1, 2].forEach((i) => { const w = svgEl("path", { d: `M${52 + i * 5} ${14 - i} q4 9 0 18`, fill: "none", stroke: "#ffb000", "stroke-width": 1.4, opacity: 0.8 });
+      w.append(svgEl("animate", { attributeName: "opacity", values: "0.1;0.9;0.1", dur: "1.5s", begin: `${i * 0.25}s`, repeatCount: "indefinite" })); svg.append(w); });
+  } else if (kind === "preview" && Array.isArray(g.probs) && g.probs.length === 3 && g.probs.every((n) => isFinite(Number(n)))) {
+    svg.append(svgEl("rect", { x: 1, y: 1, width: 70, height: 54, rx: 2, fill: "#0a1018", stroke: "#1c2733" }));
+    const p = g.probs.map(Number), tot = p.reduce((a, b) => a + b, 0) || 1;
+    const away = f.away;
+    const cols = [kit === safeColor(f.home?.color, "") ? kit : safeColor(f.home?.color, (kitFor(f.home?.name) || ["#94a3b8"])[0]), "#66798c", safeColor(away?.color, (kitFor(away?.name) || ["#cbd5e1"])[0])];
+    let x = 6;
+    ["H", "D", "A"].forEach((lab, i) => {
+      const w = Math.max(2, (p[i] / tot) * 60);
+      const bar = svgEl("rect", { x: x.toFixed(1), y: 14, width: 0, height: 14, fill: cols[i], stroke: "#000", "stroke-width": 0.5 });
+      bar.append(svgEl("animate", { attributeName: "width", from: 0, to: w.toFixed(1), dur: "0.9s", fill: "freeze" }));
+      svg.append(bar);
+      svg.append(svgEl("text", { x: (x + w / 2).toFixed(1), y: 40, "text-anchor": "middle", fill: "#d6e2ee", "font-size": 8, "font-family": "monospace", "font-weight": 700 }, `${Math.round(p[i])}`));
+      svg.append(svgEl("text", { x: (x + w / 2).toFixed(1), y: 50, "text-anchor": "middle", fill: "#66798c", "font-size": 6, "font-family": "monospace" }, lab));
+      x += w;
+    });
+  } else {
+    // generic wire icon: ticker lines
+    svg.append(svgEl("rect", { x: 1, y: 1, width: 70, height: 54, rx: 2, fill: "#0a1018", stroke: "#1c2733" }));
+    [12, 22, 32, 42].forEach((y, i) => svg.append(svgEl("rect", { x: 8, y, width: [56, 44, 50, 30][i], height: 4, rx: 1, fill: i === 0 ? "#ffb000" : "#1c2733" })));
+  }
+  const wrap = el("div", "art"); wrap.append(svg);
+  return wrap;
+}
+
+function parseNews(src) {
+  // The connector may hand back the file as text, as {content:[{text}]}, or already parsed as an object.
+  const pick = (o) => (o && typeof o === "object" && Array.isArray(o.fixtures) ? o : null);
+  if (pick(src)) return src;
+  if (src && typeof src === "object") { for (const k of ["data", "result", "json", "value"]) if (pick(src[k])) return src[k]; }
+  const txt = typeof src === "string" ? src : textFromPayload(src);
+  const i = txt.indexOf("{"), j = txt.lastIndexOf("}");
+  if (i < 0 || j <= i) return null;
+  try { return pick(JSON.parse(txt.slice(i, j + 1))); } catch { return null; }
+}
+function renderNews() {
+  const wire = $("wire"); wire.replaceChildren();
+  const tape = $("newsTape"); tape.replaceChildren();
+  const t = news.updatedAt ? new Date(news.updatedAt) : null;
+  $("wireTime").textContent = t && !isNaN(t) ? `as of ${t.toLocaleString("en-GB", { weekday: "short", hour: "2-digit", minute: "2-digit" })}` : "";
+  const fixtures = (news.fixtures || []).filter((f) => Array.isArray(f?.stories) && f.stories.length);
+  if (!fixtures.length) {
+    wire.append(el("div", "empty", "No news yet. The morning news run fills this in for every fixture with an upcoming KEEP."));
+    tape.append(el("span", "tape-item", "NEWSWIRE · WAITING FOR THE NEXT NEWS RUN"));
+    return;
+  }
+  const tapeItems = [];
+  for (const f of fixtures.slice(0, 15)) {
+    const g = el("div", "fx-group");
+    const head = el("div", "fx-head");
+    const crests = el("div"); crests.style.display = "flex"; crests.style.gap = "2px";
+    const home = crest(f.home), away = crest(f.away);
+    home.style.width = away.style.width = "21px"; home.style.fontSize = away.style.fontSize = "8px";
+    crests.append(home, away);
+    const title = el("div");
+    title.append(el("b", null, f.fixture || `${f.home?.name || ""} v ${f.away?.name || ""}`), el("small", null, [f.competition, f.kickoff].filter(Boolean).join(" · ")));
+    head.append(crests, title);
+    g.append(head);
+    for (const s of f.stories.slice(0, 5)) {
+      const st = el("div", "story");
+      st.append(storyArt(s, f));
+      const body = el("div", "story-body");
+      st.append(body);
+      const meta = el("div", "meta");
+      const kind = KINDS.includes(s.type) ? s.type : "other";
+      meta.append(el("span", `kind ${kind}`, kind.replace("-", " ")));
+      if (s.source) meta.append(el("span", null, s.source));
+      if (s.publishedAt) meta.append(el("span", null, s.publishedAt));
+      body.append(meta);
+      const url = safeUrl(s.url);
+      const hl = el(url ? "a" : "span", "hl", s.headline || "Untitled");
+      if (url) { hl.href = url; hl.target = "_blank"; hl.rel = "noopener noreferrer"; }
+      body.append(hl);
+      if (s.summary) body.append(el("p", null, s.summary));
+      if (s.type === "press" && s.graphic && typeof s.graphic.quote === "string" && s.graphic.quote) body.append(el("blockquote", "pull", s.graphic.quote.slice(0, 160)));
+      if (Array.isArray(s.affects) && s.affects.length) body.append(el("div", "affects", `▸ Affects: ${s.affects.slice(0, 4).join(" · ")}`));
+      const vid = safeUrl(s.video);
+      if (vid) { const a = el("a", "watch", "▶ Watch"); a.href = vid; a.target = "_blank"; a.rel = "noopener noreferrer"; body.append(a); }
+      g.append(st);
+      tapeItems.push({ fx: f.fixture || "", hl: s.headline || "", kind });
+    }
+    wire.append(g);
+  }
+  for (let k = 0; k < 2; k++) for (const it of tapeItems) {
+    const span = el("span", "tape-item");
+    span.append(el("span", "tag", it.kind.toUpperCase()), el("span", "sym", it.fx), el("span", null, it.hl));
+    tape.append(span);
+  }
+  tape.style.animationDuration = `${Math.max(40, tapeItems.length * 9)}s`;
+  if (lastLoaded) render(); // repaint pick badges with the latest team colours
+}
+renderNews();
+
+// ---------- render ----------
+function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+
+function countdown(ko) {
+  if (!ko) return { text: "Kick-off TBC", cls: "" };
+  const ms = ko - Date.now();
+  if (ms <= 0) return { text: ms > -2 * 3600e3 ? "IN PLAY" : "Awaiting result", cls: "live-now" };
+  const h = Math.floor(ms / 3600e3), m = Math.floor((ms % 3600e3) / 60e3), s = Math.floor((ms % 60e3) / 1e3);
+  const d = Math.floor(h / 24);
+  const text = d >= 1 ? `${d}d ${h % 24}h ${String(m).padStart(2, "0")}m` : `${String(h).padStart(2, "0")}:${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+  return { text: `KO in ${text}`, cls: ms < 3600e3 ? "soon" : "" };
+}
+const fmtKO = (p) => p.ko ? p.ko.toLocaleString("en-GB", { weekday: "short", hour: "2-digit", minute: "2-digit" }) : p.koText;
+
+function renderHero() {
+  const box = $("hero");
+  box.replaceChildren();
+  if (!upcoming.length) {
+    box.append(el("div", "empty", lastLoaded ? "No upcoming KEEPs right now. New ones appear here as soon as a scout run adds them." : "Loading picks from your scout folders…"));
+    return;
+  }
+  const p = upcoming[heroIndex % upcoming.length];
+  const wrap = el("div", "slide");
+  const tag = el("span", "scout-tag", p.scout.name); tag.style.background = p.scout.color;
+  const symRow = el("div", "t-top"); symRow.style.marginTop = "10px";
+  symRow.append(badgePair(p, 26), el("div", "sym-big", symbol(p)));
+  symRow.lastChild.style.marginTop = "0";
+  wrap.append(tag, symRow, el("div", "pick", pickLabel(p)), el("div", "fixture", `${p.fixture} · ${fmtKO(p)}`));
+  $("heroPos").textContent = `${(heroIndex % upcoming.length) + 1}/${Math.min(upcoming.length, 12)}`;
+  const row = el("div", "hero-row");
+  const cd = countdown(p.ko);
+  const cdEl = el("div", `countdown ${cd.cls}`, cd.text); cdEl.id = "heroCD";
+  const li = liveInfo(p);
+  const sp = shownPrice(p);
+  const price = el("div", "price tick" + (li?.out ? " out" : li?.dir === "drift" ? " drift" : ""), sp ? sp.toFixed(2) : "—");
+  const ago = p.live?.at ? Math.max(0, Math.round((Date.now() - new Date(p.live.at)) / 60000)) : null;
+  price.append(el("small", null, li
+    ? `${li.out ? li.out + " · " : ""}${li.arrow} was ${p.price.toFixed(2)} · live ${ago}m ago`
+    : `Bet365${p.stake ? ` · ${p.stake}u` : ""} · as scouted`));
+  row.append(cdEl, price);
+  wrap.append(row);
+  if (p.xi === "benched") wrap.append(el("div", "benched", "✖ BENCHED: not in the confirmed starting XI"));
+  else if (p.xi === "starting") wrap.append(el("div", "xi-ok", "✓ In the confirmed starting XI"));
+  if (p.reason) wrap.append(el("div", "reason", p.reason));
+  const dots = el("div", "dots");
+  upcoming.slice(0, 12).forEach((_, i) => dots.append(el("i", i === heroIndex % upcoming.length ? "on" : "")));
+  wrap.append(dots);
+  box.append(wrap);
+}
+
+// Kit-colour badges for a pick's fixture, using team colours from the news file.
+const norm = (s) => String(s || "").toLowerCase().replace(/\(.*?\)/g, "").replace(/[^a-z ]/g, " ").replace(/\b(fc|afc|cf|sc|sk|the|city|united)\b/g, " ").replace(/\s+/g, " ").trim();
+function newsFixtureFor(p) {
+  const pf = norm(p.fixture);
+  if (!pf) return null;
+  return (news.fixtures || []).find((f) => {
+    const nf = norm(f.fixture);
+    if (nf && (nf === pf || nf.includes(pf) || pf.includes(nf))) return true;
+    const h = norm(f.home?.name), a = norm(f.away?.name);
+    return h && a && pf.includes(h.split(" ")[0]) && pf.includes(a.split(" ")[0]);
+  }) || null;
+}
+function badgePair(p, size = 18) {
+  const f = newsFixtureFor(p);
+  const [hn, an] = String(p.fixture || "").split(/\s+v\s+/i);
+  const home = f?.home || { name: hn }, away = f?.away || { name: an };
+  const wrap = el("div", "badges");
+  for (const t of [home, away]) {
+    const c = crest(t); c.style.width = c.style.height = `${size}px`; c.style.fontSize = `${Math.round(size * 0.38)}px`;
+    wrap.append(c);
+  }
+  return wrap;
+}
+
+function rowFor(p, right, isNew) {
+  const li = el("li", "row" + (isNew ? " new" : ""));
+  const stripe = el("span", "stripe"); stripe.style.background = p.scout.color;
+  const t = el("div", "t");
+  const top = el("div", "t-top");
+  top.append(badgePair(p), el("b", null, pickLabel(p)));
+  t.append(top, el("span", null, `${p.scout.name} · ${p.fixture} · ${fmtKO(p)}`));
+  li.append(stripe, t, right);
+  return li;
+}
+
+let newIds = new Set();
+// ---------- public page: no live prices, no stakes or P/L ----------
+function liveInfo() { return null; }
+function changeOf(p) {
+  if (p.result === "won") return { text: `▲ +${(p.pl ?? 0).toFixed(2)}`, cls: "up" };
+  if (p.result === "lost") return { text: `▼ ${(p.pl ?? 0).toFixed(2)}`, cls: "down" };
+  if (p.result === "void") return { text: "■ VOID", cls: "flat" };
+  return { text: p.ko ? `KO ${p.ko.toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" })}` : "KO TBC", cls: "flat" };
+}
+function toPick(r) {
+  return {
+    id: [r.fixture, r.who, r.market, r.line, r.kickoff].join("|"),
+    scout: { name: r.scout || "Scout", color: safeColor(r.color, "#94a3b8") },
+    ko: parseKO(r.kickoff), koText: r.kickoff || "",
+    fixture: r.fixture || "", who: r.who || "", market: r.market || "", line: r.line || "",
+    price: typeof r.price === "number" ? r.price : null,
+    result: ["won", "lost", "void"].includes(r.result) ? r.result : "",
+    stake: r.stake || "", pl: typeof r.pl === "number" ? r.pl : null, reason: r.reason || "",
+  };
+}
+function render() {
+  const now = Date.now();
+  $("tUpcoming").textContent = String(upcoming.length);
+  const w = settled.filter((p) => p.result === "won").length, l = settled.filter((p) => p.result === "lost").length;
+  $("tRecord").textContent = `${w}–${l}`;
+  const pl = settled.reduce((s, p) => s + (p.pl ?? 0), 0);
+  const plEl = $("tPL"); plEl.textContent = `${pl >= 0 ? "+" : ""}${pl.toFixed(2)}u`; plEl.style.color = pl > 0 ? "var(--won)" : pl < 0 ? "var(--lost)" : "";
+  $("tRecord").textContent = `${w}–${l}` + (settled.some((p) => p.result === "void") ? `–${settled.filter((p) => p.result === "void").length}` : "");
+  renderHero();
+  renderTape([...upcoming, ...settled.slice(0, 10)]);
+  const q = $("queue"); q.replaceChildren();
+  if (!upcoming.length) q.append(el("li", "empty", "Nothing queued."));
+  upcoming.slice(0, 30).forEach((p) => {
+    const r = el("div", "r"), ch = changeOf(p);
+    r.append(el("span", "up", p.price ? p.price.toFixed(2) : "—"), el("br"), el("span", ch.cls, ch.text));
+    q.append(rowFor(p, r, false));
+  });
+  const st = $("settled"); st.replaceChildren();
+  if (!settled.length) st.append(el("li", "empty", "No settled KEEPs yet."));
+  settled.slice(0, 15).forEach((p) => {
+    const r = el("div", "r");
+    r.append(el("span", `res ${p.result}`, p.result.toUpperCase()));
+    if (p.pl != null) r.append(document.createTextNode(` ${p.pl >= 0 ? "+" : ""}${p.pl.toFixed(2)}u`));
+    st.append(rowFor(p, r, false));
+  });
+}
+async function load() {
+  try {
+    const res = await fetch(`data.json?t=${Date.now()}`, { cache: "no-store" });
+    if (!res.ok) throw new Error(res.status);
+    const d = await res.json();
+    const all = (Array.isArray(d.picks) ? d.picks : []).map(toPick);
+    const now = Date.now();
+    upcoming = all.filter((p) => !p.result && (!p.ko || p.ko - now > -2 * 3600e3)).sort((a, b) => (a.ko ?? Infinity) - (b.ko ?? Infinity));
+    settled = all.filter((p) => p.result).sort((a, b) => (b.ko ?? 0) - (a.ko ?? 0));
+    if (d.news && Array.isArray(d.news.fixtures)) news = d.news;
+    lastLoaded = d.updatedAt ? new Date(d.updatedAt) : new Date();
+    renderNews();
+    render();
+    $("statusText").textContent = `Last updated ${lastLoaded.toLocaleString("en-GB", { weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" })}`;
+    $("statusErr").textContent = "";
+    $("liveDot").classList.remove("stale");
+  } catch (e) {
+    $("statusErr").textContent = "Couldn't load the latest picks. Try refreshing the page.";
+    renderHero();
+  }
+}
+setInterval(() => { if (upcoming.length > 1) { heroIndex = (heroIndex + 1) % Math.min(upcoming.length, 12); renderHero(); } }, ROTATE_MS);
+setInterval(() => {
+  const p = upcoming[heroIndex % (upcoming.length || 1)]; const e = $("heroCD");
+  if (p && e) { const cd = countdown(p.ko); e.textContent = cd.text; e.className = `countdown ${cd.cls}`; }
+}, 1000);
+setInterval(load, 5 * 60 * 1000);
+load();
+</script>
+</body>
+</html>
