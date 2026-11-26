@@ -1,0 +1,42 @@
+name: Update kiosk data
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"   # every 30 minutes (GitHub can run it a few minutes late)
+  workflow_dispatch:          # adds a "Run workflow" button for a manual refresh
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-kiosk
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build data.json from OneDrive
+        env:
+          CF_URL: ${{ secrets.CF_URL }}
+          MD_URL: ${{ secrets.MD_URL }}
+          EARLY_URL: ${{ secrets.EARLY_URL }}
+          EPL_URL: ${{ secrets.EPL_URL }}
+          RUGBY_URL: ${{ secrets.RUGBY_URL }}
+          NEWS_URL: ${{ secrets.NEWS_URL }}
+        run: python scripts/build_data.py
+      - name: Save it to the site
+        run: |
+          git config user.name "kiosk-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data.json
+          if git diff --cached --quiet; then
+            echo "Nothing new."
+          else
+            git commit -m "Update kiosk data"
+            git push
+          fi
