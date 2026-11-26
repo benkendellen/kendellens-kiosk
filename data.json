@@ -1,0 +1,714 @@
+{
+ "updatedAt": "2026-11-26T15:50:33Z",
+ "picks": [
+  {
+   "scout": "Cards & Fouls",
+   "color": "#f5c84b",
+   "fixture": "SK Slavia Praha v Villarreal",
+   "kickoff": "2026-11-25 17:45",
+   "who": "Match",
+   "market": "Total cards",
+   "line": "Under 4.5",
+   "price": 1.67,
+   "result": "lost",
+   "reason": ""
+  },
+  {
+   "scout": "Cards & Fouls",
+   "color": "#f5c84b",
+   "fixture": "TSG Hoffenheim v SK Sturm Graz",
+   "kickoff": "2026-11-26 20:00",
+   "who": "TSG Hoffenheim",
+   "market": "Team cards",
+   "line": "Over 1.5",
+   "price": 2.0,
+   "result": "",
+   "reason": "8/10 of last 10 with 2+ cards; Sturm's opponents 9/10. Referee Godinho averages 5.43 cards a game."
+  },
+  {
+   "scout": "Cards & Fouls",
+   "color": "#f5c84b",
+   "fixture": "Venezia v Bologna",
+   "kickoff": "2026-11-27 19:45",
+   "who": "Kike Pérez (Venezia)",
+   "market": "Player fouls",
+   "line": "Over 1.5",
+   "price": 1.62,
+   "result": "",
+   "reason": "8/10 in his last 10; Bologna's opponents commit 14.67 fouls a game away."
+  },
+  {
+   "scout": "Matchday",
+   "color": "#60a5fa",
+   "fixture": "Bolton v West Brom",
+   "kickoff": "2026-11-25 19:45",
+   "who": "Callum Styles (WBA)",
+   "market": "Player shots",
+   "line": "Over 0.5",
+   "price": 1.4,
+   "result": "lost",
+   "reason": ""
+  },
+  {
+   "scout": "Matchday",
+   "color": "#60a5fa",
+   "fixture": "Burnley v Birmingham",
+   "kickoff": "2026-11-25 19:45",
+   "who": "Ethan Laird (Birmingham)",
+   "market": "Player shots",
+   "line": "Over 0.5",
+   "price": 1.44,
+   "result": "void",
+   "reason": ""
+  },
+  {
+   "scout": "Matchday",
+   "color": "#60a5fa",
+   "fixture": "Bolton v West Brom",
+   "kickoff": "2026-11-25 19:45",
+   "who": "Sam Dalby (Bolton)",
+   "market": "Player shots on target",
+   "line": "Over 0.5",
+   "price": 1.67,
+   "result": "void",
+   "reason": ""
+  },
+  {
+   "scout": "Matchday",
+   "color": "#60a5fa",
+   "fixture": "Atlético Madrid v Viking FK",
+   "kickoff": "2026-11-25 20:00",
+   "who": "Peter Christiansen (Viking)",
+   "market": "Player shots",
+   "line": "Over 1.5",
+   "price": 1.73,
+   "result": "void",
+   "reason": ""
+  },
+  {
+   "scout": "Matchday",
+   "color": "#60a5fa",
+   "fixture": "Sabah FK v Barcelona",
+   "kickoff": "2026-11-25 17:45",
+   "who": "Sabah FK",
+   "market": "Team shots",
+   "line": "Over 6.5",
+   "price": 1.83,
+   "result": "won",
+   "reason": ""
+  },
+  {
+   "scout": "Matchday",
+   "color": "#60a5fa",
+   "fixture": "Viktoria Plzeň v Benfica",
+   "kickoff": "2026-11-26 17:45",
+   "who": "Viktoria Plzeň",
+   "market": "Team goals",
+   "line": "Over 0.5",
+   "price": 1.44,
+   "result": "",
+   "reason": "Scored in all of their last 10; Benfica concede in 70% of their last 10."
+  },
+  {
+   "scout": "Matchday",
+   "color": "#60a5fa",
+   "fixture": "Hearts v Monaco",
+   "kickoff": "2026-11-26 17:45",
+   "who": "Heart of Midlothian",
+   "market": "Team goals",
+   "line": "Over 0.5",
+   "price": 1.44,
+   "result": "",
+   "reason": "Monaco concede in 80% of their last 10 and are without keeper Köhn and Salisu."
+  },
+  {
+   "scout": "Matchday",
+   "color": "#60a5fa",
+   "fixture": "Union SG v Lech Poznań",
+   "kickoff": "2026-11-26 17:45",
+   "who": "Massire Sylla (Union SG)",
+   "market": "Player shots",
+   "line": "Over 0.5",
+   "price": 1.4,
+   "result": "",
+   "reason": "Lech allow 17 shots a game away. Risk: he didn't start the last game."
+  },
+  {
+   "scout": "Matchday",
+   "color": "#60a5fa",
+   "fixture": "Sunderland v Jagiellonia Białystok",
+   "kickoff": "2026-11-26 20:00",
+   "who": "Guilherme Montoia (Jagiellonia)",
+   "market": "Player fouls won",
+   "line": "Over 0.5",
+   "price": 1.57,
+   "result": "",
+   "reason": "10/10 in his last 10, averaging 1.5."
+  },
+  {
+   "scout": "Matchday",
+   "color": "#60a5fa",
+   "fixture": "Ferencváros v Celje",
+   "kickoff": "2026-11-26 20:00",
+   "who": "Benjamin Verbic (Celje)",
+   "market": "Player shots",
+   "line": "Over 0.5",
+   "price": 1.44,
+   "result": "",
+   "reason": "10/10 in his last 10, averaging 1.9 shots."
+  },
+  {
+   "scout": "Matchday",
+   "color": "#60a5fa",
+   "fixture": "Lyon v Lillestrøm",
+   "kickoff": "2026-11-26 20:00",
+   "who": "Lillestrøm SK",
+   "market": "Team corners",
+   "line": "Over 2.5",
+   "price": 1.83,
+   "result": "",
+   "reason": "9/10 in their last 10; Lyon concede 3+ corners in 90% of their last 10."
+  },
+  {
+   "scout": "Matchday",
+   "color": "#60a5fa",
+   "fixture": "Sunderland v Jagiellonia Białystok",
+   "kickoff": "2026-11-26 20:00",
+   "who": "Jagiellonia Białystok",
+   "market": "Team corners",
+   "line": "Over 2.5",
+   "price": 1.67,
+   "result": "",
+   "reason": "Sunderland concede 3+ corners in 80% of their last 10."
+  },
+  {
+   "scout": "Matchday",
+   "color": "#60a5fa",
+   "fixture": "Juventus v Omonia Nicosia",
+   "kickoff": "2026-11-26 20:00",
+   "who": "Panagiotis Andreou (Omonia)",
+   "market": "Player shots",
+   "line": "Over 0.5",
+   "price": 1.5,
+   "result": "",
+   "reason": "9/10 in his last 10. Risk: away at Juventus."
+  },
+  {
+   "scout": "EPL Shots",
+   "color": "#34d399",
+   "fixture": "Leeds v Coventry",
+   "kickoff": "2026-11-28 15:00",
+   "who": "Leeds",
+   "market": "Team shots",
+   "line": "Under 17.5",
+   "price": 2.0,
+   "result": "",
+   "reason": "Under the line in 13 of their last 14 Premier League games, averaging 12.4."
+  },
+  {
+   "scout": "EPL Shots",
+   "color": "#34d399",
+   "fixture": "Leeds v Coventry",
+   "kickoff": "2026-11-28 15:00",
+   "who": "Leeds",
+   "market": "Team shots on target",
+   "line": "Under 6.5",
+   "price": 1.67,
+   "result": "",
+   "reason": "13/14 in the Premier League and 9/10 in their last 10."
+  },
+  {
+   "scout": "EPL Shots",
+   "color": "#34d399",
+   "fixture": "Fulham v Bournemouth",
+   "kickoff": "2026-11-29 14:05",
+   "who": "Evanilson (Bournemouth)",
+   "market": "Player shots on target",
+   "line": "Over 0.5",
+   "price": 1.73,
+   "result": "",
+   "reason": "10/10 recently. Risk: started only 3 of his last 5."
+  },
+  {
+   "scout": "EPL Shots",
+   "color": "#34d399",
+   "fixture": "Fulham v Bournemouth",
+   "kickoff": "2026-11-29 14:05",
+   "who": "Evanilson (Bournemouth)",
+   "market": "Player shots",
+   "line": "Over 1.5",
+   "price": 1.44,
+   "result": "",
+   "reason": "9/10 in his last 10; Fulham allow 14.2 shots a game at home."
+  },
+  {
+   "scout": "EPL Shots",
+   "color": "#34d399",
+   "fixture": "Arsenal v Man City",
+   "kickoff": "2026-11-29 16:30",
+   "who": "Man City",
+   "market": "Team shots",
+   "line": "Over 10.5",
+   "price": 1.8,
+   "result": "",
+   "reason": "10/10 in their last 10; Arsenal missing Zubimendi and Saka. Risk: both played in Europe this week."
+  }
+ ],
+ "news": {
+  "updatedAt": "2026-11-26T15:50:33Z",
+  "fixtures": [
+   {
+    "fixture": "Sunderland v Jagiellonia Białystok",
+    "competition": "Europa League",
+    "kickoff": "2026-11-26 20:00",
+    "home": {
+     "name": "Sunderland",
+     "color": "#eb172b",
+     "color2": "#ffffff"
+    },
+    "away": {
+     "name": "Jagiellonia Białystok",
+     "color": "#f6d200",
+     "color2": "#c8102e"
+    },
+    "stories": [
+     {
+      "headline": "Jagiellonia rotation likely with a league game two days later",
+      "summary": "Starting11 flags a tight turnaround: Jagiellonia play in the Ekstraklasa just two days after this tie, so changes to their XI are likely.",
+      "source": "Starting11",
+      "url": "https://starting11.com/fixtures/sunderland-vs-jagiellonia",
+      "publishedAt": "",
+      "type": "team-news",
+      "affects": [
+       "Guilherme Montóia fouls won o0.5",
+       "Jagiellonia corners o2.5"
+      ],
+      "video": "",
+      "graphic": {
+       "team": "away",
+       "position": "LB",
+       "status": "doubtful"
+      }
+     },
+     {
+      "headline": "Mixed recent form for both sides",
+      "summary": "Statz.ai lists Sunderland's last five as D W L L W and Jagiellonia's as L W W L W, with both losing their last European outing on 5 November.",
+      "source": "Statz.ai",
+      "url": "https://statz.ai/h2h/19873828",
+      "publishedAt": "15 Nov",
+      "type": "preview",
+      "affects": [],
+      "video": ""
+     }
+    ]
+   },
+   {
+    "fixture": "TSG Hoffenheim v SK Sturm Graz",
+    "competition": "Europa League",
+    "kickoff": "2026-11-26 20:00",
+    "home": {
+     "name": "Hoffenheim",
+     "color": "#1961b5",
+     "color2": "#ffffff"
+    },
+    "away": {
+     "name": "Sturm Graz",
+     "color": "#000000",
+     "color2": "#ffffff"
+    },
+    "stories": [
+     {
+      "headline": "No injuries or suspensions reported for either side",
+      "summary": "Starting11 reports no absences for Hoffenheim or Sturm Graz ahead of the tie, so both should be close to full strength.",
+      "source": "Starting11",
+      "url": "https://starting11.com/fixtures/1899-hoffenheim-vs-sturm-graz",
+      "publishedAt": "",
+      "type": "team-news",
+      "affects": [
+       "Hoffenheim cards o1.5"
+      ],
+      "video": ""
+     },
+     {
+      "headline": "Hoffenheim won 3-0 against Lyon in this competition",
+      "summary": "Form tables show Hoffenheim beat Lyon 3-0 in the Europa League and Leverkusen 3-0 in the Bundesliga in October, before a 1-1 draw at Crystal Palace. As home favourites they may have most of the ball.",
+      "source": "Foot Africa",
+      "url": "https://foot-africa.com/en/match/hoffenheim-vs-sturm-graz/",
+      "publishedAt": "",
+      "type": "preview",
+      "affects": [
+       "Hoffenheim cards o1.5"
+      ],
+      "video": ""
+     }
+    ]
+   },
+   {
+    "fixture": "Lyon v Lillestrøm",
+    "competition": "Europa League",
+    "kickoff": "2026-11-26 20:00",
+    "home": {
+     "name": "Lyon",
+     "color": "#ffffff",
+     "color2": "#1d3c8f"
+    },
+    "away": {
+     "name": "Lillestrøm",
+     "color": "#ffd200",
+     "color2": "#000000"
+    },
+    "stories": [
+     {
+      "headline": "Lillestrøm unbeaten in six of their last seven",
+      "summary": "RatingBet's trends show Lillestrøm unbeaten in 6 of their last 7, while Lyon average 4.7 corners and 1.4 cards a game over their last 10.",
+      "source": "RatingBet",
+      "url": "https://ratingbet.com/football/match/lillestroem-vs-lyon/",
+      "publishedAt": "",
+      "type": "preview",
+      "affects": [
+       "Lillestrøm corners o2.5"
+      ],
+      "video": ""
+     },
+     {
+      "headline": "Lyon carrying seven absentees",
+      "summary": "Starting11's injuries and suspensions list shows seven players out or doubtful, in line with the absences the Matchday run picked up for Lyon.",
+      "source": "Starting11",
+      "url": "https://starting11.com/es/fixtures/lyon-vs-lillestrom",
+      "publishedAt": "",
+      "type": "team-news",
+      "affects": [
+       "Lillestrøm corners o2.5"
+      ],
+      "video": "",
+      "graphic": {
+       "team": "home",
+       "formation": "4-3-3"
+      }
+     }
+    ]
+   },
+   {
+    "fixture": "Leeds United v Coventry City",
+    "competition": "Premier League",
+    "kickoff": "2026-11-28 15:00",
+    "home": {
+     "name": "Leeds United",
+     "color": "#FFFFFF",
+     "color2": "#1D428A"
+    },
+    "away": {
+     "name": "Coventry City",
+     "color": "#59CBE8",
+     "color2": "#FFFFFF"
+    },
+    "stories": [
+     {
+      "headline": "Bookmakers make Leeds clear favourites at Elland Road",
+      "summary": "Average UK prices have Leeds around 1.46 to win, with Coventry out at about 6.5; the draw is roughly 4.5.",
+      "source": "StatsHub (bookmaker average)",
+      "url": "https://www.statshub.com/fixture/leeds-united-vs-coventry-city-mvapu8/535952",
+      "publishedAt": "26 Nov 07:45",
+      "type": "preview",
+      "affects": [],
+      "video": "",
+      "graphic": {
+       "probs": [
+        64.7,
+        20.8,
+        14.5
+       ]
+      }
+     },
+     {
+      "headline": "Awoniyi ruled out until late December",
+      "summary": "StatsHub's injury records list Taiwo Awoniyi out with an ankle injury, with Caleb Yirenkyi and Ephron Mason-Clark day-to-day doubts; Leeds have only Mateo Joseph missing.",
+      "source": "StatsHub",
+      "url": "https://www.statshub.com/fixture/leeds-united-vs-coventry-city-mvapu8/535952",
+      "publishedAt": "26 Nov 05:40",
+      "type": "injury",
+      "affects": [],
+      "video": "",
+      "graphic": {
+       "team": "away",
+       "position": "ST",
+       "status": "out"
+      }
+     },
+     {
+      "headline": "Paul Tierney to referee; Leeds report a near-clean bill of health",
+      "summary": "Tierney takes charge with Paul Howard on VAR. Leeds have no suspensions and only the long-term absence of Mateo Joseph, so Farke can keep the side that beat Chelsea.",
+      "source": "Premier League News Now",
+      "url": "https://premierleaguenewsnow.com/2026/11/25/leeds-coventry-team-news-farke-joseph-tierney/",
+      "publishedAt": "25 Nov 17:35",
+      "type": "referee",
+      "affects": [],
+      "video": "",
+      "graphic": {
+       "referee": "Paul Tierney",
+       "refCardsPerGame": 3.67
+      }
+     },
+     {
+      "headline": "Awoniyi a major doubt as Coventry weigh striker options",
+      "summary": "Awoniyi is to be reassessed this week, with Sidiki Cherif or Ellis Simms tipped to replace him. Lampard also insisted Jack Rudoni is staying put.",
+      "source": "The False 9",
+      "url": "https://thefalse9.com/2026/11/coventry-news-today-25-november-2026.html",
+      "publishedAt": "25 Nov 06:56",
+      "type": "team-news",
+      "affects": [],
+      "video": "",
+      "graphic": {
+       "team": "away",
+       "position": "ST",
+       "status": "doubtful"
+      }
+     },
+     {
+      "headline": "Lampard: Awoniyi's ankle was sore, no diagnosis yet",
+      "summary": "Awoniyi scored against Crystal Palace but came off at half-time; Lampard said he first thought the striker would be fine before realising he wasn't.",
+      "source": "The Leeds Press",
+      "url": "https://www.theleedspress.com/coventry-suffer-major-injury-blow-ahead-of-leeds-clash-as-lampard-provides-update-54758",
+      "publishedAt": "24 Nov 16:55",
+      "type": "press",
+      "affects": [],
+      "video": "",
+      "graphic": {
+       "quote": "Lampard: Awoniyi thought he'd be OK, then it was clear he wasn't. No diagnosis on the ankle yet."
+      }
+     }
+    ]
+   },
+   {
+    "fixture": "Everton v Liverpool",
+    "competition": "Premier League",
+    "kickoff": "2026-11-29 12:00",
+    "home": {
+     "name": "Everton",
+     "color": "#003399",
+     "color2": "#ffffff"
+    },
+    "away": {
+     "name": "Liverpool",
+     "color": "#c8102e",
+     "color2": "#00b2a9"
+    },
+    "stories": [
+     {
+      "headline": "The most red cards of any Premier League fixture",
+      "summary": "Liverpool's opposition lowdown notes that Everton v Liverpool has produced 23 red cards, more than any other Premier League fixture. That is a warning sign for the Everton cards under.",
+      "source": "Liverpool FC",
+      "url": "https://www.liverpoolfc.com/news/opposition-lowdown-everton-1",
+      "publishedAt": "",
+      "type": "preview",
+      "affects": [
+       "Everton cards u2.5"
+      ],
+      "video": ""
+     },
+     {
+      "headline": "Derby XIs usually close to full strength",
+      "summary": "Starting11 notes managers rarely rotate for the Merseyside derby; Tarkowski, Pickford, Van Dijk and Szoboszlai started all six recorded meetings.",
+      "source": "Starting11",
+      "url": "https://starting11.com/fixtures/everton-vs-liverpool",
+      "publishedAt": "",
+      "type": "lineup",
+      "affects": [],
+      "video": ""
+     }
+    ]
+   },
+   {
+    "fixture": "Fulham v Bournemouth",
+    "competition": "Premier League",
+    "kickoff": "2026-11-29 14:05",
+    "home": {
+     "name": "Fulham",
+     "color": "#FFFFFF",
+     "color2": "#000000"
+    },
+    "away": {
+     "name": "Bournemouth",
+     "color": "#DA291C",
+     "color2": "#000000"
+    },
+    "stories": [
+     {
+      "headline": "Market sees Fulham v Bournemouth as close to a coin flip",
+      "summary": "Average UK prices: Fulham about 2.68, draw 3.44, Bournemouth 2.55, with Bournemouth marginal favourites.",
+      "source": "StatsHub (bookmaker average)",
+      "url": "https://www.statshub.com/fixture/fulham-vs-bournemouth-mvapud/535955",
+      "publishedAt": "26 Nov 07:45",
+      "type": "preview",
+      "affects": [],
+      "video": "",
+      "graphic": {
+       "probs": [
+        35.3,
+        27.5,
+        37.1
+       ]
+      }
+     },
+     {
+      "headline": "Romano: Bournemouth determined to keep Evanilson in January",
+      "summary": "Fabrizio Romano says Bournemouth don't want to sell Evanilson amid Man United interest, and that Marco Rose sees him as a key player.",
+      "source": "The Peoples Person",
+      "url": "https://thepeoplesperson.com/2026/11/26/man-united-fabrizio-romano-says-bournemouth-keep-evanilson-323499/",
+      "publishedAt": "26 Nov 06:30",
+      "type": "team-news",
+      "affects": [
+       "Evanilson SOT o0.5",
+       "Evanilson shots o1.5"
+      ],
+      "video": "",
+      "graphic": {
+       "team": "away",
+       "position": "ST",
+       "status": "fit"
+      }
+     },
+     {
+      "headline": "Evanilson on a six-game Premier League scoring run",
+      "summary": "Football365's preview notes Evanilson has scored in each of his last six league games and tips him to score again as in-form Bournemouth visit an unbeaten-in-five Fulham.",
+      "source": "Football365",
+      "url": "https://www.football365.com/match-preview/fulham-vs-bournemouth-prediction-rodrigo-and-evanilson-in-goalscorer-double",
+      "publishedAt": "25 Nov 15:38",
+      "type": "preview",
+      "affects": [
+       "Evanilson SOT o0.5",
+       "Evanilson shots o1.5"
+      ],
+      "video": "",
+      "graphic": {}
+     },
+     {
+      "headline": "Smith Rowe a doubt for Fulham; Cairney back",
+      "summary": "Emile Smith Rowe has a hip problem that Arbeloa said didn't look serious; Tom Cairney has returned, while keeper Lecomte is out long-term. Alex Scott could start for Bournemouth.",
+      "source": "Football365",
+      "url": "https://www.football365.com/match-preview/fulham-vs-bournemouth-prediction-rodrigo-and-evanilson-in-goalscorer-double",
+      "publishedAt": "25 Nov 15:38",
+      "type": "injury",
+      "affects": [],
+      "video": "",
+      "graphic": {
+       "team": "home",
+       "position": "AM",
+       "status": "doubtful"
+      }
+     },
+     {
+      "headline": "Stuart Attwell appointed for Craven Cottage",
+      "summary": "Attwell averages 4.0 cards per game over 280 games on record, and 5.33 per game in six Premier League games this season.",
+      "source": "StatsHub",
+      "url": "https://www.statshub.com/fixture/fulham-vs-bournemouth-mvapud/535955",
+      "publishedAt": "26 Nov 07:45",
+      "type": "referee",
+      "affects": [],
+      "video": "",
+      "graphic": {
+       "referee": "Stuart Attwell",
+       "refCardsPerGame": 4.0
+      }
+     }
+    ]
+   },
+   {
+    "fixture": "Arsenal v Manchester City",
+    "competition": "Premier League",
+    "kickoff": "2026-11-29 16:30",
+    "home": {
+     "name": "Arsenal",
+     "color": "#EF0107",
+     "color2": "#FFFFFF"
+    },
+    "away": {
+     "name": "Manchester City",
+     "color": "#6CABDD",
+     "color2": "#1C2C5B"
+    },
+    "stories": [
+     {
+      "headline": "Arsenal favourites for the Emirates showdown",
+      "summary": "Average UK prices have Arsenal around 1.95, the draw 3.71 and Man City 3.61.",
+      "source": "StatsHub (bookmaker average)",
+      "url": "https://www.statshub.com/fixture/arsenal-vs-manchester-city-mvapuf/535957",
+      "publishedAt": "26 Nov 07:45",
+      "type": "preview",
+      "affects": [],
+      "video": "",
+      "graphic": {
+       "probs": [
+        48.4,
+        25.4,
+        26.1
+       ]
+      }
+     },
+     {
+      "headline": "Raya given a better-than-even chance of facing City",
+      "summary": "Fabrizio Romano puts Raya's chances above 50% after his shoulder problem, though Arteta has been non-committal; Kepa would deputise.",
+      "source": "ArsenalCore",
+      "url": "https://arsenalcore.com/david-raya-injury-update-man-city-return-date/",
+      "publishedAt": "25 Nov 11:52",
+      "type": "injury",
+      "affects": [
+       "Man City o10.5 shots"
+      ],
+      "video": "",
+      "graphic": {
+       "team": "home",
+       "position": "GK",
+       "status": "doubtful"
+      }
+     },
+     {
+      "headline": "John Brooks to referee Arsenal v City",
+      "summary": "Brooks is reported as the referee with Darren England on VAR; StatsHub lists him for this game. He averages 4.27 cards per game on record and 6.14 in seven league games this season.",
+      "source": "ArsenalCore",
+      "url": "https://arsenalcore.com/david-raya-injury-update-man-city-return-date/",
+      "publishedAt": "25 Nov 11:52",
+      "type": "referee",
+      "affects": [],
+      "video": "",
+      "graphic": {
+       "referee": "John Brooks",
+       "refCardsPerGame": 4.27
+      }
+     },
+     {
+      "headline": "Saka about a month away, Zubimendi out for weeks",
+      "summary": "Arteta said Saka (thigh) is likely out for roughly another month and Zubimendi (hamstring) for a few weeks; Saliba is back and Dowman's ban is over.",
+      "source": "Evening Standard (via Yahoo Sports)",
+      "url": "https://uk.sports.yahoo.com/news/arsenal-injury-david-raya-martin-103042525.html",
+      "publishedAt": "25 Nov 10:30",
+      "type": "injury",
+      "affects": [
+       "Man City o10.5 shots"
+      ],
+      "video": "",
+      "graphic": {
+       "team": "home",
+       "position": "RW",
+       "status": "out"
+      }
+     },
+     {
+      "headline": "Predicted XIs: both sides in a 4-2-3-1",
+      "summary": "RotoWire projects Kepa in goal behind an Arsenal 4-2-3-1 led by Havertz, and City in a 4-2-3-1 with Haaland up front; Semenyo is out for City.",
+      "source": "RotoWire",
+      "url": "https://www.rotowire.com/soccer/article/arsenal-vs-manchester-city-prediction-predicted-lineups-team-news-148253",
+      "publishedAt": "25 Nov",
+      "type": "lineup",
+      "affects": [],
+      "video": "",
+      "graphic": {
+       "team": "home",
+       "formation": "4-2-3-1"
+      }
+     }
+    ]
+   }
+  ]
+ }
+}
