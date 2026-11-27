@@ -1,102 +1,6 @@
 {
- "updatedAt": "2026-11-26T15:50:33Z",
+ "updatedAt": "2026-11-27T16:09:32Z",
  "picks": [
-  {
-   "scout": "Cards & Fouls",
-   "color": "#f5c84b",
-   "fixture": "SK Slavia Praha v Villarreal",
-   "kickoff": "2026-11-25 17:45",
-   "who": "Match",
-   "market": "Total cards",
-   "line": "Under 4.5",
-   "price": 1.67,
-   "result": "lost",
-   "reason": ""
-  },
-  {
-   "scout": "Cards & Fouls",
-   "color": "#f5c84b",
-   "fixture": "TSG Hoffenheim v SK Sturm Graz",
-   "kickoff": "2026-11-26 20:00",
-   "who": "TSG Hoffenheim",
-   "market": "Team cards",
-   "line": "Over 1.5",
-   "price": 2.0,
-   "result": "",
-   "reason": "8/10 of last 10 with 2+ cards; Sturm's opponents 9/10. Referee Godinho averages 5.43 cards a game."
-  },
-  {
-   "scout": "Cards & Fouls",
-   "color": "#f5c84b",
-   "fixture": "Venezia v Bologna",
-   "kickoff": "2026-11-27 19:45",
-   "who": "Kike Pérez (Venezia)",
-   "market": "Player fouls",
-   "line": "Over 1.5",
-   "price": 1.62,
-   "result": "",
-   "reason": "8/10 in his last 10; Bologna's opponents commit 14.67 fouls a game away."
-  },
-  {
-   "scout": "Matchday",
-   "color": "#60a5fa",
-   "fixture": "Bolton v West Brom",
-   "kickoff": "2026-11-25 19:45",
-   "who": "Callum Styles (WBA)",
-   "market": "Player shots",
-   "line": "Over 0.5",
-   "price": 1.4,
-   "result": "lost",
-   "reason": ""
-  },
-  {
-   "scout": "Matchday",
-   "color": "#60a5fa",
-   "fixture": "Burnley v Birmingham",
-   "kickoff": "2026-11-25 19:45",
-   "who": "Ethan Laird (Birmingham)",
-   "market": "Player shots",
-   "line": "Over 0.5",
-   "price": 1.44,
-   "result": "void",
-   "reason": ""
-  },
-  {
-   "scout": "Matchday",
-   "color": "#60a5fa",
-   "fixture": "Bolton v West Brom",
-   "kickoff": "2026-11-25 19:45",
-   "who": "Sam Dalby (Bolton)",
-   "market": "Player shots on target",
-   "line": "Over 0.5",
-   "price": 1.67,
-   "result": "void",
-   "reason": ""
-  },
-  {
-   "scout": "Matchday",
-   "color": "#60a5fa",
-   "fixture": "Atlético Madrid v Viking FK",
-   "kickoff": "2026-11-25 20:00",
-   "who": "Peter Christiansen (Viking)",
-   "market": "Player shots",
-   "line": "Over 1.5",
-   "price": 1.73,
-   "result": "void",
-   "reason": ""
-  },
-  {
-   "scout": "Matchday",
-   "color": "#60a5fa",
-   "fixture": "Sabah FK v Barcelona",
-   "kickoff": "2026-11-25 17:45",
-   "who": "Sabah FK",
-   "market": "Team shots",
-   "line": "Over 6.5",
-   "price": 1.83,
-   "result": "won",
-   "reason": ""
-  },
   {
    "scout": "Matchday",
    "color": "#60a5fa",
@@ -132,6 +36,18 @@
    "price": 1.4,
    "result": "",
    "reason": "Lech allow 17 shots a game away. Risk: he didn't start the last game."
+  },
+  {
+   "scout": "Cards & Fouls",
+   "color": "#f5c84b",
+   "fixture": "TSG Hoffenheim v SK Sturm Graz",
+   "kickoff": "2026-11-26 20:00",
+   "who": "TSG Hoffenheim",
+   "market": "Team cards",
+   "line": "Over 1.5",
+   "price": 2.0,
+   "result": "",
+   "reason": "8/10 of last 10 with 2+ cards; Sturm's opponents 9/10. Referee Godinho averages 5.43 cards a game."
   },
   {
    "scout": "Matchday",
@@ -194,6 +110,18 @@
    "reason": "9/10 in his last 10. Risk: away at Juventus."
   },
   {
+   "scout": "Cards & Fouls",
+   "color": "#f5c84b",
+   "fixture": "Venezia v Bologna",
+   "kickoff": "2026-11-27 19:45",
+   "who": "Kike Pérez (Venezia)",
+   "market": "Player fouls",
+   "line": "Over 1.5",
+   "price": 1.62,
+   "result": "",
+   "reason": "8/10 in his last 10; Bologna's opponents commit 14.67 fouls a game away."
+  },
+  {
    "scout": "EPL Shots",
    "color": "#34d399",
    "fixture": "Leeds v Coventry",
@@ -252,6 +180,78 @@
    "price": 1.8,
    "result": "",
    "reason": "10/10 in their last 10; Arsenal missing Zubimendi and Saka. Risk: both played in Europe this week."
+  },
+  {
+   "scout": "Matchday",
+   "color": "#60a5fa",
+   "fixture": "Atlético Madrid v Viking FK",
+   "kickoff": "2026-11-25 20:00",
+   "who": "Peter Christiansen (Viking)",
+   "market": "Player shots",
+   "line": "Over 1.5",
+   "price": 1.73,
+   "result": "void",
+   "reason": ""
+  },
+  {
+   "scout": "Matchday",
+   "color": "#60a5fa",
+   "fixture": "Bolton v West Brom",
+   "kickoff": "2026-11-25 19:45",
+   "who": "Callum Styles (WBA)",
+   "market": "Player shots",
+   "line": "Over 0.5",
+   "price": 1.4,
+   "result": "lost",
+   "reason": ""
+  },
+  {
+   "scout": "Matchday",
+   "color": "#60a5fa",
+   "fixture": "Burnley v Birmingham",
+   "kickoff": "2026-11-25 19:45",
+   "who": "Ethan Laird (Birmingham)",
+   "market": "Player shots",
+   "line": "Over 0.5",
+   "price": 1.44,
+   "result": "void",
+   "reason": ""
+  },
+  {
+   "scout": "Matchday",
+   "color": "#60a5fa",
+   "fixture": "Bolton v West Brom",
+   "kickoff": "2026-11-25 19:45",
+   "who": "Sam Dalby (Bolton)",
+   "market": "Player shots on target",
+   "line": "Over 0.5",
+   "price": 1.67,
+   "result": "void",
+   "reason": ""
+  },
+  {
+   "scout": "Cards & Fouls",
+   "color": "#f5c84b",
+   "fixture": "SK Slavia Praha v Villarreal",
+   "kickoff": "2026-11-25 17:45",
+   "who": "Match",
+   "market": "Total cards",
+   "line": "Under 4.5",
+   "price": 1.67,
+   "result": "lost",
+   "reason": ""
+  },
+  {
+   "scout": "Matchday",
+   "color": "#60a5fa",
+   "fixture": "Sabah FK v Barcelona",
+   "kickoff": "2026-11-25 17:45",
+   "who": "Sabah FK",
+   "market": "Team shots",
+   "line": "Over 6.5",
+   "price": 1.83,
+   "result": "won",
+   "reason": ""
   }
  ],
  "news": {
