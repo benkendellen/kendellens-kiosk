@@ -26,7 +26,7 @@ jobs:
           MD_URL: ${{ secrets.MD_URL }}
           EARLY_URL: ${{ secrets.EARLY_URL }}
           EPL_URL: ${{ secrets.EPL_URL }}
-          RUGBY_URL: ${{ secrets.RUGBY_URL }}
+          RUGBY_URL: ${{ secrets.RUGBY_URL }}OVERS_URL: ${{ secrets.OVERS_URL }}
           NEWS_URL: ${{ secrets.NEWS_URL }}
         run: python scripts/build_data.py
       - name: Save it to the site
