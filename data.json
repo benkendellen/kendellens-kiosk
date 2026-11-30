@@ -1,102 +1,6 @@
 {
- "updatedAt": "2026-11-30T16:19:09Z",
+ "updatedAt": "2026-11-30T16:27:22Z",
  "picks": [
-  {
-   "scout": "Matchday",
-   "color": "#60a5fa",
-   "fixture": "Viktoria Plzeň v Benfica",
-   "kickoff": "2026-11-26 17:45",
-   "who": "Viktoria Plzeň",
-   "market": "Team goals",
-   "line": "Over 0.5",
-   "price": 1.44,
-   "result": "",
-   "reason": "Scored in all of their last 10; Benfica concede in 70% of their last 10."
-  },
-  {
-   "scout": "Matchday",
-   "color": "#60a5fa",
-   "fixture": "Hearts v Monaco",
-   "kickoff": "2026-11-26 17:45",
-   "who": "Heart of Midlothian",
-   "market": "Team goals",
-   "line": "Over 0.5",
-   "price": 1.44,
-   "result": "",
-   "reason": "Monaco concede in 80% of their last 10 and are without keeper Köhn and Salisu."
-  },
-  {
-   "scout": "Matchday",
-   "color": "#60a5fa",
-   "fixture": "Union SG v Lech Poznań",
-   "kickoff": "2026-11-26 17:45",
-   "who": "Massire Sylla (Union SG)",
-   "market": "Player shots",
-   "line": "Over 0.5",
-   "price": 1.4,
-   "result": "",
-   "reason": "Lech allow 17 shots a game away. Risk: he didn't start the last game."
-  },
-  {
-   "scout": "Matchday",
-   "color": "#60a5fa",
-   "fixture": "Sunderland v Jagiellonia Białystok",
-   "kickoff": "2026-11-26 20:00",
-   "who": "Guilherme Montoia (Jagiellonia)",
-   "market": "Player fouls won",
-   "line": "Over 0.5",
-   "price": 1.57,
-   "result": "",
-   "reason": "10/10 in his last 10, averaging 1.5."
-  },
-  {
-   "scout": "Matchday",
-   "color": "#60a5fa",
-   "fixture": "Ferencváros v Celje",
-   "kickoff": "2026-11-26 20:00",
-   "who": "Benjamin Verbic (Celje)",
-   "market": "Player shots",
-   "line": "Over 0.5",
-   "price": 1.44,
-   "result": "",
-   "reason": "10/10 in his last 10, averaging 1.9 shots."
-  },
-  {
-   "scout": "Matchday",
-   "color": "#60a5fa",
-   "fixture": "Lyon v Lillestrøm",
-   "kickoff": "2026-11-26 20:00",
-   "who": "Lillestrøm SK",
-   "market": "Team corners",
-   "line": "Over 2.5",
-   "price": 1.83,
-   "result": "",
-   "reason": "9/10 in their last 10; Lyon concede 3+ corners in 90% of their last 10."
-  },
-  {
-   "scout": "Matchday",
-   "color": "#60a5fa",
-   "fixture": "Sunderland v Jagiellonia Białystok",
-   "kickoff": "2026-11-26 20:00",
-   "who": "Jagiellonia Białystok",
-   "market": "Team corners",
-   "line": "Over 2.5",
-   "price": 1.67,
-   "result": "",
-   "reason": "Sunderland concede 3+ corners in 80% of their last 10."
-  },
-  {
-   "scout": "Matchday",
-   "color": "#60a5fa",
-   "fixture": "Juventus v Omonia Nicosia",
-   "kickoff": "2026-11-26 20:00",
-   "who": "Panagiotis Andreou (Omonia)",
-   "market": "Player shots",
-   "line": "Over 0.5",
-   "price": 1.5,
-   "result": "",
-   "reason": "9/10 in his last 10. Risk: away at Juventus."
-  },
   {
    "scout": "Rugby Points",
    "color": "#fb923c",
@@ -113,8 +17,8 @@
    "pl": null
   },
   {
-   "scout": "Early Market",
-   "color": "#c084fc",
+   "scout": "Matchday",
+   "color": "#60a5fa",
    "fixture": "Cagliari v Milan",
    "kickoff": "2026-11-30 19:45",
    "who": "Milan",
@@ -122,7 +26,37 @@
    "line": "5.5",
    "price": 1.67,
    "result": "",
-   "reason": "Run 20/20; Cagliari opp L10 50%",
+   "reason": "Best: Bet365 1.73 (B365 1.73); early 1.67 drifted. Cagliari concede 6+ in 50% of L10; Milan missing Modrić, Saelemaekers, Chukwueze.",
+   "stake": "",
+   "book": "Bet365",
+   "pl": null
+  },
+  {
+   "scout": "Matchday",
+   "color": "#60a5fa",
+   "fixture": "Espanyol v Getafe",
+   "kickoff": "2026-11-30 20:00",
+   "who": "Espanyol",
+   "market": "Team goals under",
+   "line": "1.5",
+   "price": 1.57,
+   "result": "",
+   "reason": "Best: Paddy Power 1.57 (B365 1.57). Getafe allow under 1.5 in 60% of L10 LaLiga.",
+   "stake": "",
+   "book": "Bet365",
+   "pl": null
+  },
+  {
+   "scout": "Matchday",
+   "color": "#60a5fa",
+   "fixture": "Espanyol v Getafe",
+   "kickoff": "2026-11-30 20:00",
+   "who": "Espanyol",
+   "market": "Team shots on target under",
+   "line": "4.5",
+   "price": 1.81,
+   "result": "",
+   "reason": "Best: BetMGM UK 1.81 (B365 1.73). Getafe opp L10 50%; correlated with goals under.",
    "stake": "",
    "book": "Bet365",
    "pl": null
@@ -593,6 +527,21 @@
    "pl": 0.31
   },
   {
+   "scout": "Matchday",
+   "color": "#60a5fa",
+   "fixture": "Venezia v Bologna",
+   "kickoff": "2026-11-27 19:45",
+   "who": "Kike Pérez (Venezia)",
+   "market": "Player fouls committed",
+   "line": "Over 1.5",
+   "price": 1.44,
+   "result": "won",
+   "reason": "Bologna draw 14.67 fouls/g away v 10.89 avg; started 4 of last 5 incl. last game; ref Colombo 4.4 cards/g L10. Settled: 2 fouls.",
+   "stake": "",
+   "book": "Bet365",
+   "pl": 0.44
+  },
+  {
    "scout": "Cards & Fouls",
    "color": "#f5c84b",
    "fixture": "SV Werder Bremen v Borussia M'gladbach (Bundesliga)",
@@ -606,6 +555,21 @@
    "stake": "0.5",
    "book": "Bet365",
    "pl": 0.2
+  },
+  {
+   "scout": "Matchday",
+   "color": "#60a5fa",
+   "fixture": "Werder Bremen v Borussia M'gladbach",
+   "kickoff": "2026-11-27 19:30",
+   "who": "Wael Mohya (Gladbach)",
+   "market": "Player fouls won",
+   "line": "Over 0.5",
+   "price": 1.4,
+   "result": "won",
+   "reason": "Werder commit 11.4 fouls/g at home v 10.73 avg; 5/5 away starts; started 4 of last 5. Risk: 14 club starts only, price at band floor. Settled: 1 foul won.",
+   "stake": "",
+   "book": "Bet365",
+   "pl": 0.4
   },
   {
    "scout": "Cards & Fouls",
@@ -625,6 +589,126 @@
   {
    "scout": "Matchday",
    "color": "#60a5fa",
+   "fixture": "Sunderland v Jagiellonia Białystok",
+   "kickoff": "2026-11-26 20:00",
+   "who": "Guilherme Montoia (Jagiellonia)",
+   "market": "Player fouls won",
+   "line": "Over 0.5",
+   "price": 1.57,
+   "result": "lost",
+   "reason": "10/10 at 1.5 avg; Sunderland allow 11.5 fouls at home (slight under lean); ref Kabakov 5.4 cards/game L10.",
+   "stake": "",
+   "book": "Bet365",
+   "pl": -1.0
+  },
+  {
+   "scout": "Matchday",
+   "color": "#60a5fa",
+   "fixture": "Ferencváros v Celje",
+   "kickoff": "2026-11-26 20:00",
+   "who": "Benjamin Verbic (Celje)",
+   "market": "Player shots",
+   "line": "Over 0.5",
+   "price": 1.44,
+   "result": "lost",
+   "reason": "10/10 at 1.9 avg; neutral matchup (Ferencváros allow 13 v 13.21 avg).",
+   "stake": "",
+   "book": "Bet365",
+   "pl": -1.0
+  },
+  {
+   "scout": "Matchday",
+   "color": "#60a5fa",
+   "fixture": "Lyon v Lillestrøm",
+   "kickoff": "2026-11-26 20:00",
+   "who": "Lillestrøm SK",
+   "market": "Team corners",
+   "line": "Over 2.5",
+   "price": 1.83,
+   "result": "won",
+   "reason": "9/10 and Lyon concede 3+ corners in 90% of last 10.",
+   "stake": "",
+   "book": "Bet365",
+   "pl": 0.83
+  },
+  {
+   "scout": "Matchday",
+   "color": "#60a5fa",
+   "fixture": "Sunderland v Jagiellonia Białystok",
+   "kickoff": "2026-11-26 20:00",
+   "who": "Jagiellonia Białystok",
+   "market": "Team corners",
+   "line": "Over 2.5",
+   "price": 1.67,
+   "result": "won",
+   "reason": "Sunderland concede 3+ in 80% of last 10; Xhaka/Diarra/Ballard out.",
+   "stake": "",
+   "book": "Bet365",
+   "pl": 0.67
+  },
+  {
+   "scout": "Matchday",
+   "color": "#60a5fa",
+   "fixture": "Juventus v Omonia Nicosia",
+   "kickoff": "2026-11-26 20:00",
+   "who": "Panagiotis Andreou (Omonia)",
+   "market": "Player shots",
+   "line": "Over 0.5",
+   "price": 1.5,
+   "result": "won",
+   "reason": "9/10; Juve allow 13.5 shots at home (neutral). Risk: away at Juventus.",
+   "stake": "",
+   "book": "Bet365",
+   "pl": 0.5
+  },
+  {
+   "scout": "Matchday",
+   "color": "#60a5fa",
+   "fixture": "Viktoria Plzeň v Benfica",
+   "kickoff": "2026-11-26 17:45",
+   "who": "Viktoria Plzeň",
+   "market": "Team goals",
+   "line": "Over 0.5",
+   "price": 1.44,
+   "result": "won",
+   "reason": "Scored in all last 10; Benfica concede in 70% of last 10.",
+   "stake": "",
+   "book": "Bet365",
+   "pl": 0.44
+  },
+  {
+   "scout": "Matchday",
+   "color": "#60a5fa",
+   "fixture": "Hearts v Monaco",
+   "kickoff": "2026-11-26 17:45",
+   "who": "Heart of Midlothian",
+   "market": "Team goals",
+   "line": "Over 0.5",
+   "price": 1.44,
+   "result": "won",
+   "reason": "Monaco concede in 80% of last 10; Monaco without GK Köhn and Salisu.",
+   "stake": "",
+   "book": "Bet365",
+   "pl": 0.44
+  },
+  {
+   "scout": "Matchday",
+   "color": "#60a5fa",
+   "fixture": "Union SG v Lech Poznań",
+   "kickoff": "2026-11-26 17:45",
+   "who": "Massire Sylla (Union SG)",
+   "market": "Player shots",
+   "line": "Over 0.5",
+   "price": 1.4,
+   "result": "lost",
+   "reason": "Lech allow 17 shots away v 14.58 avg. Risk: didn't start last game.",
+   "stake": "",
+   "book": "Bet365",
+   "pl": -1.0
+  },
+  {
+   "scout": "Matchday",
+   "color": "#60a5fa",
    "fixture": "Atlético Madrid v Viking FK",
    "kickoff": "2026-11-25 20:00",
    "who": "Peter Christiansen (Viking)",
@@ -632,7 +716,10 @@
    "line": "Over 1.5",
    "price": 1.73,
    "result": "void",
-   "reason": ""
+   "reason": "Settled void (came off the bench). 10/10 at 3.0 avg incl. UCL. Risk: big step up away at Atlético; model gives Viking 0.7 goals.",
+   "stake": "",
+   "book": "Bet365",
+   "pl": 0.0
   },
   {
    "scout": "Matchday",
@@ -644,7 +731,10 @@
    "line": "Over 0.5",
    "price": 1.4,
    "result": "lost",
-   "reason": ""
+   "reason": "Shot in all of last 11 starts; Bolton concede above-average shots at home (13.25 v 12.38 avg).",
+   "stake": "",
+   "book": "Bet365",
+   "pl": -1.0
   },
   {
    "scout": "Matchday",
@@ -656,7 +746,10 @@
    "line": "Over 0.5",
    "price": 1.44,
    "result": "void",
-   "reason": ""
+   "reason": "9/10 with neutral matchup; only Birmingham absences are Klarer (suspended) and Solís (doubtful).",
+   "stake": "",
+   "book": "Bet365",
+   "pl": 0.0
   },
   {
    "scout": "Matchday",
@@ -668,7 +761,10 @@
    "line": "Over 0.5",
    "price": 1.67,
    "result": "void",
-   "reason": ""
+   "reason": "Settled void (came off the bench). Nelson and Hardie out so Dalby is main striker; WBA allow above-average SOT away (5.13 v 4.72).",
+   "stake": "",
+   "book": "Bet365",
+   "pl": 0.0
   },
   {
    "scout": "Cards & Fouls",
@@ -695,7 +791,10 @@
    "line": "Over 6.5",
    "price": 1.83,
    "result": "won",
-   "reason": ""
+   "reason": "Low line, 8/8 at home in UCL; Barcelona without Yamal + 3 others. Risk: Barça long possession.",
+   "stake": "",
+   "book": "Bet365",
+   "pl": 0.83
   }
  ],
  "news": {
