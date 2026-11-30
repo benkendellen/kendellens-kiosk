@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-27T16:09:32Z",
+ "updatedAt": "2026-11-30T16:04:15Z",
  "picks": [
   {
    "scout": "Matchday",
@@ -180,6 +180,51 @@
    "price": 1.8,
    "result": "",
    "reason": "10/10 in their last 10; Arsenal missing Zubimendi and Saka. Risk: both played in Europe this week."
+  },
+  {
+   "scout": "Overs",
+   "color": "#f472b6",
+   "fixture": "Roma v Monza",
+   "kickoff": "2026-11-29 17:00",
+   "who": "Roma",
+   "market": "Goals",
+   "line": "Over 2.5",
+   "price": 1.67,
+   "result": "won",
+   "reason": "Core 82.9; TCIX gap 63 to Roma; Roma L10 avg 3.3 scored; no rotation (UCL Wed, 4 days)",
+   "stake": "",
+   "book": "Paddy Power",
+   "pl": 0.67
+  },
+  {
+   "scout": "Overs",
+   "color": "#f472b6",
+   "fixture": "Swansea v Cardiff",
+   "kickoff": "2026-11-29 12:00",
+   "who": "Match",
+   "market": "Goals",
+   "line": "Over 2.5",
+   "price": 1.5,
+   "result": "won",
+   "reason": "Core 75; both PPDA>=70; Cardiff L10 avg 4.3 goals; Stamenic (SWA M) ban to 29 Nov",
+   "stake": "",
+   "book": "Bet365",
+   "pl": 0.5
+  },
+  {
+   "scout": "Overs",
+   "color": "#f472b6",
+   "fixture": "Birmingham v Bolton",
+   "kickoff": "2026-11-28 15:00",
+   "who": "Match",
+   "market": "Goals",
+   "line": "Over 2.5",
+   "price": 1.58,
+   "result": "won",
+   "reason": "Core 80.5; Bolton L10 avg 3.6 goals, 8/10 BTTS; Bolton's 5 absentees out since early Nov (already in form)",
+   "stake": "",
+   "book": "All British Casino",
+   "pl": 0.58
   },
   {
    "scout": "Matchday",
