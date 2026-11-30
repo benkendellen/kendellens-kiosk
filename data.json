@@ -1,18 +1,18 @@
 {
- "updatedAt": "2026-11-30T16:48:32Z",
+ "updatedAt": "2026-11-30T17:54:37Z",
  "picks": [
   {
-   "scout": "Rugby Points",
-   "color": "#fb923c",
-   "fixture": "Wales v Japan",
-   "kickoff": "2026-11-28 13:10",
-   "who": "Match",
-   "market": "Total points",
-   "line": "Under 60.5",
-   "price": null,
+   "scout": "Cards & Fouls",
+   "color": "#f5c84b",
+   "fixture": "Lecce v Atalanta (Serie A)",
+   "kickoff": "2026-11-30 17:30",
+   "who": "Lecce",
+   "market": "Team cards",
+   "line": "Over 1.5",
+   "price": 1.85,
    "result": "",
-   "reason": "Line is Betfair 60.5 at 1.90 (no Bet365 total in Rugby lines email). Nov rounds score ~6 pts below July; Wales last four totals 43, 49, 63, 55; rain backs the Under.",
-   "stake": "",
+   "reason": "Lecce 8/10 L10 (5/5 L5), 1.92 YC/g in Serie A v 1.57 avg; 14.5 fouls/g; proj (2.0 + Atalanta opp 2.3)/2 = 2.15; Lecce 3.80 home dogs, winless in 5. Ref Drigo average 4.0 cards/g (L10). Best: Coral 1.85 (Ladbrokes 1.85, PP 1.83; B365 1.50). Risk: Atalanta opps only 4/10 o1.5 in Serie A; Drigo new to Serie A. XI predicted.",
+   "stake": "0.5",
    "book": "Bet365",
    "pl": null
   },
@@ -467,6 +467,21 @@
    "pl": 0.27
   },
   {
+   "scout": "Rugby Points",
+   "color": "#fb923c",
+   "fixture": "Wales v Japan",
+   "kickoff": "2026-11-28 13:10",
+   "who": "Match",
+   "market": "Total points",
+   "line": "Under 60.5",
+   "price": null,
+   "result": "won",
+   "reason": "Line is Betfair 60.5 at 1.90 (no Bet365 total in Rugby lines email). Nov rounds score ~6 pts below July; Wales last four totals 43, 49, 63, 55; rain backs the Under. Settled: Wales 40-10 Japan (50 pts); P/L at assumed 1.90 (no Bet365 price).",
+   "stake": "",
+   "book": "Bet365",
+   "pl": null
+  },
+  {
    "scout": "Cards & Fouls",
    "color": "#f5c84b",
    "fixture": "Real Betis v Rayo Vallecano (LaLiga)",
@@ -521,7 +536,7 @@
    "line": "Over 1.5",
    "price": 1.62,
    "result": "won",
-   "reason": "8/10 L10, L40 SS 82.5% v 69.3% implied; Venezia 3.10 home dogs; predicted RCM (4/5 starts, started last). Risk: price cut from 1.62, Serie A SS 70.8%, direct opp Pobega wins only 0.72 fouls/90. XI predicted. Settled: 2 fouls. (P/L counted on first KEEP line)",
+   "reason": "8/10 L10, L40 SS 82.5% v 69.3% implied; Venezia 3.10 home dogs; predicted RCM (4/5 starts, started last). Risk: price cut from 1.62, Serie A SS 70.8%, direct opp Pobega wins only 0.72 fouls/90. XI predicted. Settled: 2 fouls.",
    "stake": "0.5",
    "book": "Bet365",
    "pl": 0.31
