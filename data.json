@@ -1,21 +1,6 @@
 {
- "updatedAt": "2026-12-01T10:57:49Z",
+ "updatedAt": "2026-12-01T13:05:19Z",
  "picks": [
-  {
-   "scout": "Cards & Fouls",
-   "color": "#f5c84b",
-   "fixture": "Lecce v Atalanta (Serie A)",
-   "kickoff": "2026-11-30 17:30",
-   "who": "Lecce",
-   "market": "Team cards",
-   "line": "Over 1.5",
-   "price": 1.85,
-   "result": "",
-   "reason": "Lecce 8/10 L10 (5/5 L5), 1.92 YC/g in Serie A v 1.57 avg; 14.5 fouls/g; proj (2.0 + Atalanta opp 2.3)/2 = 2.15; Lecce 3.80 home dogs, winless in 5. Ref Drigo average 4.0 cards/g (L10). Best: Coral 1.85 (Ladbrokes 1.85, PP 1.83; B365 1.50). Risk: Atalanta opps only 4/10 o1.5 in Serie A; Drigo new to Serie A. XI predicted.",
-   "stake": "0.5",
-   "book": "Bet365",
-   "pl": null
-  },
   {
    "scout": "Matchday",
    "color": "#60a5fa",
@@ -285,6 +270,21 @@
    "stake": "",
    "book": "Bet365",
    "pl": -1.0
+  },
+  {
+   "scout": "Cards & Fouls",
+   "color": "#f5c84b",
+   "fixture": "Lecce v Atalanta (Serie A)",
+   "kickoff": "2026-11-30 17:30",
+   "who": "Lecce",
+   "market": "Team cards",
+   "line": "Over 1.5",
+   "price": 1.85,
+   "result": "won",
+   "reason": "Lecce 8/10 L10 (5/5 L5), 1.92 YC/g in Serie A v 1.57 avg; 14.5 fouls/g; proj (2.0 + Atalanta opp 2.3)/2 = 2.15; Lecce 3.80 home dogs, winless in 5. Ref Drigo average 4.0 cards/g (L10). Best: Coral 1.85 (Ladbrokes 1.85, PP 1.83; B365 1.50). Risk: Atalanta opps only 4/10 o1.5 in Serie A; Drigo new to Serie A. XI predicted.",
+   "stake": "0.5",
+   "book": "Bet365",
+   "pl": 0.43
   },
   {
    "scout": "Early Market",
