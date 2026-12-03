@@ -74,7 +74,8 @@ header button:hover, .btn:hover { color: var(--chalk); border-color: var(--dim);
 button:focus-visible { outline: 2px solid var(--floodlight); outline-offset: 2px; }
 main { flex: 1; overflow-y: auto; padding: 14px 16px 18px; display: flex; flex-direction: column; gap: 16px; }
 
-.tally { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.tally { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+@media (max-width: 560px) { .tally { grid-template-columns: repeat(2, 1fr); } }
 .tally div { background: var(--panel); border: 1px solid var(--line); border-radius: 2px; padding: 8px 10px; }
 .tally b { display: block; font: 700 22px/1 var(--mono); font-variant-numeric: tabular-nums; }
 .tally span { color: var(--dim); font: 500 10px var(--mono); text-transform: uppercase; letter-spacing: 0.1em; }
@@ -177,6 +178,7 @@ canvas#fx { position: fixed; inset: 0; pointer-events: none; z-index: 5; }
     <div><b id="tUpcoming">0</b><span>Upcoming KEEPs</span></div>
     <div><b id="tRecord">0–0</b><span>Settled W–L</span></div>
     <div><b id="tVoid">0</b><span>Voids</span></div>
+    <div><b id="tPL">0.00u</b><span>P/L (units)</span></div>
   </section>
   <section>
     <h2>Quote · next up <span id="heroPos"></span></h2>
@@ -536,14 +538,15 @@ function rowFor(p, right, isNew) {
 }
 
 let newIds = new Set();
-// ---------- public page: no live prices, no stakes or P/L ----------
+// ---------- public page: no live prices; P/L in units from data.json ----------
 function liveInfo() { return null; }
 function changeOf(p) {
-  if (p.result === "won") return { text: "▲ WON", cls: "up" };
-  if (p.result === "lost") return { text: "▼ LOST", cls: "down" };
+  if (p.result === "won") return { text: `▲ WON ${fmtU(p.pl)}`, cls: "up" };
+  if (p.result === "lost") return { text: `▼ LOST ${fmtU(p.pl)}`, cls: "down" };
   if (p.result === "void") return { text: "■ VOID", cls: "flat" };
   return { text: p.ko ? `KO ${p.ko.toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" })}` : "KO TBC", cls: "flat" };
 }
+const fmtU = (v) => (typeof v === "number" ? `${v >= 0 ? "+" : ""}${v.toFixed(2)}u` : "");
 function toPick(r) {
   return {
     id: [r.fixture, r.who, r.market, r.line, r.kickoff].join("|"),
@@ -552,7 +555,8 @@ function toPick(r) {
     fixture: r.fixture || "", who: r.who || "", market: r.market || "", line: r.line || "",
     price: typeof r.price === "number" ? r.price : null,
     result: ["won", "lost", "void"].includes(r.result) ? r.result : "",
-    stake: "", reason: r.reason || "",
+    stake: r.stake ? String(r.stake) : "", reason: r.reason || "",
+    pl: typeof r.pl === "number" ? r.pl : (r.pl !== undefined && r.pl !== "" && !isNaN(Number(r.pl)) ? Number(r.pl) : null),
   };
 }
 function render() {
@@ -561,6 +565,9 @@ function render() {
   const w = settled.filter((p) => p.result === "won").length, l = settled.filter((p) => p.result === "lost").length;
   $("tRecord").textContent = `${w}–${l}`;
   $("tVoid").textContent = String(settled.filter((p) => p.result === "void").length);
+  const tot = settled.reduce((a, p) => a + (typeof p.pl === "number" ? p.pl : 0), 0);
+  const tpl = $("tPL"); tpl.textContent = fmtU(tot) || "0.00u";
+  tpl.className = tot > 0 ? "up" : tot < 0 ? "down" : "";
   renderHero();
   renderTape([...upcoming, ...settled.slice(0, 10)]);
   const q = $("queue"); q.replaceChildren();
@@ -575,6 +582,7 @@ function render() {
   settled.slice(0, 15).forEach((p) => {
     const r = el("div", "r");
     r.append(el("span", `res ${p.result}`, p.result.toUpperCase()));
+    if (typeof p.pl === "number") r.append(el("br"), el("span", p.pl > 0 ? "up" : p.pl < 0 ? "down" : "flat", fmtU(p.pl)));
     st.append(rowFor(p, r, false));
   });
 }
