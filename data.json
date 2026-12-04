@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T09:56:41Z",
+ "updatedAt": "2026-12-04T11:52:07Z",
  "picks": [
   {
    "scout": "Matchday",
@@ -13,21 +13,6 @@
    "result": "",
    "reason": "Best: Sky Bet 1.67 (Paddy Power 1.65, avg 1.60; B365 not quoting). Early 1.80 PP shortened; outlier flag resolved. Coventry concede 5+ in 40% of L10. Correlated with Coventry under. Index: SUPPORTS (Ips NEC 53.8 MID, Pace 52.2 MID; Cov Pace 27.0 LOW)",
    "stake": "",
-   "book": "Bet365",
-   "pl": null
-  },
-  {
-   "scout": "Cards & Fouls",
-   "color": "#f5c84b",
-   "fixture": "Tottenham Hotspur v Fulham (PL)",
-   "kickoff": "2026-12-03 20:00",
-   "who": "Fulham",
-   "market": "Team cards",
-   "line": "Over 1.5",
-   "price": 1.5,
-   "result": "",
-   "reason": "Proj (Fulham 2.2 + Spurs opp 2.7)/2 = 2.45 v 66.7% implied; Fulham 7/10 o1.5 L10 (PL 7/10), 4/5 away; Spurs opponents 9/10 (PL 9/10). Ref Tierney 4.0 cards/g L10 with 2.8/g to AWAY sides v 1.2 home, both teams carded 8/10. Fulham drifted 4.10 -> 4.75 (Bet365), Spurs 64.5% poss L10 and press hard. Best: Bet365 1.50 (5 min old; Betfred 1.44 within 5%, William Hill 1.44, PP 1.33; avg 1.43). Early Bet365 1.50: unchanged. Risk: Fulham commit only 10.8 fouls/g; H2H Fulham 1.5 cards/g (6 meetings); 0 cards v Newcastle 7 Nov. XI predicted. Index: SUPPORTS (Fulham PPDA 36.8 MID, Spurs TCIX 86.9 HIGH)",
-   "stake": "0.5",
    "book": "Bet365",
    "pl": null
   },
@@ -255,6 +240,21 @@
    "stake": "",
    "book": "Bet365",
    "pl": null
+  },
+  {
+   "scout": "Cards & Fouls",
+   "color": "#f5c84b",
+   "fixture": "Tottenham Hotspur v Fulham (PL)",
+   "kickoff": "2026-12-03 20:00",
+   "who": "Fulham",
+   "market": "Team cards",
+   "line": "Over 1.5",
+   "price": 1.5,
+   "result": "won",
+   "reason": "Proj (Fulham 2.2 + Spurs opp 2.7)/2 = 2.45 v 66.7% implied; Fulham 7/10 o1.5 L10 (PL 7/10), 4/5 away; Spurs opponents 9/10 (PL 9/10). Ref Tierney 4.0 cards/g L10 with 2.8/g to AWAY sides v 1.2 home, both teams carded 8/10. Fulham drifted 4.10 -> 4.75 (Bet365), Spurs 64.5% poss L10 and press hard. Best: Bet365 1.50 (5 min old; Betfred 1.44 within 5%, William Hill 1.44, PP 1.33; avg 1.43). Early Bet365 1.50: unchanged. Risk: Fulham commit only 10.8 fouls/g; H2H Fulham 1.5 cards/g (6 meetings); 0 cards v Newcastle 7 Nov. XI predicted. Index: SUPPORTS (Fulham PPDA 36.8 MID, Spurs TCIX 86.9 HIGH) Settled: 2 Fulham cards (Affengruber 32', Leno 90+3').",
+   "stake": "0.5",
+   "book": "Bet365",
+   "pl": 0.25
   },
   {
    "scout": "Early Market",
