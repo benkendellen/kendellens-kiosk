@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T08:45:14Z",
+ "updatedAt": "2026-12-04T09:56:41Z",
  "picks": [
   {
    "scout": "Matchday",
@@ -41,7 +41,7 @@
    "line": "Over 2.5",
    "price": 1.44,
    "result": "",
-   "reason": "Core 80.9; PSG Pace/NEC 100/100, TOU 53/71 (FR); PSG L10 avg 4.2 match goals; 3 books avg 1.42 (not stale); risk: Doue, Kvaratskhelia, Nuno Mendes out for PSG; repeat of 1 Dec KEEP",
+   "reason": "Core 80.9; PSG Pace/NEC 100/100, TOU 53/71 (FR); PSG L10 avg 4.2 match goals; 1.43 vs 1.39 avg (3 books, not stale); risk: Doue, Kvaratskhelia out (already in form), Fabian Ruiz doubtful; repeat of 1 Dec KEEP",
    "stake": "",
    "book": "Bet365",
    "pl": null
@@ -77,6 +77,21 @@
    "pl": null
   },
   {
+   "scout": "Cards & Fouls",
+   "color": "#f5c84b",
+   "fixture": "SC Freiburg v TSG Hoffenheim (Bundesliga)",
+   "kickoff": "2026-12-05 14:30",
+   "who": "SC Freiburg",
+   "market": "Team cards",
+   "line": "Over 1.5",
+   "price": 1.8,
+   "result": "",
+   "reason": "Freiburg 8/10 over 1.5 L10 all comps (2.3 cards/g), Hoffenheim opponents 9/10 (3.0 cards/g); proj (2.3 + 3.0)/2 = 2.65 v 55.6% implied. Osmers 4.2 cards/g L10, 2.2/g to home sides, both teams carded 9/10. Best: Betfred 1.80 (13h old; avg 1.74 over 5 books; B365 under 1.5 2.00, B365 cards feed 4 days old). Risk: Bundesliga-only L10 7/10 and L15 53%; Freiburg 1.85 favs; 0 cards v Leipzig 29 Nov; Pokal tie 2 Dec. Stake cut to 0.25u. Index: SUPPORTS (Freiburg PPDA 37.3 MID in DE, Hoffenheim TCIX 78.8 HIGH)",
+   "stake": "0.25",
+   "book": "Bet365",
+   "pl": null
+  },
+  {
    "scout": "Early Market",
    "color": "#c084fc",
    "fixture": "SC Freiburg v TSG Hoffenheim",
@@ -86,7 +101,7 @@
    "line": "3.5",
    "price": 1.62,
    "result": "",
-   "reason": "SEEN (1.62 on 2 Dec, unchanged). Best: Bet365 1.62 (avg 1.57, 3 books). Freiburg concede 4+ in 60% of L10. Kabak, Rots banned; Hajdari, Hranac, Gendrey, Burger, De Cat out. Freiburg played cup midweek. Index: SUPPORTS (TSG NEC 70/Pace 79 HIGH; SCF Pace 28 LOW)",
+   "reason": "SEEN (1.62 on 2 & 3 Dec, unchanged). Best: Betfred 1.62 (avg 1.59, 9 books; B365 not fresh). Freiburg concede 4+ in 60% of L10 (50% in Bundesliga). Kabak, Rots banned; several Freiburg defenders out. Index: SUPPORTS (TSG NEC 70/Pace 79 HIGH; SCF Pace 28 LOW)",
    "stake": "",
    "book": "Bet365",
    "pl": null
@@ -116,7 +131,7 @@
    "line": "1.5",
    "price": 1.67,
    "result": "",
-   "reason": "SEEN (1.67 B365 on 2 Dec). Best: BetMGM UK 1.66 (avg 1.63, 3 books). HSV keep opponents under 2 in 50% of L10. Union without Khedira, Skov, Uduokhai, Nsoki, Markgraf. Index: SUPPORTS (FCU NEC 19 LOW/Pace 65 MID; HSV Pace 56 LOW)",
+   "reason": "SEEN (1.67 B365 on 2 Dec; 1.66 BetMGM on 3 Dec). Best: BetMGM UK 1.64 (avg 1.61, 3 books; B365 stale). HSV keep opponents under 2 in 50% of L10. Index: SUPPORTS (FCU NEC 19 LOW/Pace 65 MID; HSV Pace 56 LOW)",
    "stake": "",
    "book": "Bet365",
    "pl": null
@@ -154,6 +169,21 @@
   {
    "scout": "Early Market",
    "color": "#c084fc",
+   "fixture": "Eintracht Frankfurt v SV Werder Bremen",
+   "kickoff": "2026-12-05 17:30",
+   "who": "Niclas Fullkrug (Werder Bremen)",
+   "market": "Player shots on target over",
+   "line": "0.5",
+   "price": 1.4,
+   "result": "",
+   "reason": "NEW. Best: Bet365 1.40 (Super Sub; BetVictor 1.33; BetMGM UK 1.23). 12/12 since joining Bremen; L40 80% v 71.4% implied. Frankfurt allow 4.8 SoT/g at home v 4.53 avg (supports). Predicted XI, fit. Index: SUPPORTS (SVW NEC 89 HIGH/Pace 72.5 MID; SGE Pace 97 HIGH)",
+   "stake": "",
+   "book": "Bet365",
+   "pl": null
+  },
+  {
+   "scout": "Early Market",
+   "color": "#c084fc",
    "fixture": "AS Monaco v Angers",
    "kickoff": "2026-12-05 19:45",
    "who": "AS Monaco",
@@ -161,7 +191,7 @@
    "line": "7.5",
    "price": 1.5,
    "result": "",
-   "reason": "SEEN (1.50 stale on 2 Dec; now fresh). Best: BetMGM UK 1.50 (only book quoting). Angers allow under 8 in 80% of L10. Golovin, Fati, Brunner, Salisu out. Index: NEUTRAL (MON NEC 52 MID/Pace 16 LOW; ANG Pace 60 HIGH)",
+   "reason": "SEEN (1.50 on 2 & 3 Dec - shortened). Best: BetMGM UK 1.40 (avg 1.38, 2 books). Angers allow under 8 in 80% of L10. Index: NEUTRAL (MON NEC 52 MID/Pace 16 LOW; ANG Pace 60 HIGH)",
    "stake": "",
    "book": "Bet365",
    "pl": null
@@ -191,7 +221,22 @@
    "line": "1.5",
    "price": 1.47,
    "result": "",
-   "reason": "NEW. Best: BetMGM UK 1.47 (avg 1.44, 3 books; B365 stale). Everton keep opponents under 2 in 50% of L10. Bobb out; Smith Rowe, Andersen doubtful; Everton without Tarkowski (ban) and Norgaard. Index: SUPPORTS (FUL NEC 23 LOW/Pace 33 MID; EVE Pace 56 MID)",
+   "reason": "SEEN (1.47 BetMGM on 3 Dec). Best: Bet365 1.44 (avg 1.42, 3 books). Everton keep opponents under 2 in 50% of L10. Index: SUPPORTS (FUL NEC 23 LOW/Pace 33 MID; EVE Pace 56 MID)",
+   "stake": "",
+   "book": "Bet365",
+   "pl": null
+  },
+  {
+   "scout": "Early Market",
+   "color": "#c084fc",
+   "fixture": "Lazio v Atalanta",
+   "kickoff": "2026-12-06 14:00",
+   "who": "Atalanta",
+   "market": "Team cards under",
+   "line": "2.5",
+   "price": 1.62,
+   "result": "",
+   "reason": "NEW. Best: Bet365 1.62 (only book quoting under 2.5). 15/15 in Serie A, 9/10 all comps; Lazio opp L10 60%. Referee not yet named. Index: NEUTRAL (ATA PPDA 6.5 LOW; LAZ TCIX 78 HIGH)",
    "stake": "",
    "book": "Bet365",
    "pl": null
@@ -202,11 +247,11 @@
    "fixture": "Milan v Parma",
    "kickoff": "2026-12-06 19:45",
    "who": "Milan",
-   "market": "Team corners under",
-   "line": "7.5",
-   "price": 1.44,
+   "market": "Team shots under",
+   "line": "20.5",
+   "price": 1.42,
    "result": "",
-   "reason": "NEW. Best: BetMGM UK 1.44 (only book quoting; B365 not quoting). 20/20 in Serie A; Parma allow under 8 in 40% of L10. Saelemaekers, Chukwueze out; Modric doubtful. Index: NEUTRAL (MIL NEC 76 HIGH/Pace 42 MID; PAR Pace 37 LOW)",
+   "reason": "NEW. Best: BetMGM UK 1.42 (only book quoting the line; B365 not quoting). 20/20 in Serie A (avg 11.85); Parma allow under 21 in 60% of L10. Milan without Saelemaekers, Chukwueze, Bartesaghi, Gabbia. Index: NEUTRAL (MIL NEC 76 HIGH/Pace 42 MID; PAR Pace 37 LOW)",
    "stake": "",
    "book": "Bet365",
    "pl": null
