@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T08:10:10Z",
+ "updatedAt": "2026-12-05T09:20:38Z",
  "picks": [
   {
    "scout": "Matchday",
@@ -27,21 +27,6 @@
    "price": 1.44,
    "result": "",
    "reason": "Core 80.9; PSG Pace/NEC 100/100, TOU 53/71 (FR); PSG L10 avg 4.2 match goals; 1.43 vs 1.39 avg (3 books, not stale); risk: Doue, Kvaratskhelia out (already in form), Fabian Ruiz doubtful; repeat of 1 Dec KEEP",
-   "stake": "",
-   "book": "Bet365",
-   "pl": null
-  },
-  {
-   "scout": "Early Market",
-   "color": "#c084fc",
-   "fixture": "Sheffield United v West Ham United",
-   "kickoff": "2026-12-04 20:00",
-   "who": "Liam Kitching (Sheffield United)",
-   "market": "Player fouls committed over",
-   "line": "0.5",
-   "price": 1.4,
-   "result": "",
-   "reason": "Best: BetVictor 1.44 (Winamax 1.41; B365 1.33); was 1.40 (BetMGM UK) on 1 Dec. 12/13 since joining Sheff Utd; L40 75%. West Ham draw 10.78 fouls/g away v 10.88 avg (neutral). No lineup yet; fit, started 4 of last 5. Index: SUPPORTS (SHU PPDA 39 MID; WHU TCIX 96 HIGH)",
    "stake": "",
    "book": "Bet365",
    "pl": null
@@ -206,7 +191,7 @@
    "line": "1.5",
    "price": 1.47,
    "result": "",
-   "reason": "SEEN (1.47 BetMGM on 3 Dec). Best: Bet365 1.44 (avg 1.42, 3 books). Everton keep opponents under 2 in 50% of L10. Index: SUPPORTS (FUL NEC 23 LOW/Pace 33 MID; EVE Pace 56 MID)",
+   "reason": "SEEN (1.47 BetMGM on 3 Dec; 1.44 B365 on 4 Dec). Best: BetMGM UK 1.47 (avg 1.44, 3 books; B365 1.44). Everton keep opponents under 2 in 50% of L10. Smith Rowe, Andersen, Bobb out; Everton without Norgaard. Index: SUPPORTS (FUL NEC 23 LOW/Pace 33 MID; EVE Pace 56 MID)",
    "stake": "",
    "book": "Bet365",
    "pl": null
@@ -221,7 +206,37 @@
    "line": "2.5",
    "price": 1.62,
    "result": "",
-   "reason": "NEW. Best: Bet365 1.62 (only book quoting under 2.5). 15/15 in Serie A, 9/10 all comps; Lazio opp L10 60%. Referee not yet named. Index: NEUTRAL (ATA PPDA 6.5 LOW; LAZ TCIX 78 HIGH)",
+   "reason": "SEEN (1.62 B365 on 4 Dec, unchanged). Best: Bet365 1.62 (William Hill 1.55; avg 1.49, 6 books). 15/15 in Serie A (10/10), 9/10 all comps; Lazio opp L10 60%. Ref Juan Luca Sacchi. Raspadori, Carnesecchi out. Index: NEUTRAL (ATA PPDA 6.5 LOW; LAZ TCIX 78 HIGH)",
+   "stake": "",
+   "book": "Bet365",
+   "pl": null
+  },
+  {
+   "scout": "Early Market",
+   "color": "#c084fc",
+   "fixture": "Newcastle United v Sunderland",
+   "kickoff": "2026-12-06 14:00",
+   "who": "Newcastle United",
+   "market": "Team corners under",
+   "line": "6.5",
+   "price": 1.47,
+   "result": "",
+   "reason": "NEW. Best: BetMGM UK 1.47 (avg 1.42, 7 books; B365 stale). 11/11 in PL (10/10), 9/10 all comps; Sunderland allow under 7 in 80% of L10. Joelinton out; Sunderland without Xhaka, Le Fee, Brobbey, Meunier (ban). Index: SUPPORTS (NEW NEC 54 MID/Pace 36 MID; SUN Pace 32 LOW)",
+   "stake": "",
+   "book": "Bet365",
+   "pl": null
+  },
+  {
+   "scout": "Early Market",
+   "color": "#c084fc",
+   "fixture": "Milan v Parma",
+   "kickoff": "2026-12-06 19:45",
+   "who": "Milan",
+   "market": "Team corners under",
+   "line": "7.5",
+   "price": 1.44,
+   "result": "",
+   "reason": "SEEN (1.44 BetMGM on 3 Dec; 1.53 BetVictor on 4 Dec). Best: Coral 1.48 (22h old; BetMGM UK 1.45; avg 1.44, 8 books; B365 stale). 20/20 in Serie A; Parma allow under 8 in 40% of L10 (at the floor). Saelemaekers, Chukwueze, Gabbia out; ref Daniele Chiffi. Index: NEUTRAL (MIL NEC 76 HIGH/Pace 42 MID; PAR Pace 37 LOW)",
    "stake": "",
    "book": "Bet365",
    "pl": null
@@ -236,10 +251,25 @@
    "line": "20.5",
    "price": 1.42,
    "result": "",
-   "reason": "NEW. Best: BetMGM UK 1.42 (only book quoting the line; B365 not quoting). 20/20 in Serie A (avg 11.85); Parma allow under 21 in 60% of L10. Milan without Saelemaekers, Chukwueze, Bartesaghi, Gabbia. Index: NEUTRAL (MIL NEC 76 HIGH/Pace 42 MID; PAR Pace 37 LOW)",
+   "reason": "SEEN (1.42 BetMGM on 4 Dec, unchanged). Best: BetMGM UK 1.42 (only book quoting the line; B365 stale). 20/20 in Serie A; Parma allow under 21 in 60% of L10. Correlated with Milan corners. Index: NEUTRAL (MIL NEC 76 HIGH/Pace 42 MID; PAR Pace 37 LOW)",
    "stake": "",
    "book": "Bet365",
    "pl": null
+  },
+  {
+   "scout": "Early Market",
+   "color": "#c084fc",
+   "fixture": "Sheffield United v West Ham United",
+   "kickoff": "2026-12-04 20:00",
+   "who": "Liam Kitching (Sheffield United)",
+   "market": "Player fouls committed over",
+   "line": "0.5",
+   "price": 1.4,
+   "result": "won",
+   "reason": "Best: BetVictor 1.44 (Winamax 1.41; B365 1.33); was 1.40 (BetMGM UK) on 1 Dec. 12/13 since joining Sheff Utd; L40 75%. West Ham draw 10.78 fouls/g away v 10.88 avg (neutral). No lineup yet; fit, started 4 of last 5. Index: SUPPORTS (SHU PPDA 39 MID; WHU TCIX 96 HIGH) (P/L counted on first KEEP line)",
+   "stake": "",
+   "book": "Bet365",
+   "pl": 0.4
   },
   {
    "scout": "Cards & Fouls",
