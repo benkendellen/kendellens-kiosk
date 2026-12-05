@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T09:20:38Z",
+ "updatedAt": "2026-12-05T10:22:25Z",
  "picks": [
   {
    "scout": "Matchday",
@@ -12,21 +12,6 @@
    "price": 1.67,
    "result": "",
    "reason": "Best: Sky Bet 1.67 (Paddy Power 1.65, avg 1.60; B365 not quoting). Early 1.80 PP shortened; outlier flag resolved. Coventry concede 5+ in 40% of L10. Correlated with Coventry under. Index: SUPPORTS (Ips NEC 53.8 MID, Pace 52.2 MID; Cov Pace 27.0 LOW)",
-   "stake": "",
-   "book": "Bet365",
-   "pl": null
-  },
-  {
-   "scout": "Overs",
-   "color": "#f472b6",
-   "fixture": "Toulouse v PSG",
-   "kickoff": "2026-12-04 19:45",
-   "who": "Match",
-   "market": "Goals",
-   "line": "Over 2.5",
-   "price": 1.44,
-   "result": "",
-   "reason": "Core 80.9; PSG Pace/NEC 100/100, TOU 53/71 (FR); PSG L10 avg 4.2 match goals; 1.43 vs 1.39 avg (3 books, not stale); risk: Doue, Kvaratskhelia out (already in form), Fabian Ruiz doubtful; repeat of 1 Dec KEEP",
    "stake": "",
    "book": "Bet365",
    "pl": null
@@ -227,6 +212,21 @@
    "pl": null
   },
   {
+   "scout": "Cards & Fouls",
+   "color": "#f5c84b",
+   "fixture": "Juventus v Udinese (Serie A)",
+   "kickoff": "2026-12-06 17:00",
+   "who": "Juventus",
+   "market": "Team cards",
+   "line": "Over 0.5",
+   "price": 1.5,
+   "result": "",
+   "reason": "Juve 8/10 over 0.5 L10 all comps (1.4 cards/g; home 4/5), Udinese opponents 7/10 L10 (5/5 L5) v 66.7% implied. Ref Abisso strict: 4.6 cards/g L10 (2.0/g to home sides, both teams carded 7/10), 4.96 cards/g and 27.2 fouls/g over 106 games. Best: William Hill 1.50 (17h old; avg 1.41 over 6 books; B365 1.44, feed 2 days old). Risk: Juve 1.42 favs, 0 cards v Venezia and Lecce; Kolo Muani banned. Index: SUPPORTS (Juventus PPDA 81.0 HIGH in IT, Udinese TCIX 39.7 MID)",
+   "stake": "0.25",
+   "book": "Bet365",
+   "pl": null
+  },
+  {
    "scout": "Early Market",
    "color": "#c084fc",
    "fixture": "Milan v Parma",
@@ -257,6 +257,36 @@
    "pl": null
   },
   {
+   "scout": "Overs",
+   "color": "#f472b6",
+   "fixture": "Man Utd v RB Leipzig",
+   "kickoff": "2026-12-08 20:00",
+   "who": "Match",
+   "market": "Goals",
+   "line": "Over 3.5",
+   "price": 1.93,
+   "result": "",
+   "reason": "Core 85.4; RBL Pace/NEC 98.7/95.8, MUN Pace 81.0 (whole file); L10 avg 4.0 / 4.6 match goals; PP and ABC 1.85 (not stale); risk: needs 4+ goals, Tielemans (MUN M) suspended, Sesko still out (in form)",
+   "stake": "",
+   "book": "Bet365",
+   "pl": null
+  },
+  {
+   "scout": "Overs",
+   "color": "#f472b6",
+   "fixture": "Aston Villa v PSG",
+   "kickoff": "2026-12-08 20:00",
+   "who": "Match",
+   "market": "Goals",
+   "line": "Over 2.5",
+   "price": 1.44,
+   "result": "",
+   "reason": "Core 80.8; PSG Pace/NEC 98.0/99.6 (whole file); BetMGM also 1.44, PP 1.40 (not stale); risk: price near band floor, Villa team news not confirmed, Kvaratskhelia out long-term (in form)",
+   "stake": "",
+   "book": "Bet365",
+   "pl": null
+  },
+  {
    "scout": "Early Market",
    "color": "#c084fc",
    "fixture": "Sheffield United v West Ham United",
@@ -270,6 +300,21 @@
    "stake": "",
    "book": "Bet365",
    "pl": 0.4
+  },
+  {
+   "scout": "Overs",
+   "color": "#f472b6",
+   "fixture": "Toulouse v PSG",
+   "kickoff": "2026-12-04 19:45",
+   "who": "Match",
+   "market": "Goals",
+   "line": "Over 2.5",
+   "price": 1.44,
+   "result": "lost",
+   "reason": "Core 80.9; PSG Pace/NEC 100/100, TOU 53/71 (FR); PSG L10 avg 4.2 match goals; 1.43 vs 1.39 avg (3 books, not stale); risk: Doue, Kvaratskhelia out (already in form), Fabian Ruiz doubtful; repeat of 1 Dec KEEP (P/L counted on first KEEP line)",
+   "stake": "",
+   "book": "Bet365",
+   "pl": -1.0
   },
   {
    "scout": "Cards & Fouls",
