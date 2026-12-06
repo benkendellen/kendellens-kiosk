@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T09:17:37Z",
+ "updatedAt": "2026-12-06T10:18:47Z",
  "picks": [
   {
    "scout": "Matchday",
@@ -152,6 +152,21 @@
    "pl": null
   },
   {
+   "scout": "Cards & Fouls",
+   "color": "#f5c84b",
+   "fixture": "Millwall v Sheffield United (Championship)",
+   "kickoff": "2026-12-08 19:45",
+   "who": "Liam Kitching (Sheffield United)",
+   "market": "Player fouls",
+   "line": "Over 0.5",
+   "price": 1.45,
+   "result": "",
+   "reason": "L10 10/10, L20 17/20 (1.4/start), away 9/9 in L20 v 69% implied; 9 starts + 1 sub in last 10 apps, 78 min v West Ham 4 Dec; The Den is a hostile away ground. Best: Winamax 1.45 (BetMGM UK 1.42 within 5%; no B365). Risk: Millwall commit 10.78 fouls/g at home v 11.32 avg (neutral); no XI, ref TBC; bottom of band. Index: NEUTRAL (Sheff Utd PPDA 39.3 MID, Millwall TCIX 37.9 MID)",
+   "stake": "0.5",
+   "book": "Bet365",
+   "pl": null
+  },
+  {
    "scout": "Early Market",
    "color": "#c084fc",
    "fixture": "Millwall v Sheffield United",
@@ -167,6 +182,21 @@
    "pl": null
   },
   {
+   "scout": "Cards & Fouls",
+   "color": "#f5c84b",
+   "fixture": "Birmingham City v Watford (Championship)",
+   "kickoff": "2026-12-08 20:00",
+   "who": "Tomoki Iwata (Birmingham City)",
+   "market": "Player fouls",
+   "line": "Over 0.5",
+   "price": 1.48,
+   "result": "",
+   "reason": "L10 9/10 all comps, L15 87% (1.3/game) v 67.6% implied; 10/10 starts. Best: Winamax 1.48 (BetMGM UK 1.45 within 5%; no B365). Watford's away opponents commit 11.22 fouls/g v 10.96 avg (neutral). Risk: Birmingham likely to have the ball (Watford TCIX 14.1); his last pick drifted 1.45 -> 1.56 with no news; no XI, ref TBC. Stake 0.25u. Index: NEUTRAL (Birmingham PPDA 76.3 HIGH, Watford TCIX 14.1 LOW)",
+   "stake": "0.25",
+   "book": "Bet365",
+   "pl": null
+  },
+  {
    "scout": "Overs",
    "color": "#f472b6",
    "fixture": "Man Utd v RB Leipzig",
@@ -176,7 +206,7 @@
    "line": "Over 3.5",
    "price": 1.93,
    "result": "",
-   "reason": "Core 85.4; RBL Pace/NEC 98.7/95.8, MUN Pace 81.0 (whole file); L10 avg 4.0 / 4.6 match goals; PP and ABC 1.85 (not stale); risk: needs 4+ goals, Tielemans (MUN M) suspended, Sesko still out (in form)",
+   "reason": "Core 85.4; RBL Pace/NEC 98.7/95.8, MUN Pace 81.0 (whole file); L10 avg 4.2 / 4.5 match goals; Bet365 1.85, avg 1.84 over 4 books (not stale); risk: needs 4+ goals, Tielemans (MUN M) suspended, Sesko out, RBL lost 1-3 to Mainz Sat; repeat of 5 Dec KEEP",
    "stake": "",
    "book": "Bet365",
    "pl": null
@@ -191,7 +221,22 @@
    "line": "Over 2.5",
    "price": 1.44,
    "result": "",
-   "reason": "Core 80.8; PSG Pace/NEC 98.0/99.6 (whole file); BetMGM also 1.44, PP 1.40 (not stale); risk: price near band floor, Villa team news not confirmed, Kvaratskhelia out long-term (in form)",
+   "reason": "Core 80.8; PSG Pace/NEC 98.0/99.6 (whole file); L10 avg 3.3 / 3.8 match goals; avg 1.44 over 3 books (not stale); risk: price near band floor, PSG won 0-2 at Toulouse (under), Doue, Kvaratskhelia, Fabian Ruiz out; repeat of 5 Dec KEEP",
+   "stake": "",
+   "book": "Bet365",
+   "pl": null
+  },
+  {
+   "scout": "Overs",
+   "color": "#f472b6",
+   "fixture": "LASK v Fenerbahce",
+   "kickoff": "2026-12-09 20:00",
+   "who": "Match",
+   "market": "Goals",
+   "line": "Over 2.5",
+   "price": 1.5,
+   "result": "",
+   "reason": "Core 82.0; LASK Pace/NEC 73.2/94.9, FEN 76.3/83.5 (whole file); L10 avg 3.8 / 3.7 match goals; avg 1.47 over 3 books (not stale); risk: both played Sat 5 Dec (not yet in StatsHub L10), Harakate (LASK F) and Asensio (FEN M) out",
    "stake": "",
    "book": "Bet365",
    "pl": null
