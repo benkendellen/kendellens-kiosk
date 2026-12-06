@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T10:18:47Z",
+ "updatedAt": "2026-12-06T12:12:02Z",
  "picks": [
   {
    "scout": "Matchday",
@@ -13,36 +13,6 @@
    "result": "",
    "reason": "Best: Sky Bet 1.67 (Paddy Power 1.65, avg 1.60; B365 not quoting). Early 1.80 PP shortened; outlier flag resolved. Coventry concede 5+ in 40% of L10. Correlated with Coventry under. Index: SUPPORTS (Ips NEC 53.8 MID, Pace 52.2 MID; Cov Pace 27.0 LOW)",
    "stake": "",
-   "book": "Bet365",
-   "pl": null
-  },
-  {
-   "scout": "Cards & Fouls",
-   "color": "#f5c84b",
-   "fixture": "SC Freiburg v TSG Hoffenheim (Bundesliga)",
-   "kickoff": "2026-12-05 14:30",
-   "who": "SC Freiburg",
-   "market": "Team cards",
-   "line": "Over 1.5",
-   "price": 1.8,
-   "result": "",
-   "reason": "Recheck of early KEEP (Betfred 1.80; Betfred feed 2 days old, best now BetMGM UK 1.83 = drifted slightly). Proj (Freiburg 2.3 + Hoffenheim opp 3.0)/2 = 2.65 v 54.6% implied; Hoffenheim press (PPDA 95.3) and their opponents commit 11.6 fouls/g. Ref Osmers 4.2 cards/g L10, 2.2/g to home sides, both teams carded 9/10. Best: BetMGM UK 1.83 (13 min old; avg 1.77 over 6 books; B365 under 1.5 2.00). Risk: Freiburg commit only 10.6 fouls/g; 0 cards v Leipzig 29 Nov; 1.81 favourites; Pokal 2 Dec. XI predicted. Index: SUPPORTS (Freiburg PPDA 37.3 MID in DE, Hoffenheim TCIX 78.8 HIGH) (P/L counted on first KEEP line)",
-   "stake": "0.25",
-   "book": "Bet365",
-   "pl": null
-  },
-  {
-   "scout": "Cards & Fouls",
-   "color": "#f5c84b",
-   "fixture": "Nottingham Forest v Brighton & Hove Albion (PL)",
-   "kickoff": "2026-12-05 17:30",
-   "who": "Match",
-   "market": "Total cards",
-   "line": "Over 4.5",
-   "price": 1.91,
-   "result": "",
-   "reason": "Recheck of early KEEP (Betfred 1.91; Betfred feed now 2 days old so closing taken at best price, unchanged). Ref Kavanagh strict: 4.9 cards/g L10, 7/10 over 4.5, 9/10 both teams carded, 3.4 cards/g in 2nd halves; PL 26/27 4.5/g (6 games). Proj (Forest 2.4 + Brighton opp 1.9)/2 + (Brighton 2.9 + Forest opp 1.4)/2 = 4.3 pre-ref, ~4.6 with ref. Brighton games avg 4.8 cards, Forest 3.8 (L10); fouls 13.6/g and 14.3/g. Match odds: Forest 2.80 -> 3.25, Brighton 2.50 -> 2.35 (no news found), still a contest. Best: Bet365 1.91 (12 min old; avg 1.82 over 12 books, within 5%). Risk: Kavanagh 0 cards in his last game (City v Leeds 2 Dec); Forest opponents only 1.4 cards/g; Bet365 3-way line has U5 1.91. XI predicted. Index: SUPPORTS (Forest PPDA 61.2 MID, Brighton PPDA 97.8 HIGH; TCIX gap 47.7 v 96.4) (P/L counted on first KEEP line)",
-   "stake": "0.5",
    "book": "Bet365",
    "pl": null
   },
@@ -101,7 +71,7 @@
    "line": "Over 0.5",
    "price": 1.5,
    "result": "",
-   "reason": "Juve 8/10 over 0.5 L10 all comps (1.4 cards/g; home 4/5), Udinese opponents 7/10 L10 (5/5 L5) v 66.7% implied. Ref Abisso strict: 4.6 cards/g L10 (2.0/g to home sides, both teams carded 7/10), 4.96 cards/g and 27.2 fouls/g over 106 games. Best: William Hill 1.50 (17h old; avg 1.41 over 6 books; B365 1.44, feed 2 days old). Risk: Juve 1.42 favs, 0 cards v Venezia and Lecce; Kolo Muani banned. Index: SUPPORTS (Juventus PPDA 81.0 HIGH in IT, Udinese TCIX 39.7 MID)",
+   "reason": "Juve 8/10 over 0.5 L10 all comps, Udinese opponents 7/10 L10 (5/5 L5) v 69.4% implied (+10.6pp). Ref Abisso: 4.6 cards/g L10 (2.0/g to home sides, 7/10 over 3.5), 4.96/g over 106 games. Best: Bet365 1.44 (avg 1.39 over 3 books; early WH 1.50 no longer quoting fresh). XI predicted; Kolo Muani banned, Locatelli/Thuram out. Risk: Juve 1.50 favs, Abisso Serie A 26/27 only 4.0/g (2 games). Index: SUPPORTS (Juventus PPDA 81.0 HIGH in IT, Udinese TCIX 39.7 MID)",
    "stake": "0.25",
    "book": "Bet365",
    "pl": null
@@ -272,6 +242,21 @@
    "pl": 0.53
   },
   {
+   "scout": "Cards & Fouls",
+   "color": "#f5c84b",
+   "fixture": "Nottingham Forest v Brighton & Hove Albion (PL)",
+   "kickoff": "2026-12-05 17:30",
+   "who": "Match",
+   "market": "Total cards",
+   "line": "Over 4.5",
+   "price": 1.91,
+   "result": "lost",
+   "reason": "Recheck of early KEEP (Betfred 1.91; Betfred feed now 2 days old so closing taken at best price, unchanged). Ref Kavanagh strict: 4.9 cards/g L10, 7/10 over 4.5, 9/10 both teams carded, 3.4 cards/g in 2nd halves; PL 26/27 4.5/g (6 games). Proj (Forest 2.4 + Brighton opp 1.9)/2 + (Brighton 2.9 + Forest opp 1.4)/2 = 4.3 pre-ref, ~4.6 with ref. Brighton games avg 4.8 cards, Forest 3.8 (L10); fouls 13.6/g and 14.3/g. Match odds: Forest 2.80 -> 3.25, Brighton 2.50 -> 2.35 (no news found), still a contest. Best: Bet365 1.91 (12 min old; avg 1.82 over 12 books, within 5%). Risk: Kavanagh 0 cards in his last game (City v Leeds 2 Dec); Forest opponents only 1.4 cards/g; Bet365 3-way line has U5 1.91. XI predicted. Index: SUPPORTS (Forest PPDA 61.2 MID, Brighton PPDA 97.8 HIGH; TCIX gap 47.7 v 96.4) (P/L counted on first KEEP line) (P/L counted on first KEEP line)",
+   "stake": "0.5",
+   "book": "Bet365",
+   "pl": -0.5
+  },
+  {
    "scout": "Early Market",
    "color": "#c084fc",
    "fixture": "Eintracht Frankfurt v SV Werder Bremen",
@@ -285,6 +270,21 @@
    "stake": "",
    "book": "Bet365",
    "pl": 0.4
+  },
+  {
+   "scout": "Cards & Fouls",
+   "color": "#f5c84b",
+   "fixture": "SC Freiburg v TSG Hoffenheim (Bundesliga)",
+   "kickoff": "2026-12-05 14:30",
+   "who": "SC Freiburg",
+   "market": "Team cards",
+   "line": "Over 1.5",
+   "price": 1.8,
+   "result": "won",
+   "reason": "Recheck of early KEEP (Betfred 1.80; Betfred feed 2 days old, best now BetMGM UK 1.83 = drifted slightly). Proj (Freiburg 2.3 + Hoffenheim opp 3.0)/2 = 2.65 v 54.6% implied; Hoffenheim press (PPDA 95.3) and their opponents commit 11.6 fouls/g. Ref Osmers 4.2 cards/g L10, 2.2/g to home sides, both teams carded 9/10. Best: BetMGM UK 1.83 (13 min old; avg 1.77 over 6 books; B365 under 1.5 2.00). Risk: Freiburg commit only 10.6 fouls/g; 0 cards v Leipzig 29 Nov; 1.81 favourites; Pokal 2 Dec. XI predicted. Index: SUPPORTS (Freiburg PPDA 37.3 MID in DE, Hoffenheim TCIX 78.8 HIGH) (P/L counted on first KEEP line) (P/L counted on first KEEP line)",
+   "stake": "0.25",
+   "book": "Bet365",
+   "pl": 0.2
   },
   {
    "scout": "Early Market",
@@ -1107,36 +1107,6 @@
    "price": 1.4,
    "result": "lost",
    "reason": "Lech allow 17 shots away v 14.58 avg. Risk: didn't start last game.",
-   "stake": "",
-   "book": "Bet365",
-   "pl": -1.0
-  },
-  {
-   "scout": "Matchday",
-   "color": "#60a5fa",
-   "fixture": "Atlético Madrid v Viking FK",
-   "kickoff": "2026-11-25 20:00",
-   "who": "Peter Christiansen (Viking)",
-   "market": "Player shots",
-   "line": "Over 1.5",
-   "price": 1.73,
-   "result": "void",
-   "reason": "Settled void (came off the bench). 10/10 at 3.0 avg incl. UCL. Risk: big step up away at Atlético; model gives Viking 0.7 goals.",
-   "stake": "",
-   "book": "Bet365",
-   "pl": 0.0
-  },
-  {
-   "scout": "Matchday",
-   "color": "#60a5fa",
-   "fixture": "Bolton v West Brom",
-   "kickoff": "2026-11-25 19:45",
-   "who": "Callum Styles (WBA)",
-   "market": "Player shots",
-   "line": "Over 0.5",
-   "price": 1.4,
-   "result": "lost",
-   "reason": "Shot in all of last 11 starts; Bolton concede above-average shots at home (13.25 v 12.38 avg).",
    "stake": "",
    "book": "Bet365",
    "pl": -1.0
