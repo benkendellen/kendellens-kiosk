@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T10:03:45Z",
+ "updatedAt": "2026-12-07T12:31:43Z",
  "picks": [
   {
    "scout": "Matchday",
@@ -19,15 +19,15 @@
   {
    "scout": "Cards & Fouls",
    "color": "#f5c84b",
-   "fixture": "Juventus v Udinese (Serie A)",
-   "kickoff": "2026-12-06 17:00",
-   "who": "Juventus",
-   "market": "Team cards",
-   "line": "Over 0.5",
-   "price": 1.5,
+   "fixture": "Venezia v Sassuolo (Serie A)",
+   "kickoff": "2026-12-07 17:30",
+   "who": "Match",
+   "market": "Total cards",
+   "line": "Under 3.5",
+   "price": 1.8,
    "result": "",
-   "reason": "Juve 8/10 over 0.5 L10 all comps, Udinese opponents 7/10 L10 (5/5 L5) v 69.4% implied (+10.6pp). Ref Abisso: 4.6 cards/g L10 (2.0/g to home sides, 7/10 over 3.5), 4.96/g over 106 games. Best: Bet365 1.44 (avg 1.39 over 3 books; early WH 1.50 no longer quoting fresh). XI predicted; Kolo Muani banned, Locatelli/Thuram out. Risk: Juve 1.50 favs, Abisso Serie A 26/27 only 4.0/g (2 games). Index: SUPPORTS (Juventus PPDA 81.0 HIGH in IT, Udinese TCIX 39.7 MID)",
-   "stake": "0.25",
+   "reason": "NEW. Best: BoyleSports 1.80 (5h old); BetVictor 1.73 within 5%; B365 1.73 (2 days old); avg 1.66 over 10 books. Projection (Venezia 1.8 + Sassuolo opp 1.6)/2 + (Sassuolo 1.5 + Venezia opp 1.1)/2 = 3.0; Venezia games 2.9 cards/g, Sassuolo 3.1 (L10). Ref Daniele Doveri lenient: 2.9 cards/g L10, 7/10 at 3 or fewer, 0 reds. Risk: relegation six-pointer (Venezia 20th, Sassuolo winless in 10); Doveri 3.78/g over 134 games. XIs predicted. Index: SUPPORTS (VEN PPDA 5.6 LOW, SAS PPDA 4.5 LOW; TCIX 33.7 LOW / 35.3 MID in IT)",
+   "stake": "0.5",
    "book": "Bet365",
    "pl": null
   },
@@ -285,6 +285,21 @@
    "stake": "",
    "book": "Bet365",
    "pl": 0.42
+  },
+  {
+   "scout": "Cards & Fouls",
+   "color": "#f5c84b",
+   "fixture": "Juventus v Udinese (Serie A)",
+   "kickoff": "2026-12-06 17:00",
+   "who": "Juventus",
+   "market": "Team cards",
+   "line": "Over 0.5",
+   "price": 1.5,
+   "result": "lost",
+   "reason": "Juve 8/10 over 0.5 L10 all comps, Udinese opponents 7/10 L10 (5/5 L5) v 69.4% implied (+10.6pp). Ref Abisso: 4.6 cards/g L10 (2.0/g to home sides, 7/10 over 3.5), 4.96/g over 106 games. Best: Bet365 1.44 (avg 1.39 over 3 books; early WH 1.50 no longer quoting fresh). XI predicted; Kolo Muani banned, Locatelli/Thuram out. Risk: Juve 1.50 favs, Abisso Serie A 26/27 only 4.0/g (2 games). Index: SUPPORTS (Juventus PPDA 81.0 HIGH in IT, Udinese TCIX 39.7 MID) (P/L counted on first KEEP line)",
+   "stake": "0.25",
+   "book": "Bet365",
+   "pl": -0.25
   },
   {
    "scout": "Early Market",
@@ -1140,21 +1155,6 @@
    "stake": "",
    "book": "Bet365",
    "pl": -1.0
-  },
-  {
-   "scout": "Matchday",
-   "color": "#60a5fa",
-   "fixture": "Lyon v Lillestrøm",
-   "kickoff": "2026-11-26 20:00",
-   "who": "Lillestrøm SK",
-   "market": "Team corners",
-   "line": "Over 2.5",
-   "price": 1.83,
-   "result": "won",
-   "reason": "9/10 and Lyon concede 3+ corners in 90% of last 10.",
-   "stake": "",
-   "book": "Bet365",
-   "pl": 0.83
   }
  ],
  "news": {
