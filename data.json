@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T12:31:43Z",
+ "updatedAt": "2026-12-08T08:24:14Z",
  "picks": [
   {
    "scout": "Matchday",
@@ -1158,162 +1158,89 @@
   }
  ],
  "news": {
-  "updatedAt": "2026-12-07T07:52:04Z",
+  "updatedAt": "2026-12-08T07:51:27Z",
   "fixtures": [
    {
-    "fixture": "Venezia v Sassuolo",
-    "competition": "Serie A",
-    "kickoff": "2026-12-07 17:30",
+    "fixture": "Viking FK v Feyenoord",
+    "competition": "UEFA Champions League",
+    "kickoff": "2026-12-08 17:45",
     "home": {
-     "name": "Venezia",
-     "color": "#111111",
-     "color2": "#f47920"
+     "name": "Viking FK",
+     "color": "#002f6c",
+     "color2": "#ffffff"
     },
     "away": {
-     "name": "Sassuolo",
-     "color": "#00a650",
-     "color2": "#000000"
-    },
-    "stories": [
-     {
-      "headline": "Venezia narrow favourites with the bookmakers",
-      "summary": "Average UK prices make Venezia slight favourites at home (about 2.23), with Sassuolo around 3.20 and the draw 3.36.",
-      "source": "StatsHub",
-      "url": "https://www.statshub.com/fixture/venezia-vs-sassuolo-mvy218/582816",
-      "publishedAt": "07 Dec 07:20",
-      "type": "preview",
-      "affects": [],
-      "video": "",
-      "graphic": {
-       "probs": [
-        42,
-        28,
-        30
-       ]
-      }
-     },
-     {
-      "headline": "Sassuolo without first-choice keeper Turati",
-      "summary": "Stefano Turati is out with a head injury picked up last week, joining Fedde Leysen and Vasilije Adžić on Sassuolo's absentee list. Venezia are missing only defender Bartol Franjić.",
-      "source": "StatsHub",
-      "url": "https://www.statshub.com/fixture/venezia-vs-sassuolo-mvy218/582816",
-      "publishedAt": "07 Dec 06:17",
-      "type": "injury",
-      "affects": [],
-      "video": "",
-      "graphic": {
-       "team": "away",
-       "position": "GK",
-       "status": "out"
-      }
-     },
-     {
-      "headline": "Daniele Doveri appointed referee",
-      "summary": "Doveri has shown 2.9 cards per game over his last 10 matches, with only three of them going over 3.5 cards.",
-      "source": "StatsHub",
-      "url": "https://www.statshub.com/referee/doveri-daniele",
-      "publishedAt": "07 Dec",
-      "type": "referee",
-      "affects": [],
-      "video": "",
-      "graphic": {
-       "referee": "Daniele Doveri",
-       "refCardsPerGame": 2.9
-      }
-     },
-     {
-      "headline": "Kike Pérez kept in Venezia midfield for Sassuolo visit",
-      "summary": "Fantamaster's predicted XIs have Venezia in a 3-5-2 with Hainaut, Kike Pérez and Sohm in midfield, while Sassuolo line up 4-3-3 with Muric in goal.",
-      "source": "Fantamaster",
-      "url": "https://www.fantamaster.it/probabili-formazioni-venezia-sassuolo-14-giornata-seriea-2026-2027/",
-      "publishedAt": "05 Dec",
-      "type": "lineup",
-      "affects": [
-       "Kike Pérez fouls o1.5"
-      ],
-      "video": "",
-      "graphic": {
-       "team": "home",
-       "formation": "3-5-2"
-      }
-     }
-    ]
-   },
-   {
-    "fixture": "Sevilla v Málaga",
-    "competition": "LaLiga",
-    "kickoff": "2026-12-07 20:00",
-    "home": {
-     "name": "Sevilla",
-     "color": "#ffffff",
-     "color2": "#d71920"
-    },
-    "away": {
-     "name": "Málaga",
-     "color": "#3fa9f5",
+     "name": "Feyenoord",
+     "color": "#e3001b",
      "color2": "#ffffff"
     },
     "stories": [
      {
-      "headline": "Sevilla strong favourites in Andalusian derby",
-      "summary": "Sevilla are heavy favourites at around 1.43 on average. StatsHub's predicted XIs have Sevilla in a 4-2-3-1 against a Málaga 3-4-2-1.",
-      "source": "StatsHub",
-      "url": "https://www.statshub.com/fixture/sevilla-vs-malaga-mvxqsa/582685",
-      "publishedAt": "07 Dec 07:20",
+      "headline": "Valente expected on the left of Feyenoord's 4-3-3",
+      "summary": "1908.nl's predicted Feyenoord XI has Valente in the front three with Ferri; Hadj Moussa missed the final session, while Zechiel and Vanhoutte trained.",
+      "source": "1908.nl",
+      "url": "https://1908.nl/artikelen/matchday-feyenoord-op-zoek-naar-de-broodnodige-3-punten-in-noorwegen",
+      "publishedAt": "07 Dec 23:00",
+      "type": "lineup",
+      "affects": [
+       "Luciano Valente fouls won o0.5"
+      ],
+      "video": "",
+      "graphic": {
+       "team": "away",
+       "formation": "4-3-3"
+      }
+     },
+     {
+      "headline": "Viking missing three defenders as Feyenoord seek three points",
+      "summary": "Viking are without Roseth, Bjorshol and D'Agostino through injury and Falchener through suspension; for Feyenoord, Zechiel is a doubt and Valente is in the probable attack.",
+      "source": "FutbolFantasy",
+      "url": "https://www.futbolfantasy.com/champions/noticias/156737-posibles-alineaciones-y-previa-fantasy-del-viking-feyenoord",
+      "publishedAt": "07 Dec 21:17",
       "type": "preview",
-      "affects": [],
+      "affects": [
+       "Luciano Valente fouls won o0.5"
+      ],
       "video": "",
       "graphic": {
        "probs": [
-        66,
-        21,
-        13
+        44,
+        24,
+        32
        ]
       }
      },
      {
-      "headline": "Francisco Hernández Maeso appointed referee",
-      "summary": "Hernández Maeso averages 4.4 cards per game over his last 10, and 4.75 in eight LaLiga games this season.",
-      "source": "StatsHub",
-      "url": "https://www.statshub.com/referee/hernandez-maeso-francisco",
+      "headline": "Hadj Moussa ruled out of trip to Stavanger",
+      "summary": "Van Bronckhorst confirmed the winger will miss Tuesday after going off against Willem II; Goal predicts Nelson on the right and Valente on the left.",
+      "source": "Goal",
+      "url": "https://www.goal.com/en/news/predicted-feyenoord-line-up-van-bronckhorst-picks-hadj-moussa-replacement/blt8108495172fba03f",
       "publishedAt": "07 Dec",
-      "type": "referee",
-      "affects": [],
-      "video": "",
-      "graphic": {
-       "referee": "Francisco Hernández Maeso",
-       "refCardsPerGame": 4.4
-      }
-     },
-     {
-      "headline": "Málaga lose Dotor to muscle injury",
-      "summary": "Málaga travel without Julen Lobete, Rafita and Aarón Ochoa, and Carlos Dotor is now listed out after going off early in the cup tie.",
-      "source": "Comuniate",
-      "url": "https://www.comuniate.com/noticias/39435/sevilla-malaga-previa-alineaciones-probables-y-consejos-fantasy-jornada-15-de-laliga",
-      "publishedAt": "04 Dec 11:30",
-      "type": "team-news",
-      "affects": [],
+      "type": "injury",
+      "affects": [
+       "Luciano Valente fouls won o0.5"
+      ],
       "video": "",
       "graphic": {
        "team": "away",
-       "position": "CM",
+       "position": "RW",
        "status": "out"
       }
      },
      {
-      "headline": "Sevilla attackers Vargas, Guridi and Fofana are fitness doubts",
-      "summary": "García Plaza rested his first XI in the cup, but Rubén Vargas, Jon Guridi and Yanis Fofana trained apart this week and their fitness will decide whether his usual side can start.",
-      "source": "El Gol Digital",
-      "url": "https://www.elgoldigital.com/futbol/sevilla-fc/sevilla-malaga-posible-alineacion-garcia-plaza-laliga/",
-      "publishedAt": "04 Dec 08:00",
-      "type": "lineup",
+      "headline": "Andrea Colombo to referee in Stavanger",
+      "summary": "StatsHub lists Italian official Andrea Colombo for the game; he averages 5.04 cards per game over 124 matches, a whistle-happy profile.",
+      "source": "StatsHub",
+      "url": "https://www.statshub.com/referee/andrea-colombo",
+      "publishedAt": "",
+      "type": "referee",
       "affects": [
-       "Sevilla u7.5 SoT"
+       "Luciano Valente fouls won o0.5"
       ],
       "video": "",
       "graphic": {
-       "team": "home",
-       "formation": "4-2-3-1"
+       "referee": "Andrea Colombo",
+       "refCardsPerGame": 5.04
       }
      }
     ]
@@ -1324,82 +1251,98 @@
     "kickoff": "2026-12-08 17:45",
     "home": {
      "name": "Villarreal",
-     "color": "#ffe600",
+     "color": "#ffe500",
      "color2": "#005187"
     },
     "away": {
      "name": "Sabah FK",
-     "color": "#002f6c",
-     "color2": "#ffffff"
+     "color": "#1a1a1a",
+     "color2": "#e4007c"
     },
     "stories": [
      {
-      "headline": "Villarreal tipped to see off Sabah 2-0",
-      "summary": "Sports Mole expects a 2-0 home win. Villarreal are without Alassane Diatta and long-term absentees, and Renato Veiga is working back from a knee problem; Sabah are missing suspended defender Aden McCarthy.",
-      "source": "Sports Mole",
-      "url": "https://www.sportsmole.co.uk/football/villarreal/preview/villarreal-vs-sabah-prediction-team-news-lineups_610661.html",
-      "publishedAt": "07 Dec 00:24",
-      "type": "preview",
+      "headline": "Villarreal tipped to rotate after Real Sociedad win",
+      "summary": "FutbolFantasy expects changes, with Luiz Junior possibly in goal and Ayoze Perez back in the XI; Foyth and Akhomach are back training but unlikely to start, while Veiga, Diatta and Saliba are out.",
+      "source": "FutbolFantasy",
+      "url": "https://www.futbolfantasy.com/champions/noticias/156733-posibles-alineaciones-y-previa-fantasy-del-villarreal-sabah",
+      "publishedAt": "07 Dec 20:35",
+      "type": "lineup",
       "affects": [
-       "Villarreal u3.5 goals"
+       "Villarreal u3.5 goals",
+       "Villarreal u9.5 SoT",
+       "Villarreal u7.5 corners"
       ],
+      "video": "",
+      "graphic": {}
+     },
+     {
+      "headline": "Villarreal on a four-game winning run before visit of in-form Sabah",
+      "summary": "EFE's preview notes Sabah top their domestic league and won their last three, but are without suspended defender Aden McCarthy; Villarreal sit on 6 points in the league phase.",
+      "source": "Infobae (EFE)",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/07/el-villarreal-afronta-ante-el-sabah-un-partido-clave-para-sus-opciones-de-clasificacion/",
+      "publishedAt": "07 Dec 14:30",
+      "type": "preview",
+      "affects": [],
       "video": "",
       "graphic": {
        "probs": [
-        81,
-        12,
+        82,
+        11,
         7
        ]
       }
      },
      {
-      "headline": "Irfan Peljto appointed referee",
-      "summary": "UEFA has named Bosnia's Irfan Peljto. He averages 4.5 cards per game over his last 10 and 5.0 in four Champions League games this season.",
-      "source": "StatsHub",
-      "url": "https://www.statshub.com/referee/irfan-peljto",
-      "publishedAt": "07 Dec",
+      "headline": "Irfan Peljto takes charge at La Ceramica",
+      "summary": "UEFA has appointed Bosnian referee Irfan Peljto, with Tiago Martins on VAR. He averages 4.29 cards a game across 86 matches on StatsHub's record.",
+      "source": "UEFA",
+      "url": "https://www.uefa.com/uefachampionsleague/match/2049649--villarreal-vs-sabah/matchinfo/",
+      "publishedAt": "",
       "type": "referee",
       "affects": [],
       "video": "",
       "graphic": {
        "referee": "Irfan Peljto",
-       "refCardsPerGame": 4.5
+       "refCardsPerGame": 4.29
       }
-     },
-     {
-      "headline": "Villarreal's shaky home Champions League record",
-      "summary": "UEFA's match notes say Villarreal have won just once in their last seven home Champions League games and conceded in all seven, while Sabah have lost their last three league-phase matches.",
-      "source": "UEFA",
-      "url": "https://es.uefa.com/uefachampionsleague/news/02ac-223a13f09471-09f32da1d048-1000--los-datos-y-estadisticas-del-villarreal-sabah-de-la-jornada/",
-      "publishedAt": "06 Dec",
-      "type": "preview",
-      "affects": [],
-      "video": "",
-      "graphic": {}
      }
     ]
    },
    {
     "fixture": "Millwall v Sheffield United",
-    "competition": "Championship",
+    "competition": "EFL Championship",
     "kickoff": "2026-12-08 19:45",
     "home": {
      "name": "Millwall",
-     "color": "#001d5e",
+     "color": "#0b1f4b",
      "color2": "#ffffff"
     },
     "away": {
      "name": "Sheffield United",
      "color": "#ee2737",
-     "color2": "#ffffff"
+     "color2": "#000000"
     },
     "stories": [
      {
-      "headline": "Little to split the sides in the betting",
-      "summary": "Average UK prices have Millwall slight favourites at The Den (about 2.42) with Sheffield United around 2.84.",
+      "headline": "David Webb to referee at The Den",
+      "summary": "Webb takes charge of Millwall v Sheffield United. He has shown 2.0 cards per game over his last 10 matches (3.07 across 270 on record).",
       "source": "StatsHub",
+      "url": "https://www.statshub.com/referee/david-webb",
+      "publishedAt": "08 Dec",
+      "type": "referee",
+      "affects": [],
+      "video": "",
+      "graphic": {
+       "referee": "David Webb",
+       "refCardsPerGame": 2.0
+      }
+     },
+     {
+      "headline": "Markets see a tight one at The Den",
+      "summary": "Average UK bookmaker prices make Millwall slight favourites, with Sheffield United close behind and the draw well backed.",
+      "source": "StatsHub odds",
       "url": "https://www.statshub.com/fixture/millwall-vs-sheffield-united-mvxsie/582760",
-      "publishedAt": "07 Dec 07:20",
+      "publishedAt": "08 Dec",
       "type": "preview",
       "affects": [],
       "video": "",
@@ -1412,11 +1355,25 @@
       }
      },
      {
-      "headline": "Kitching now listed doubtful with muscle problem",
-      "summary": "Liam Kitching has been added to Sheffield United's injury list as a doubt, alongside Tahith Chong and Romelle Donovan, while Japhet Tanganga serves a one-match ban.",
-      "source": "StatsHub",
-      "url": "https://www.statshub.com/fixture/millwall-vs-sheffield-united-mvxsie/582760",
-      "publishedAt": "07 Dec 05:41",
+      "headline": "Wilder rules out Chong and Donovan",
+      "summary": "Sheffield United will be without Tahith Chong and Romelle Donovan, with One, Doherty, Rothwell and Shackleton also missing. Millwall arrive buoyed by Josh Coburn's double at Watford.",
+      "source": "Dave.sport",
+      "url": "https://dave.sport/news/millwall-vs-sheffield-united-preview-coburn-injury-test/",
+      "publishedAt": "07 Dec",
+      "type": "team-news",
+      "affects": [],
+      "video": "",
+      "graphic": {
+       "team": "away",
+       "status": "out"
+      }
+     },
+     {
+      "headline": "Kitching a doubt after going off against West Ham",
+      "summary": "Liam Kitching was forced off in Friday's draw and is left out of Sports Mole's predicted XI, with Jamal Baptiste tipped to deputise. Tanganga is suspended; Sports Mole predicts 1-1.",
+      "source": "Sports Mole",
+      "url": "https://www.sportsmole.co.uk/football/millwall/preview/millwall-vs-sheff-utd-prediction-team-news-lineups_610662.html",
+      "publishedAt": "06 Dec 21:53",
       "type": "injury",
       "affects": [
        "Liam Kitching fouls o0.5"
@@ -1427,62 +1384,190 @@
        "position": "CB",
        "status": "doubtful"
       }
-     },
+     }
+    ]
+   },
+   {
+    "fixture": "Barcelona v Manchester City",
+    "competition": "UEFA Champions League",
+    "kickoff": "2026-12-08 20:00",
+    "home": {
+     "name": "Barcelona",
+     "color": "#a50044",
+     "color2": "#004d98"
+    },
+    "away": {
+     "name": "Manchester City",
+     "color": "#6cabdd",
+     "color2": "#1c2c5b"
+    },
+    "stories": [
      {
-      "headline": "David Webb appointed referee",
-      "summary": "Webb has been one of the most lenient Championship referees lately, with 2.0 cards per game across his last 10 matches.",
+      "headline": "Clement Turpin appointed for Camp Nou clash",
+      "summary": "The French official referees Barcelona v Man City, averaging 4.1 cards per game over his last 10 matches.",
       "source": "StatsHub",
-      "url": "https://www.statshub.com/referee/david-webb",
-      "publishedAt": "07 Dec",
+      "url": "https://www.statshub.com/referee/clement-turpin",
+      "publishedAt": "08 Dec",
       "type": "referee",
       "affects": [],
       "video": "",
       "graphic": {
-       "referee": "David Webb",
-       "refCardsPerGame": 2.0
+       "referee": "Clement Turpin",
+       "refCardsPerGame": 4.1
       }
      },
      {
-      "headline": "Kitching left out of predicted Blades XI",
-      "summary": "Sports Mole leaves Kitching out after he was forced off against West Ham, with Jamal Baptiste and Mark McGuinness in central defence. It predicts a 1-1 draw.",
-      "source": "Sports Mole",
-      "url": "https://www.sportsmole.co.uk/football/millwall/preview/millwall-vs-sheff-utd-prediction-team-news-lineups_610662.html",
-      "publishedAt": "06 Dec 21:53",
-      "type": "lineup",
+      "headline": "Maresca: Barcelona is the only focus",
+      "summary": "At his eve-of-match news conference in Barcelona, Enzo Maresca brushed off the off-field noise and said he still trusts City's hierarchy.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50714460/enzo-maresca-reiterates-trust-man-city-hierarchy",
+      "publishedAt": "07 Dec 15:30",
+      "type": "press",
+      "affects": [],
+      "video": "",
+      "graphic": {
+       "quote": "Outside noise isn't my concern - Barcelona is the main focus and I still trust the people running the club."
+      }
+     },
+     {
+      "headline": "Opta makes Barcelona favourites despite absences",
+      "summary": "Al Jazeera's preview says Yamal and De Jong are out and predicts Elliot Anderson in City's midfield; Opta gives Barca a 48% win chance.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/sports/2026/12/7/barcelona-vs-man-city-champions-league-preview-team-news-predictions",
+      "publishedAt": "07 Dec 14:47",
+      "type": "preview",
       "affects": [
-       "Liam Kitching fouls o0.5"
+       "Elliot Anderson fouls won o1.5"
+      ],
+      "video": "",
+      "graphic": {
+       "probs": [
+        48,
+        22,
+        29
+       ]
+      }
+     },
+     {
+      "headline": "Pedri among seven Barcelona absentees",
+      "summary": "Pedri joins Yamal, De Jong and Christensen on the sidelines, but Joao Cancelo and Marc Bernal are back in training and could feature.",
+      "source": "Goal",
+      "url": "https://www.goal.com/en-za/news/seven-confirmed-absentees-flick-welcomes-back-barcelona-duo-before-manchester-city-clash/blt05482fc72cc17dd5",
+      "publishedAt": "07 Dec 05:45",
+      "type": "injury",
+      "affects": [],
+      "video": "",
+      "graphic": {
+       "team": "home",
+       "status": "out"
+      }
+     },
+     {
+      "headline": "Kovacic and Nunes doubts for City",
+      "summary": "Both picked up knocks at Brentford. If Kovacic misses out, Ayyoub Bouaddi could partner Elliot Anderson in midfield.",
+      "source": "beIN Sports",
+      "url": "https://www.beinsports.com/en-us/soccer/uefa-champions-league/articles/manchester-city-could-arrive-at-camp-nou-weakened-2026-12-06",
+      "publishedAt": "06 Dec",
+      "type": "injury",
+      "affects": [
+       "Elliot Anderson fouls won o1.5"
       ],
       "video": "",
       "graphic": {
        "team": "away",
+       "status": "doubtful"
+      }
+     }
+    ]
+   },
+   {
+    "fixture": "Bayern Munich v Slavia Prague",
+    "competition": "UEFA Champions League",
+    "kickoff": "2026-12-08 20:00",
+    "home": {
+     "name": "Bayern Munich",
+     "color": "#dc052d",
+     "color2": "#ffffff"
+    },
+    "away": {
+     "name": "Slavia Prague",
+     "color": "#e30613",
+     "color2": "#ffffff"
+    },
+    "stories": [
+     {
+      "headline": "Upamecano faces late test; Ulreich set to start in goal",
+      "summary": "Upamecano is back in team training but faces a late check on his knee, while Urbig missed the final session; Kane, Musiala, Gnabry, Neuer and Laimer are out.",
+      "source": "The Football Faithful",
+      "url": "https://thefootballfaithful.com/bayern-munich-vs-slavia-match-preview/",
+      "publishedAt": "08 Dec",
+      "type": "team-news",
+      "affects": [
+       "Dayot Upamecano fouls o0.5",
+       "Bayern u8.5 corners"
+      ],
+      "video": "",
+      "graphic": {
+       "probs": [
+        80,
+        13,
+        7
+       ]
+      }
+     },
+     {
+      "headline": "Gnabry out ill, hope for Upamecano",
+      "summary": "Gnabry misses out with a stomach bug, but Upamecano trained fully on Monday after his knee problem and is more likely to return, though a start is not guaranteed.",
+      "source": "FCBinside",
+      "url": "https://fcbinside.com/2026/12/07/bayern-star-out-against-slavia-hope-for-upamecano/",
+      "publishedAt": "07 Dec 13:57",
+      "type": "injury",
+      "affects": [
+       "Dayot Upamecano fouls o0.5"
+      ],
+      "video": "",
+      "graphic": {
+       "team": "home",
        "position": "CB",
        "status": "doubtful"
       }
      },
      {
-      "headline": "Wilder unsure who will be fit for The Den",
-      "summary": "Chris Wilder praised his side's character in the 10-man draw with West Ham but said he would need the next two or three days to assess a stretched squad, with Kitching among those being checked.",
-      "source": "The Star",
-      "url": "https://www.thestar.co.uk/sport/football/sheffield-united/sheffield-united-hoping-for-much-needed-injury-boost-at-millwall-as-personality-and-character-earn-west-ham-result-9473854",
+      "headline": "Slavia arrive needing a result in Munich",
+      "summary": "Unbeaten Czech league leaders Slavia have one point from five Champions League games and must get something at the Allianz Arena to stay in the play-off race.",
+      "source": "FC Bayern",
+      "url": "https://fcbayern.com/en/news/2026/12/slavia-prague-last-chance-saloon-for-czech-champions",
+      "publishedAt": "05 Dec 14:30",
+      "type": "preview",
+      "affects": [],
+      "video": "",
+      "graphic": {}
+     },
+     {
+      "headline": "Goga Kikacheishvili to referee at the Allianz Arena",
+      "summary": "StatsHub lists the Georgian official for the game; he averages 4.54 cards per game across 35 matches on record.",
+      "source": "StatsHub",
+      "url": "https://www.statshub.com/referee/kikacheishvili-goga",
       "publishedAt": "",
-      "type": "press",
+      "type": "referee",
       "affects": [
-       "Liam Kitching fouls o0.5"
+       "Dayot Upamecano fouls o0.5"
       ],
       "video": "",
       "graphic": {
-       "quote": "Wilder: won't know who is fit for Millwall for another 48-72 hours, with Kitching among the players being checked."
+       "referee": "Goga Kikacheishvili",
+       "refCardsPerGame": 4.54
       }
      }
     ]
    },
    {
     "fixture": "Birmingham City v Watford",
-    "competition": "Championship",
+    "competition": "EFL Championship",
     "kickoff": "2026-12-08 20:00",
     "home": {
      "name": "Birmingham City",
-     "color": "#1d4fa0",
+     "color": "#0033a0",
      "color2": "#ffffff"
     },
     "away": {
@@ -1492,44 +1577,58 @@
     },
     "stories": [
      {
-      "headline": "Birmingham big favourites at St Andrew's",
-      "summary": "Birmingham are clear favourites at around 1.49 on average, with Watford out at about 6.0.",
+      "headline": "Gavin Ward in charge at St Andrew's",
+      "summary": "Ward referees Birmingham v Watford. He has averaged 3.6 cards per game over his last 10 matches.",
       "source": "StatsHub",
+      "url": "https://www.statshub.com/referee/gavin-ward",
+      "publishedAt": "08 Dec",
+      "type": "referee",
+      "affects": [],
+      "video": "",
+      "graphic": {
+       "referee": "Gavin Ward",
+       "refCardsPerGame": 3.6
+      }
+     },
+     {
+      "headline": "Bookmakers make Blues clear favourites",
+      "summary": "Average UK prices give Birmingham close to a two-in-three chance of winning, with Watford big outsiders.",
+      "source": "StatsHub odds",
       "url": "https://www.statshub.com/fixture/birmingham-city-vs-watford-mvxsif/582765",
-      "publishedAt": "07 Dec 07:20",
+      "publishedAt": "08 Dec",
       "type": "preview",
       "affects": [],
       "video": "",
       "graphic": {
        "probs": [
-        63,
+        64,
         21,
-        16
+        15
        ]
       }
      },
      {
-      "headline": "Watford lose four players to muscle injuries",
-      "summary": "StatsHub lists Iker Bravo, Myron Boadu, Nikoloz Chikovani and Krépin Diatta out with muscle injuries and Soumaila Coulibaly doubtful. Birmingham are without Ethan Laird.",
-      "source": "StatsHub",
-      "url": "https://www.statshub.com/fixture/birmingham-city-vs-watford-mvxsif/582765",
-      "publishedAt": "07 Dec 06:09",
+      "headline": "Beadle and Payero back from bans",
+      "summary": "Birmingham keeper James Beadle and Watford midfielder Martin Payero are both available again. Ethan Laird is a doubt and Marc Leonard is out.",
+      "source": "Dave.sport",
+      "url": "https://dave.sport/news/birmingham-vs-watford-injury-news-team-news-lineups/",
+      "publishedAt": "07 Dec 20:13",
       "type": "team-news",
       "affects": [],
       "video": "",
       "graphic": {
-       "team": "away",
-       "position": "ST",
-       "status": "out"
+       "team": "home",
+       "position": "GK",
+       "status": "fit"
       }
      },
      {
-      "headline": "Iwata set to anchor Birmingham midfield as Beadle returns",
-      "summary": "The Hard Tackle's probable 4-2-3-1 has Tomoki Iwata alongside Jhon Solís, with James Beadle back from suspension. Its predicted Watford 4-3-3 does not include Edo Kayembe. It tips Birmingham to win 2-0.",
+      "headline": "Iwata to anchor Birmingham's 4-2-3-1",
+      "summary": "The Hard Tackle expects Tomoki Iwata in the double pivot with Solis. Its predicted Watford 4-3-3 has Payero, Kyprianou and Bravo in midfield and leaves out Edo Kayembe.",
       "source": "The Hard Tackle",
-      "url": "https://thehardtackle.com/round-up/2026/12/07/birmingham-city-vs-watford-preview-prediction-probable-lineups-tactics-team-news-key-stats",
-      "publishedAt": "07 Dec",
-      "type": "lineup",
+      "url": "https://thehardtackle.com/round-up/2026/12/07/birmingham-city-vs-watford-preview-prediction-probable-lineups-tactics-team-news-key-stats/",
+      "publishedAt": "07 Dec 12:36",
+      "type": "preview",
       "affects": [
        "Tomoki Iwata fouls o0.5",
        "Edo Kayembe shots o0.5"
@@ -1541,128 +1640,45 @@
       }
      },
      {
-      "headline": "Gavin Ward appointed referee",
-      "summary": "Ward averages 3.6 cards per game over his last 10 and 3.88 in eight Championship games this season.",
-      "source": "StatsHub",
-      "url": "https://www.statshub.com/referee/gavin-ward",
-      "publishedAt": "07 Dec",
-      "type": "referee",
+      "headline": "Bola and Coulibaly out for Watford",
+      "summary": "Marc Bola is out until February after ankle surgery and Coulibaly is out for the rest of the year. Sports Mole tips Birmingham to win 3-1.",
+      "source": "Sports Mole",
+      "url": "https://www.sportsmole.co.uk/football/birmingham-city/preview/birmingham-vs-watford-prediction-team-news-lineups_610668.html",
+      "publishedAt": "07 Dec 00:29",
+      "type": "injury",
       "affects": [],
       "video": "",
       "graphic": {
-       "referee": "Gavin Ward",
-       "refCardsPerGame": 3.6
+       "team": "away",
+       "status": "out"
       }
      }
     ]
    },
    {
-    "fixture": "FC Bayern München v SK Slavia Praha",
+    "fixture": "Napoli v Club Brugge",
     "competition": "UEFA Champions League",
     "kickoff": "2026-12-08 20:00",
     "home": {
-     "name": "FC Bayern München",
-     "color": "#dc052d",
+     "name": "Napoli",
+     "color": "#12a0d7",
      "color2": "#ffffff"
     },
     "away": {
-     "name": "SK Slavia Praha",
-     "color": "#e30613",
-     "color2": "#ffffff"
+     "name": "Club Brugge",
+     "color": "#0077c8",
+     "color2": "#000000"
     },
     "stories": [
      {
-      "headline": "Bayern overwhelming favourites at home",
-      "summary": "Bayern are around 1.14 on average to win, with Slavia priced at about 15.5.",
-      "source": "StatsHub",
-      "url": "https://www.statshub.com/fixture/fc-bayern-munchen-vs-slavia-praha-mvxqct/582656",
-      "publishedAt": "07 Dec 07:20",
-      "type": "preview",
-      "affects": [],
-      "video": "",
-      "graphic": {
-       "probs": [
-        83,
-        11,
-        6
-       ]
-      }
-     },
-     {
-      "headline": "Bayern still without Kane, Musiala, Laimer and Neuer",
-      "summary": "StatsHub's records have Harry Kane, Jamal Musiala, Konrad Laimer, Manuel Neuer and Ismael Saibari out, with Upamecano and Jonas Urbig doubtful. Slavia are missing Provod, Chaloupek and Moses among others.",
-      "source": "StatsHub",
-      "url": "https://www.statshub.com/fixture/fc-bayern-munchen-vs-slavia-praha-mvxqct/582656",
-      "publishedAt": "07 Dec 05:36",
-      "type": "team-news",
-      "affects": [
-       "Bayern u8.5 corners",
-       "Upamecano fouls o0.5"
-      ],
-      "video": "",
-      "graphic": {
-       "team": "home",
-       "position": "ST",
-       "status": "out"
-      }
-     },
-     {
-      "headline": "Goga Kikacheishvili appointed referee",
-      "summary": "The Georgian official averages 3.4 cards per game over his last 10, with a red card in three of them.",
-      "source": "StatsHub",
-      "url": "https://www.statshub.com/referee/kikacheishvili-goga",
-      "publishedAt": "07 Dec",
-      "type": "referee",
-      "affects": [],
-      "video": "",
-      "graphic": {
-       "referee": "Goga Kikacheishvili",
-       "refCardsPerGame": 3.4
-      }
-     },
-     {
-      "headline": "Upamecano back in partial training ahead of Slavia",
-      "summary": "Bayern say Upamecano has partly rejoined training after a knee complaint; medics found no injury and a decision will come after the final session. Kimmich is available as his ban only applies in the Bundesliga.",
-      "source": "FCBinside",
-      "url": "https://fcbinside.com/2026/12/06/will-he-be-ready-for-the-slavia-game-fc-bayern-provides-an-update-on-upamecano/",
-      "publishedAt": "06 Dec 13:45",
-      "type": "injury",
-      "affects": [
-       "Upamecano fouls o0.5"
-      ],
-      "video": "",
-      "graphic": {
-       "team": "home",
-       "position": "CB",
-       "status": "doubtful"
-      }
-     }
-    ]
-   },
-   {
-    "fixture": "West Ham United v Middlesbrough",
-    "competition": "Championship",
-    "kickoff": "2026-12-08 20:00",
-    "home": {
-     "name": "West Ham United",
-     "color": "#7a263a",
-     "color2": "#1bb1e7"
-    },
-    "away": {
-     "name": "Middlesbrough",
-     "color": "#e11b22",
-     "color2": "#ffffff"
-    },
-    "stories": [
-     {
-      "headline": "Borges tipped to play centre-back for Boro",
-      "summary": "The Hard Tackle predicts both sides in a 4-2-3-1, with Neto Borges partnering Ashley Phillips in central defence because of Boro's injuries. It tips West Ham to win 2-1.",
-      "source": "The Hard Tackle",
-      "url": "https://thehardtackle.com/round-up/2026/12/07/west-ham-vs-middlesbrough-preview-prediction-probable-lineups-tactics-team-news-key-stats",
-      "publishedAt": "07 Dec 06:20",
+      "headline": "Tresoldi to lead the line in Brugge's 4-2-3-1",
+      "summary": "Napoli Magazine's probable XIs have Tresoldi as Brugge's lone striker, with Napoli in a 4-3-3 led by Hojlund.",
+      "source": "Napoli Magazine",
+      "url": "https://www.napolimagazine.com/in-evidenza/articolo/champions-napoli-club-brugge-le-probabili-formazioni-le-scelte-di-max-allegri-07-12-2026",
+      "publishedAt": "07 Dec 20:21",
       "type": "lineup",
       "affects": [
-       "Neto Borges fouls won o0.5"
+       "Nicolo Tresoldi SoT o0.5"
       ],
       "video": "",
       "graphic": {
@@ -1671,11 +1687,132 @@
       }
      },
      {
-      "headline": "Thomas Kirk appointed referee",
-      "summary": "Kirk averages 4.5 cards per game over his last 10, with both teams carded in nine of them.",
-      "source": "StatsHub",
-      "url": "https://www.statshub.com/referee/kirk-thomas",
-      "publishedAt": "07 Dec",
+      "headline": "Allegri: De Bruyne likely to start as Napoli park league woes",
+      "summary": "Allegri called this one of the hardest spells of his career and urged the squad to keep Europe separate from their Serie A slump.",
+      "source": "QS Quotidiano Sportivo",
+      "url": "https://sport.quotidiano.net/calcio/champions/napoli-club-brugge-probabili-formazioni-e-orari-allegri-il-futuro-non-dipende-da-me-d50df07a",
+      "publishedAt": "07 Dec 19:30",
+      "type": "press",
+      "affects": [],
+      "video": "",
+      "graphic": {
+       "quote": "De Bruyne is better and should start; we must keep the Champions League apart from our league problems."
+      }
+     },
+     {
+      "headline": "Bookmakers make Napoli clear favourites",
+      "summary": "Average UK prices on StatsHub put Napoli around 1.79 and Brugge around 3.79, implying roughly a 53% home win chance.",
+      "source": "StatsHub odds",
+      "url": "https://www.statshub.com/fixture/napoli-vs-club-brugge-kv-mvxqcv/582659",
+      "publishedAt": "08 Dec",
+      "type": "preview",
+      "affects": [],
+      "video": "",
+      "graphic": {
+       "probs": [
+        53,
+        22,
+        25
+       ]
+      }
+     },
+     {
+      "headline": "Felix Zwayer appointed for the Maradona",
+      "summary": "UEFA has named an all-German team led by Felix Zwayer, who averages 4.82 cards per game over 230 matches on StatsHub.",
+      "source": "UEFA",
+      "url": "https://www.uefa.com/uefachampionsleague/match/2049648--napoli-vs-club-brugge/matchinfo/",
+      "publishedAt": "",
+      "type": "referee",
+      "affects": [],
+      "video": "",
+      "graphic": {
+       "referee": "Felix Zwayer",
+       "refCardsPerGame": 4.82
+      }
+     }
+    ]
+   },
+   {
+    "fixture": "West Ham United v Middlesbrough",
+    "competition": "EFL Championship",
+    "kickoff": "2026-12-08 20:00",
+    "home": {
+     "name": "West Ham United",
+     "color": "#7a263a",
+     "color2": "#1bb1e7"
+    },
+    "away": {
+     "name": "Middlesbrough",
+     "color": "#e21a23",
+     "color2": "#ffffff"
+    },
+    "stories": [
+     {
+      "headline": "Odds point to an open contest at London Stadium",
+      "summary": "Average UK prices make West Ham narrow favourites over Middlesbrough.",
+      "source": "StatsHub odds",
+      "url": "https://www.statshub.com/fixture/west-ham-united-vs-middlesbrough-mvxsif/582763",
+      "publishedAt": "08 Dec",
+      "type": "preview",
+      "affects": [],
+      "video": "",
+      "graphic": {
+       "probs": [
+        40,
+        26,
+        34
+       ]
+      }
+     },
+     {
+      "headline": "Parker explains caution over Alvarez",
+      "summary": "Scott Parker said he left Edson Alvarez out at Bramall Lane so a minor hamstring issue would not turn into a long lay-off. Bowen, Areola and Walker-Peters are among the West Ham absentees.",
+      "source": "West Ham World",
+      "url": "https://westhamworld.co.uk/team-news-2/12-players-could-miss-west-ham-v-middlesbrough-as-scott-parker-provides-edson-alvarez-injury-update",
+      "publishedAt": "08 Dec 06:55",
+      "type": "press",
+      "affects": [],
+      "video": "",
+      "graphic": {
+       "quote": "Risking Alvarez with a small hamstring problem could have cost us him for six or seven games."
+      }
+     },
+     {
+      "headline": "McGree and Peart-Harris miss Boro trip",
+      "summary": "Kim Hellberg confirmed both midfielders are out and Aidan Morris faces a late fitness call. He called the Derby second half one of his worst in charge.",
+      "source": "BBC Sport (via Yahoo Sports)",
+      "url": "https://sports.yahoo.com/soccer/articles/mcgree-peart-harris-missing-west-144259725.html",
+      "publishedAt": "07 Dec 14:47",
+      "type": "injury",
+      "affects": [],
+      "video": "",
+      "graphic": {
+       "team": "away",
+       "position": "AM",
+       "status": "out"
+      }
+     },
+     {
+      "headline": "Middlesbrough's injury list grows",
+      "summary": "Boro also lack Barron, Pukstas and centre-back Alfie Jones, with Ayling another concern for the London trip.",
+      "source": "West Ham World",
+      "url": "https://westhamworld.co.uk/news/middlesbrough-facing-seven-player-injury-nightmare-as-scott-parker-prepares-for-huge-west-ham-clash",
+      "publishedAt": "07 Dec 12:42",
+      "type": "injury",
+      "affects": [],
+      "video": "",
+      "graphic": {
+       "team": "away",
+       "position": "CB",
+       "status": "out"
+      }
+     },
+     {
+      "headline": "Thomas Kirk named referee",
+      "summary": "West Ham confirmed Kirk will take charge. He has averaged 4.5 cards per game over his last 10 matches.",
+      "source": "West Ham United",
+      "url": "https://www.whufc.com/en/news/match-officials-confirmed-for-middlesbrough-visit-dec-2026",
+      "publishedAt": "",
       "type": "referee",
       "affects": [],
       "video": "",
@@ -1683,50 +1820,16 @@
        "referee": "Thomas Kirk",
        "refCardsPerGame": 4.5
       }
-     },
-     {
-      "headline": "Boro short-handed for trip to London Stadium",
-      "summary": "Sports Mole says Middlesbrough are likely to be without Ayling, Alfie Jones and McGree, with Aidan Morris a doubt; West Ham are missing Bowen and Walker-Peters. It predicts a 1-1 draw.",
-      "source": "Sports Mole",
-      "url": "https://www.sportsmole.co.uk/football/west-ham-united/preview/west-ham-vs-middlesbrough-prediction-team-news-lineups_610663.html",
-      "publishedAt": "06 Dec 22:57",
-      "type": "preview",
-      "affects": [],
-      "video": "",
-      "graphic": {
-       "probs": [
-        41,
-        26,
-        33
-       ]
-      }
-     },
-     {
-      "headline": "Bowen out for the foreseeable, says Parker",
-      "summary": "Scott Parker said captain Jarrod Bowen has a calf strain and is unlikely to return before the end of the year.",
-      "source": "beIN Sports",
-      "url": "https://www.beinsports.com/en-us/soccer/championship/articles/west-ham-captain-bowen-out-for-the-foreseeable-confirms-parker-2026-12-02",
-      "publishedAt": "02 Dec",
-      "type": "injury",
-      "affects": [
-       "West Ham o4.5 corners"
-      ],
-      "video": "",
-      "graphic": {
-       "team": "home",
-       "position": "RW",
-       "status": "out"
-      }
      }
     ]
    },
    {
     "fixture": "Lincoln City v Stoke City",
-    "competition": "Championship",
+    "competition": "EFL Championship",
     "kickoff": "2026-12-09 19:45",
     "home": {
      "name": "Lincoln City",
-     "color": "#e2001a",
+     "color": "#d71920",
      "color2": "#ffffff"
     },
     "away": {
@@ -1736,43 +1839,46 @@
     },
     "stories": [
      {
-      "headline": "Stoke edge the betting at Sincil Bank",
-      "summary": "Stoke are slight favourites at about 2.30 on average, with Lincoln around 3.06. No referee has been named yet.",
-      "source": "StatsHub",
-      "url": "https://www.statshub.com/fixture/lincoln-city-vs-stoke-city-mvxsih/582767",
-      "publishedAt": "07 Dec 07:50",
+      "headline": "Galbraith in Stoke's projected 3-4-3 at Lincoln",
+      "summary": "Ethan Galbraith is named in central midfield in Stoke's projected XI under Mark Robins, alongside Jack McGlynn. Lincoln are expected to line up 4-4-2 under new boss Alan Sheehan.",
+      "source": "The Football Faithful",
+      "url": "https://thefootballfaithful.com/lincoln-city-vs-stoke-city-prediction-odds-09-12-2026/",
+      "publishedAt": "07 Dec 19:45",
+      "type": "lineup",
+      "affects": [
+       "Ethan Galbraith shots o0.5"
+      ],
+      "video": "",
+      "graphic": {
+       "team": "away",
+       "formation": "3-4-3"
+      }
+     },
+     {
+      "headline": "Sheehan's first lineup uncertain as Stoke eye another win",
+      "summary": "Lincoln could recall Towler, Street and Draper, while Ladefoged looks set to miss out with a hamstring problem; Stoke are without Soumare and Cissé and expected to name a similar XI to the QPR game. Sports Mole tips a 2-1 Stoke win.",
+      "source": "Sports Mole",
+      "url": "https://www.sportsmole.co.uk/football/stoke-city/preview/lincoln-vs-stoke-prediction-team-news-lineups_610685.html",
+      "publishedAt": "07 Dec 11:10",
       "type": "preview",
-      "affects": [],
+      "affects": [
+       "Ethan Galbraith shots o0.5"
+      ],
       "video": "",
       "graphic": {
        "probs": [
         31,
-        28,
-        41
+        29,
+        40
        ]
       }
      },
      {
-      "headline": "Stoke without Soumaré and Ampah",
-      "summary": "StatsHub lists Stoke midfielders Djibril Soumaré and Ato Ampah out, while Lincoln's Conor McGrandles is doubtful with a muscle injury.",
-      "source": "StatsHub",
-      "url": "https://www.statshub.com/fixture/lincoln-city-vs-stoke-city-mvxsih/582767",
-      "publishedAt": "07 Dec 05:40",
-      "type": "team-news",
-      "affects": [],
-      "video": "",
-      "graphic": {
-       "team": "away",
-       "position": "CM",
-       "status": "out"
-      }
-     },
-     {
-      "headline": "Lincoln name Alan Sheehan head coach",
-      "summary": "Lincoln have appointed former Swansea boss Alan Sheehan on a deal to 2030 after sacking Chris Cohen and Tom Shaw. He is due to be presented at a press conference on Monday.",
-      "source": "The Linc",
-      "url": "https://thelinc.co.uk/2026/12/lincoln-city-announces-former-swansea-boss-as-new-head-coach",
-      "publishedAt": "06 Dec",
+      "headline": "Lincoln City name Alan Sheehan as head coach",
+      "summary": "The Imps have appointed Alan Sheehan as head coach, so the Stoke game comes right at the start of his reign.",
+      "source": "Lincs FM",
+      "url": "https://hellorayo.co.uk/lincs-fm/local/news/lincoln-city-appoint-new-head-coach-2",
+      "publishedAt": "07 Dec",
       "type": "team-news",
       "affects": [],
       "video": "",
@@ -1796,56 +1902,25 @@
     },
     "stories": [
      {
-      "headline": "Arsenal slight favourites for Madrid visit",
-      "summary": "Arsenal are around 2.19 on average with Real Madrid about 2.88. No referee has been named yet.",
+      "headline": "Sven Jablonski to referee Arsenal v Real Madrid",
+      "summary": "The German official is listed for the Emirates. StatsHub has him at 3.8 cards per game across 196 recorded matches, rising to 4.3 over his last ten.",
       "source": "StatsHub",
-      "url": "https://www.statshub.com/fixture/arsenal-vs-real-madrid-mvxqcx/582662",
-      "publishedAt": "07 Dec 07:20",
-      "type": "preview",
+      "url": "https://www.statshub.com/referee/jablonski-sven",
+      "publishedAt": "08 Dec",
+      "type": "referee",
       "affects": [],
       "video": "",
       "graphic": {
-       "probs": [
-        43,
-        24,
-        33
-       ]
+       "referee": "Sven Jablonski",
+       "refCardsPerGame": 3.8
       }
      },
      {
-      "headline": "Mourinho can't promise Mbappé will face Arsenal",
-      "summary": "After the 1-1 at Athletic, José Mourinho said he could give no guarantees on Mbappé, who has a muscle problem and only played the final 20 minutes. Tchouaméni was sent off in Bilbao.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50704417/kylian-mbappe-real-madird-ucl-arsenal",
-      "publishedAt": "06 Dec 19:00",
-      "type": "press",
-      "affects": [],
-      "video": "",
-      "graphic": {
-       "quote": "Mourinho: no guarantees on Mbappé for Arsenal; it depends on medical checks and how the player feels."
-      }
-     },
-     {
-      "headline": "Mbappé and Konaté doubts for Real Madrid",
-      "summary": "Sports Mole lists Mbappé as doubtful with thigh discomfort and Konaté a major doubt with a calf problem. Rodrygo and Raúl Asencio are out.",
-      "source": "Sports Mole",
-      "url": "https://www.sportsmole.co.uk/football/real-madrid/injury-news/injuries-and-suspensions/konate-rodrygo-asencio-updates-real-madrid-injury-suspension-news-vs-arsenal_610653.html",
-      "publishedAt": "06 Dec 18:42",
-      "type": "injury",
-      "affects": [],
-      "video": "",
-      "graphic": {
-       "team": "away",
-       "position": "ST",
-       "status": "doubtful"
-      }
-     },
-     {
-      "headline": "Konsa starts the derby as Saliba returns to the bench",
-      "summary": "Ezri Konsa started at centre-back in the 1-1 draw at Spurs, with a fit-again William Saliba on the bench, and was booked. Saliba's return could cost Konsa his place against Madrid.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/report/_/gameId/401879209",
-      "publishedAt": "06 Dec",
+      "headline": "Konsa tipped to start at centre-back as Arsenal go 4-2-3-1",
+      "summary": "The Stats Zone's predicted Arsenal XI has Ezri Konsa alongside Gabriel, with Saka and Zubimendi both injured. Real Madrid's Mbappé and Konaté are listed as fitness doubts.",
+      "source": "The Stats Zone",
+      "url": "https://www.thestatszone.com/arsenal-vs-real-madrid-preview-team-news-prediction-2026-27-uefa-champions-league-league-phase-249061",
+      "publishedAt": "07 Dec",
       "type": "lineup",
       "affects": [
        "Ezri Konsa fouls won o0.5"
@@ -1853,8 +1928,102 @@
       "video": "",
       "graphic": {
        "team": "home",
-       "position": "CB",
-       "status": "fit"
+       "formation": "4-2-3-1"
+      }
+     },
+     {
+      "headline": "Mbappé a concern for Madrid; Saka and Zubimendi out for Arsenal",
+      "summary": "Mbappé has muscular discomfort and Konaté and Asencio are touch-and-go, while Arsenal came through the derby with no new injuries. Sports Mole picks Konsa in its Arsenal XI and predicts a 1-1 draw.",
+      "source": "Sports Mole",
+      "url": "https://www.sportsmole.co.uk/football/arsenal/champions-league/preview/arsenal-vs-real-madrid-prediction-team-news-lineups_610692.html",
+      "publishedAt": "07 Dec 12:31",
+      "type": "preview",
+      "affects": [
+       "Ezri Konsa fouls won o0.5"
+      ],
+      "video": "",
+      "graphic": {
+       "probs": [
+        44,
+        24,
+        32
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "fixture": "Borussia Dortmund v Inter",
+    "competition": "UEFA Champions League",
+    "kickoff": "2026-12-09 20:00",
+    "home": {
+     "name": "Borussia Dortmund",
+     "color": "#fde100",
+     "color2": "#000000"
+    },
+    "away": {
+     "name": "Inter",
+     "color": "#0068a8",
+     "color2": "#000000"
+    },
+    "stories": [
+     {
+      "headline": "Michael Oliver to referee Dortmund v Inter",
+      "summary": "The English referee takes charge at Signal Iduna Park. StatsHub has him at 3.63 cards per game over 473 recorded matches.",
+      "source": "StatsHub",
+      "url": "https://www.statshub.com/referee/oliver-michael",
+      "publishedAt": "08 Dec",
+      "type": "referee",
+      "affects": [],
+      "video": "",
+      "graphic": {
+       "referee": "Michael Oliver",
+       "refCardsPerGame": 3.63
+      }
+     },
+     {
+      "headline": "Inter predicted in 3-1-4-2 with Dimarco wide",
+      "summary": "The Stats Zone expects Inter to stay compact and counter, with Spence and Dimarco on the flanks; Bastoni, Calhanoglu and Carlos Augusto are out. Dortmund have illness doubts over Anton and Ryerson.",
+      "source": "The Stats Zone",
+      "url": "https://www.thestatszone.com/borussia-dortmund-vs-inter-preview-team-news-prediction-2026-27-uefa-champions-league-league-phase-249033",
+      "publishedAt": "07 Dec",
+      "type": "lineup",
+      "affects": [],
+      "video": "",
+      "graphic": {
+       "team": "away",
+       "formation": "3-1-4-2"
+      }
+     },
+     {
+      "headline": "Carlos Augusto injured as Inter head to Dortmund",
+      "summary": "Augusto has a calf strain and Bisseck is only just back in training, while Dortmund's Svensson and Karetsas are doubts. Sports Mole predicts a 2-2 draw.",
+      "source": "Sports Mole",
+      "url": "https://www.sportsmole.co.uk/football/borussia-dortmund/champions-league/preview/dortmund-vs-inter-milan-prediction-team-news-lineups_610717.html",
+      "publishedAt": "07 Dec 17:28",
+      "type": "preview",
+      "affects": [],
+      "video": "",
+      "graphic": {
+       "probs": [
+        38,
+        25,
+        37
+       ]
+      }
+     },
+     {
+      "headline": "Dortmund expected to line up 3-4-2-1",
+      "summary": "Khel Now's predicted BVB side has Guirassy up front, supported by Bellingham and Beier, with Can, Inacio and Konstantelias among the injured.",
+      "source": "Khel Now",
+      "url": "https://khelnow.com/football/borussia-dortmund-vs-inter-milan-preview-champions-league-202612",
+      "publishedAt": "07 Dec 14:16",
+      "type": "lineup",
+      "affects": [],
+      "video": "",
+      "graphic": {
+       "team": "home",
+       "formation": "3-4-2-1"
       }
      }
     ]
@@ -1875,13 +2044,48 @@
     },
     "stories": [
      {
-      "headline": "Atlético favourites in Eindhoven",
-      "summary": "Atlético are favourites at around 1.96 on average, with PSV about 3.35. No referee has been named yet.",
+      "headline": "Halil Umut Meler takes charge in Eindhoven",
+      "summary": "The Turkish referee is assigned to the game. StatsHub has him at 4.91 cards per game over 193 recorded matches, one of the stricter officials around.",
       "source": "StatsHub",
-      "url": "https://www.statshub.com/fixture/psv-eindhoven-vs-atletico-madrid-mvxqcz/582666",
-      "publishedAt": "07 Dec 07:20",
+      "url": "https://www.statshub.com/referee/halil-umut-meler",
+      "publishedAt": "08 Dec",
+      "type": "referee",
+      "affects": [
+       "Robin Le Normand fouls o0.5"
+      ],
+      "video": "",
+      "graphic": {
+       "referee": "Halil Umut Meler",
+       "refCardsPerGame": 4.91
+      }
+     },
+     {
+      "headline": "Le Normand in Atlético's predicted 4-4-2 at PSV",
+      "summary": "Khel Now expects Robin Le Normand to partner Hancko in Atlético's back four, with Lookman and Sørloth injured. PSV are missing several players including Schouten, Plea and Mauro Júnior.",
+      "source": "Khel Now",
+      "url": "https://khelnow.com/football/psv-vs-atletico-madrid-preview-champions-league-202612",
+      "publishedAt": "07 Dec 17:45",
+      "type": "lineup",
+      "affects": [
+       "Robin Le Normand fouls o0.5"
+      ],
+      "video": "",
+      "graphic": {
+       "team": "away",
+       "formation": "4-4-2"
+      }
+     },
+     {
+      "headline": "Le Normand set to return as Atlético tipped to win 2-1",
+      "summary": "Sports Mole says Le Normand should come back into the side and Atlético had no fresh knocks after the Betis game. It predicts a 2-1 away win, which would be three goals.",
+      "source": "Sports Mole",
+      "url": "https://www.sportsmole.co.uk/football/atletico-madrid/champions-league/preview/psv-vs-atletico-prediction-team-news-lineups_610691.html",
+      "publishedAt": "07 Dec 11:04",
       "type": "preview",
-      "affects": [],
+      "affects": [
+       "Robin Le Normand fouls o0.5",
+       "Atlético u2.5 goals"
+      ],
       "video": "",
       "graphic": {
        "probs": [
@@ -1890,17 +2094,117 @@
         48
        ]
       }
+     }
+    ]
+   },
+   {
+    "fixture": "SC Freiburg v Panathinaikos",
+    "competition": "UEFA Conference League",
+    "kickoff": "2026-12-10 17:45",
+    "home": {
+     "name": "SC Freiburg",
+     "color": "#d50d1e",
+     "color2": "#000000"
+    },
+    "away": {
+     "name": "Panathinaikos",
+     "color": "#007a33",
+     "color2": "#ffffff"
+    },
+    "stories": [
+     {
+      "headline": "Bookmakers make Freiburg clear favourites",
+      "summary": "Average UK prices (Freiburg 1.77, draw 3.65, Panathinaikos 4.23) give the hosts just over a 50% chance once the margin is removed.",
+      "source": "StatsHub odds",
+      "url": "https://www.statshub.com/fixture/sc-freiburg-vs-panathinaikos-mvzz5s/587273",
+      "publishedAt": "08 Dec",
+      "type": "preview",
+      "affects": [],
+      "video": "",
+      "graphic": {
+       "probs": [
+        53,
+        25,
+        22
+       ]
+      }
      },
      {
-      "headline": "Atlético still missing Sørloth and Lookman",
-      "summary": "StatsHub's records still list Alexander Sørloth (muscle) and Ademola Lookman (knee) out for Atlético.",
-      "source": "StatsHub",
-      "url": "https://www.statshub.com/fixture/psv-eindhoven-vs-atletico-madrid-mvxqcz/582666",
-      "publishedAt": "07 Dec 05:48",
-      "type": "team-news",
-      "affects": [
-       "Atlético u2.5 goals"
-      ],
+      "headline": "Preview tips Freiburg to edge past Panathinaikos",
+      "summary": "The Stats Zone backs a home win, noting Freiburg have won three of their last four while Panathinaikos lost 3-2 to Nordsjaelland and have yet to keep a clean sheet in the competition.",
+      "source": "The Stats Zone",
+      "url": "https://www.thestatszone.com/freiburg-vs-panathinaikos-preview-prediction-2026-27-uefa-conference-league-league-phase-247476",
+      "publishedAt": "07 Dec 19:55",
+      "type": "preview",
+      "affects": [],
+      "video": "",
+      "graphic": {}
+     },
+     {
+      "headline": "Top-eight race at stake in Freiburg",
+      "summary": "Bundesliga.com's preview has Freiburg ninth, just outside the automatic last-16 places on goal difference, with Panathinaikos fifth on nine points.",
+      "source": "Bundesliga.com",
+      "url": "https://www.bundesliga.com/en/bundesliga/news/freiburg-panathinaikos-live-conference-league-blog-preview-report-matanovic-ginter-40275",
+      "publishedAt": "06 Dec",
+      "type": "preview",
+      "affects": [],
+      "video": "",
+      "graphic": {}
+     },
+     {
+      "headline": "Scherhant likely out until the new year",
+      "summary": "Coach Julian Schuster said winger Derry Scherhant's toe injury will probably keep him out for the rest of 2026; he hopes Jan-Niklas Beste (ankle) can return this week.",
+      "source": "Volksstimme (dpa)",
+      "url": "https://www.volksstimme.de/panorama/freiburg-wohl-bis-jahresende-ohne-nationalspieler-scherhant-4368772",
+      "publishedAt": "05 Dec 18:24",
+      "type": "injury",
+      "affects": [],
+      "video": "",
+      "graphic": {
+       "team": "home",
+       "status": "out"
+      }
+     },
+     {
+      "headline": "Panathinaikos left-back Salah-Eddine sidelined",
+      "summary": "Anass Salah-Eddine missed the win over Aris with a groin problem, leaving the Greek side short at left-back; StatsHub lists him out for Thursday.",
+      "source": "News Minimalist (via gazzetta.gr)",
+      "url": "https://www.newsminimalist.com/articles/panathinaikos-defender-salah-edin-out-of-aris-match-with-groin-issue-6e77e90a",
+      "publishedAt": "05 Dec 12:01",
+      "type": "injury",
+      "affects": [],
+      "video": "",
+      "graphic": {
+       "team": "away",
+       "position": "LB",
+       "status": "out"
+      }
+     }
+    ]
+   },
+   {
+    "fixture": "Bayer Leverkusen v Beşiktaş",
+    "competition": "UEFA Europa League",
+    "kickoff": "2026-12-10 20:00",
+    "home": {
+     "name": "Bayer Leverkusen",
+     "color": "#e32221",
+     "color2": "#000000"
+    },
+    "away": {
+     "name": "Beşiktaş",
+     "color": "#000000",
+     "color2": "#ffffff"
+    },
+    "stories": [
+     {
+      "headline": "Vlahović misses Leverkusen trip",
+      "summary": "Fotomaç reports that striker Dušan Vlahović, taken off at half-time against Samsunspor with a left adductor strain, will not play at the BayArena.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/besiktas/2026/12/08/vlahovic-ve-murillodan-kotu-haber",
+      "publishedAt": "08 Dec 03:50",
+      "type": "injury",
+      "affects": [],
       "video": "",
       "graphic": {
        "team": "away",
@@ -1909,34 +2213,131 @@
       }
      },
      {
-      "headline": "Simeone blames disorganisation for 6-5 defeat by Betis",
-      "summary": "Atlético scored five but still lost 6-5 at home to Betis; Simeone said his side lost their shape after the break and Betis scored from almost every attack.",
-      "source": "SB Nation via Yahoo Sports",
-      "url": "https://sports.yahoo.com/soccer/articles/simeone-something-happened-had-never-025547236.html",
-      "publishedAt": "07 Dec 02:55",
-      "type": "press",
-      "affects": [
-       "Atlético u2.5 goals"
-      ],
+      "headline": "Leverkusen heavy favourites with the bookmakers",
+      "summary": "Average UK prices (Leverkusen 1.52, draw 4.65, Beşiktaş 5.16) give the hosts around a 62% chance.",
+      "source": "StatsHub odds",
+      "url": "https://www.statshub.com/fixture/bayer-04-leverkusen-vs-besiktas-mvzihl/586566",
+      "publishedAt": "08 Dec",
+      "type": "preview",
+      "affects": [],
       "video": "",
       "graphic": {
-       "quote": "Simeone: Atlético became disorganised after the break and Betis scored with almost every attack."
+       "probs": [
+        62,
+        20,
+        18
+       ]
       }
      },
      {
-      "headline": "PSV lose Mijnans for the rest of 2026",
-      "summary": "Midfielder Sven Mijnans went off injured in the 2-1 win at AZ and will miss the Atlético game. PSV expect him back in training in January.",
-      "source": "Goal",
-      "url": "https://goal.com/en/news/psv-rule-out-first-team-starter-for-2026/bltc2a88b98060f7a94",
-      "publishedAt": "06 Dec 13:51",
+      "headline": "Murillo also ruled out after MRI",
+      "summary": "Beşiktaş confirmed right-back Amir Murillo has the same adductor strain as Vlahović; beIN Sports' reporter says neither is expected to face Leverkusen.",
+      "source": "beIN Sports Türkiye",
+      "url": "https://beinsports.com.tr/haber/besiktastan-vlahovic-ve-murillo-icin-sakatlik-aciklamasi",
+      "publishedAt": "07 Dec 09:46",
+      "type": "injury",
+      "affects": [],
+      "video": "",
+      "graphic": {
+       "team": "away",
+       "position": "RB",
+       "status": "out"
+      }
+     },
+     {
+      "headline": "Beşiktaş aim to cement top-eight place",
+      "summary": "Beşiktaş sit seventh after winning 2-1 at Hapoel Beer-Sheva, while Leverkusen are fourth on 12 points going into matchday six.",
+      "source": "All Football",
+      "url": "https://m.dongqiudi.com/en/news/322232",
+      "publishedAt": "04 Dec",
+      "type": "preview",
+      "affects": [],
+      "video": "",
+      "graphic": {}
+     },
+     {
+      "headline": "Andrich out until January",
+      "summary": "Robert Andrich hurt his right calf in the win at Dinamo Zagreb and is expected to miss Leverkusen's remaining games before the winter break.",
+      "source": "Bulinews",
+      "url": "https://bulinews.com/leverkusen-dealt-robert-andrich-injury-blow",
+      "publishedAt": "29 Nov 18:03",
       "type": "injury",
       "affects": [],
       "video": "",
       "graphic": {
        "team": "home",
-       "position": "CM",
        "status": "out"
       }
+     }
+    ]
+   },
+   {
+    "fixture": "Lech Poznań v Ferencváros",
+    "competition": "UEFA Europa League",
+    "kickoff": "2026-12-10 20:00",
+    "home": {
+     "name": "Lech Poznań",
+     "color": "#005aa9",
+     "color2": "#ffffff"
+    },
+    "away": {
+     "name": "Ferencváros",
+     "color": "#00843d",
+     "color2": "#ffffff"
+    },
+    "stories": [
+     {
+      "headline": "Market leans slightly towards Ferencváros",
+      "summary": "Average UK prices (Lech 2.76, draw 3.48, Ferencváros 2.43) make the visitors narrow favourites in Poznań.",
+      "source": "StatsHub odds",
+      "url": "https://www.statshub.com/fixture/lech-poznan-vs-ferencvaros-tc-mvzii5/586572",
+      "publishedAt": "08 Dec",
+      "type": "preview",
+      "affects": [],
+      "video": "",
+      "graphic": {
+       "probs": [
+        34,
+        27,
+        39
+       ]
+      }
+     },
+     {
+      "headline": "Fradi chase a top-eight finish in Poznań",
+      "summary": "Ferencváros head to Lech third in the Europa League table on 13 points from five games, with the top eight going straight to the last 16.",
+      "source": "Üllői út 129.",
+      "url": "https://ulloi129.hu/2026/12/07/csutortokon-a-lech-vendegei-leszunk-egy-het-mulva-a-felcsutot-fogadjuk/",
+      "publishedAt": "07 Dec 06:45",
+      "type": "preview",
+      "affects": [],
+      "video": "",
+      "graphic": {}
+     },
+     {
+      "headline": "Kozubal forced off as Lech draw at Motor",
+      "summary": "Midfielder Antoni Kozubal went off injured after 36 minutes of Lech's 2-2 draw at Motor Lublin, adding to the club's injury worries before Ferencváros.",
+      "source": "WP SportoweFakty",
+      "url": "https://sportowefakty.wp.pl/pilka-nozna/1287663/lech-poznan-gubi-kolejne-punkty-a-dwa-razy-prowadzil-to-nie-ostatni-klopot-kolej",
+      "publishedAt": "05 Dec 18:28",
+      "type": "injury",
+      "affects": [],
+      "video": "",
+      "graphic": {
+       "team": "home",
+       "position": "CM"
+      }
+     },
+     {
+      "headline": "Lech's long absence list includes Ishak",
+      "summary": "FotMob's match page lists eight Lech absentees, among them striker Mikael Ishak, while Ferencváros are without the suspended Yusuf Bamidele.",
+      "source": "FotMob",
+      "url": "https://www.fotmob.com/matches/lech-poznan-vs-ferencvaros/w8auw",
+      "publishedAt": "",
+      "type": "team-news",
+      "affects": [],
+      "video": "",
+      "graphic": {}
      }
     ]
    }
