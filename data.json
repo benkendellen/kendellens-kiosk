@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T09:30:39Z",
+ "updatedAt": "2026-12-09T11:32:27Z",
  "picks": [
   {
    "scout": "Matchday",
@@ -193,6 +193,21 @@
    "result": "",
    "reason": "NEW. Best: Paddy Power 1.53 (avg 1.52, 3 books incl. B365). L10 10/10 all comps (9/10 in Bundesliga), L15 87%; HSV keep opponents under 2 in 60% of L10. Schalke without Lasme, Ebimbe, Wober; HSV without Poulsen, Muheim, Nadir, Remberg. Index: SUPPORTS (S04 NEC 2 LOW/Pace 62 MID; HSV Pace 56 LOW)",
    "stake": "",
+   "book": "Bet365",
+   "pl": null
+  },
+  {
+   "scout": "Cards & Fouls",
+   "color": "#f5c84b",
+   "fixture": "Bolton Wanderers v Wrexham (Championship)",
+   "kickoff": "2026-12-11 20:00",
+   "who": "Josh Sheehan (Bolton Wanderers)",
+   "market": "Player fouls",
+   "line": "Over 0.5",
+   "price": 1.5,
+   "result": "",
+   "reason": "L10 9/10 (all comps), L15 80%, L20 15/20 = 75% (1.2/start) v 66.7% implied; started all of his last 20 (avg 89 min), last start 5 Dec. Best: Winamax 1.50 = BetVictor 1.50 (BetMGM UK 1.47 within 5%; B365 1.40). Bolton 2.80 / Wrexham 2.66 = even game. Risk: L20 edge only +8pp; Wrexham's away opponents commit 10.0 fouls/g v 10.93 Champ avg (under); ref TBC; no XI yet. Index: NEUTRAL (Bolton PPDA 46.2 MID, Wrexham TCIX 40.6 MID; GB)",
+   "stake": "0.25",
    "book": "Bet365",
    "pl": null
   },
