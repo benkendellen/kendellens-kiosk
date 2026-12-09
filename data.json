@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T11:32:27Z",
+ "updatedAt": "2026-12-09T13:14:44Z",
  "picks": [
   {
    "scout": "Matchday",
@@ -13,36 +13,6 @@
    "result": "",
    "reason": "Best: Sky Bet 1.67 (Paddy Power 1.65, avg 1.60; B365 not quoting). Early 1.80 PP shortened; outlier flag resolved. Coventry concede 5+ in 40% of L10. Correlated with Coventry under. Index: SUPPORTS (Ips NEC 53.8 MID, Pace 52.2 MID; Cov Pace 27.0 LOW)",
    "stake": "",
-   "book": "Bet365",
-   "pl": null
-  },
-  {
-   "scout": "Cards & Fouls",
-   "color": "#f5c84b",
-   "fixture": "Barcelona v Manchester City (UCL)",
-   "kickoff": "2026-12-08 20:00",
-   "who": "Elliot Anderson (Manchester City)",
-   "market": "Player fouls won",
-   "line": "Over 1.5",
-   "price": 1.73,
-   "result": "",
-   "reason": "Recheck of the 7 Dec KEEP (same bet - P/L counts on the first KEEP line at 1.73). In the StatsHub predicted XI (RCDM), fit, started 5/5. Club L10 8/10 (all comps 9/10), 14/18 at City (77.8%), L20 75%, L40 65% v 65.2% implied. Barcelona's home opponents win 12 fouls/g v 11.38 UCL avg; Barça 2.00 favs, City 3.25 (3.20 on 7 Dec, no real move). Ref Clement Turpin average (4.1 cards/g L10). Best: Bet365 1.53 (Winamax/Sky Bet/Betfair SB 1.50 within 5%); early 1.73 William Hill, WH no longer prices it so closing taken at Bet365 1.53 (B365 was 1.727 on 7 Dec) = shortened. Risk: L40 now only equals the price, UCL 2/4, at RCDM 58.8%, XI predicted (Sports Mole expects 3 City changes), no Super Sub in UCL. Index: SUPPORTS (Barcelona PPDA 99.3 HIGH, Man City TCIX 98.7 HIGH; whole file)",
-   "stake": "0.5",
-   "book": "Bet365",
-   "pl": null
-  },
-  {
-   "scout": "Cards & Fouls",
-   "color": "#f5c84b",
-   "fixture": "PSV Eindhoven v Atlético Madrid (UCL)",
-   "kickoff": "2026-12-09 20:00",
-   "who": "Robin Le Normand (Atlético Madrid)",
-   "market": "Player fouls",
-   "line": "Over 0.5",
-   "price": 1.53,
-   "result": "",
-   "reason": "Upgrade of the 7 Dec WATCH row (same bet - settle once). Now in the predicted XI and fit (checkBet). L10 9/10 (1.3/start), L20 70%, away 78.8% (52 starts) v 65.2% implied; L40 65%. PSV's home opponents commit 12.5 fouls/g v 11.7 UCL avg. Best: Bet365 1.53 (Winamax 1.46 within 5%; Betfred 1.40); was 1.61 BetVictor on 7 Dec. Risk: L40 only equals the price, started 3 of last 5, RCB 62.5%, ref TBC, no Super Sub in UCL. Index: SUPPORTS (Atlético PPDA 54.0 MID, PSV TCIX 92.7 HIGH; whole file)",
-   "stake": "0.25",
    "book": "Bet365",
    "pl": null
   },
@@ -240,6 +210,21 @@
    "stake": "",
    "book": "Bet365",
    "pl": null
+  },
+  {
+   "scout": "Cards & Fouls",
+   "color": "#f5c84b",
+   "fixture": "Barcelona v Manchester City (UCL)",
+   "kickoff": "2026-12-08 20:00",
+   "who": "Elliot Anderson (Manchester City)",
+   "market": "Player fouls won",
+   "line": "Over 1.5",
+   "price": 1.73,
+   "result": "won",
+   "reason": "Recheck of the 7 Dec KEEP (same bet - P/L counts on the first KEEP line at 1.73). In the StatsHub predicted XI (RCDM), fit, started 5/5. Club L10 8/10 (all comps 9/10), 14/18 at City (77.8%), L20 75%, L40 65% v 65.2% implied. Barcelona's home opponents win 12 fouls/g v 11.38 UCL avg; Barça 2.00 favs, City 3.25 (3.20 on 7 Dec, no real move). Ref Clement Turpin average (4.1 cards/g L10). Best: Bet365 1.53 (Winamax/Sky Bet/Betfair SB 1.50 within 5%); early 1.73 William Hill, WH no longer prices it so closing taken at Bet365 1.53 (B365 was 1.727 on 7 Dec) = shortened. Risk: L40 now only equals the price, UCL 2/4, at RCDM 58.8%, XI predicted (Sports Mole expects 3 City changes), no Super Sub in UCL. Index: SUPPORTS (Barcelona PPDA 99.3 HIGH, Man City TCIX 98.7 HIGH; whole file) (P/L counted on first KEEP line)",
+   "stake": "0.5",
+   "book": "Bet365",
+   "pl": 0.36
   },
   {
    "scout": "Early Market",
@@ -1125,21 +1110,6 @@
    "stake": "",
    "book": "Bet365",
    "pl": 0.73
-  },
-  {
-   "scout": "Early Market",
-   "color": "#c084fc",
-   "fixture": "Preston North End v Norwich City",
-   "kickoff": "2026-11-28 12:30",
-   "who": "Jordan Thompson (Preston)",
-   "market": "Player fouls committed over",
-   "line": "0.5",
-   "price": 1.44,
-   "result": "lost",
-   "reason": "Norwich draw 12.75/away game v 10.91 avg. Settled: 0 fouls.",
-   "stake": "",
-   "book": "Bet365",
-   "pl": -1.0
   }
  ],
  "news": {
