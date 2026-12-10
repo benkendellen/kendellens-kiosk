@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T09:35:27Z",
+ "updatedAt": "2026-12-10T11:28:15Z",
  "picks": [
   {
    "scout": "Matchday",
@@ -163,6 +163,21 @@
    "result": "",
    "reason": "L10 9/10 (all comps), L15 80%, L20 15/20 = 75% (1.2/start) v 66.7% implied; started all of his last 20 (avg 89 min), last start 5 Dec. Best: Winamax 1.50 = BetVictor 1.50 (BetMGM UK 1.47 within 5%; B365 1.40). Bolton 2.80 / Wrexham 2.66 = even game. Risk: L20 edge only +8pp; Wrexham's away opponents commit 10.0 fouls/g v 10.93 Champ avg (under); ref TBC; no XI yet. Index: NEUTRAL (Bolton PPDA 46.2 MID, Wrexham TCIX 40.6 MID; GB)",
    "stake": "0.25",
+   "book": "Bet365",
+   "pl": null
+  },
+  {
+   "scout": "Cards & Fouls",
+   "color": "#f5c84b",
+   "fixture": "Preston North End v Middlesbrough (Championship)",
+   "kickoff": "2026-12-12 12:30",
+   "who": "Neto Borges (Middlesbrough)",
+   "market": "Player fouls won",
+   "line": "Over 0.5",
+   "price": 1.52,
+   "result": "",
+   "reason": "L10 10/10 (1.4/start), L20 15/20 = 75%, L40 31/40 = 77.5%, at Boro 14/18 = 77.8%, at LCB 15/19 v 65.8% implied. Fit; started 4 of last 5 (1 DNP). Boro 1.48 (Bet365) away favourites v Preston 6.40 (BetMGM UK) = Boro have the ball. Preston's home opponents win 11.0 fouls/g v 10.87 Champ avg (neutral). Best: Winamax 1.52 (BetMGM UK 1.50 within 5%; no B365 line). Risk: L20 edge only +9pp; now LCB in a back three; short rest (Boro played 8 Dec, Preston 9 Dec); no XI; ref TBC. Index: NEUTRAL (Preston PPDA 17.2 LOW, Boro TCIX 98.2 HIGH; GB)",
+   "stake": "0.5",
    "book": "Bet365",
    "pl": null
   },
