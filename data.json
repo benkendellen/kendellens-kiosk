@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T11:03:47Z",
+ "updatedAt": "2026-12-11T12:52:16Z",
  "picks": [
   {
    "scout": "Matchday",
@@ -17,21 +17,6 @@
    "pl": null
   },
   {
-   "scout": "Cards & Fouls",
-   "color": "#f5c84b",
-   "fixture": "Lech Poznań v Ferencváros TC (UEL)",
-   "kickoff": "2026-12-10 20:00",
-   "who": "Mariano Gómez (Ferencváros TC)",
-   "market": "Player fouls",
-   "line": "Over 0.5",
-   "price": 1.54,
-   "result": "",
-   "reason": "Recheck of the 7 Dec early KEEP (early 1.54 Winamax, now 1.52 Winamax = shortened). L10 9/10 (2.0/start), L20 85%, L40 80%, at Ferencváros 29/36 = 80.6%, at LCB 82.9% v 65.8% implied. Predicted XI at LCB (not confirmed at 11:37), fit, started 5 of last 5. Lech's home opponents commit 14 fouls/g v 13.06 UEL avg (over). Ref Andris Treimanis: 5.1 cards and 27.18 fouls/g career (strict v ~25.4 UEL avg). Even game: Lech 2.80 / Draw 3.55 / FTC 2.50 (Bet365, BetMGM UK). Best: Winamax 1.52 (BetMGM UK 1.47 within 5%; no B365). Risk: UEL only 6/9 = 66.7% ≈ implied; XI predicted; no Super Sub. Index: SUPPORTS (Ferencváros PPDA 98.4 HIGH, Lech TCIX 38.2 MID; whole file)",
-   "stake": "0.25",
-   "book": "Bet365",
-   "pl": null
-  },
-  {
    "scout": "Early Market",
    "color": "#c084fc",
    "fixture": "Hamburger SV v FC Schalke 04",
@@ -43,21 +28,6 @@
    "result": "",
    "reason": "SEEN (1.53 Paddy Power on 9 Dec, unchanged). Best: Bet365 1.53 (avg 1.50, 3 books). 9/9 in Bundesliga (avg 0.33), L10 10/10 all comps; HSV keep opponents under 2 in 60% of L10. Schalke without Lasme, Ebimbe, Wober; HSV without Poulsen, Muheim, Nadir, Remberg, Omari. Index: SUPPORTS (S04 NEC 2 LOW/Pace 62 MID; HSV Pace 56 LOW)",
    "stake": "",
-   "book": "Bet365",
-   "pl": null
-  },
-  {
-   "scout": "Cards & Fouls",
-   "color": "#f5c84b",
-   "fixture": "Bolton Wanderers v Wrexham (Championship)",
-   "kickoff": "2026-12-11 20:00",
-   "who": "Josh Sheehan (Bolton Wanderers)",
-   "market": "Player fouls",
-   "line": "Over 0.5",
-   "price": 1.5,
-   "result": "",
-   "reason": "L10 9/10 (all comps), L15 80%, L20 15/20 = 75% (1.2/start) v 66.7% implied; started all of his last 20 (avg 89 min), last start 5 Dec. Best: Winamax 1.50 = BetVictor 1.50 (BetMGM UK 1.47 within 5%; B365 1.40). Bolton 2.80 / Wrexham 2.66 = even game. Risk: L20 edge only +8pp; Wrexham's away opponents commit 10.0 fouls/g v 10.93 Champ avg (under); ref TBC; no XI yet. Index: NEUTRAL (Bolton PPDA 46.2 MID, Wrexham TCIX 40.6 MID; GB)",
-   "stake": "0.25",
    "book": "Bet365",
    "pl": null
   },
@@ -255,6 +225,21 @@
    "stake": "",
    "book": "Bet365",
    "pl": null
+  },
+  {
+   "scout": "Cards & Fouls",
+   "color": "#f5c84b",
+   "fixture": "Lech Poznań v Ferencváros TC (UEL)",
+   "kickoff": "2026-12-10 20:00",
+   "who": "Mariano Gómez (Ferencváros TC)",
+   "market": "Player fouls",
+   "line": "Over 0.5",
+   "price": 1.54,
+   "result": "void",
+   "reason": "Recheck of the 7 Dec early KEEP (early 1.54 Winamax, now 1.52 Winamax = shortened). L10 9/10 (2.0/start), L20 85%, L40 80%, at Ferencváros 29/36 = 80.6%, at LCB 82.9% v 65.8% implied. Predicted XI at LCB (not confirmed at 11:37), fit, started 5 of last 5. Lech's home opponents commit 14 fouls/g v 13.06 UEL avg (over). Ref Andris Treimanis: 5.1 cards and 27.18 fouls/g career (strict v ~25.4 UEL avg). Even game: Lech 2.80 / Draw 3.55 / FTC 2.50 (Bet365, BetMGM UK). Best: Winamax 1.52 (BetMGM UK 1.47 within 5%; no B365). Risk: UEL only 6/9 = 66.7% ≈ implied; XI predicted; no Super Sub. Index: SUPPORTS (Ferencváros PPDA 98.4 HIGH, Lech TCIX 38.2 MID; whole file) (P/L counted on first KEEP line)",
+   "stake": "0.25",
+   "book": "Bet365",
+   "pl": 0.0
   },
   {
    "scout": "Early Market",
@@ -1140,21 +1125,6 @@
    "stake": "",
    "book": "Bet365",
    "pl": 0.5
-  },
-  {
-   "scout": "Early Market",
-   "color": "#c084fc",
-   "fixture": "Inter v Genoa",
-   "kickoff": "2026-11-28 19:45",
-   "who": "Genoa",
-   "market": "Team corners over",
-   "line": "2.5",
-   "price": 2.1,
-   "result": "won",
-   "reason": "Inter concede it 7/10 all comps. Settled: 7 corners.",
-   "stake": "",
-   "book": "Bet365",
-   "pl": 1.1
   }
  ],
  "news": {
