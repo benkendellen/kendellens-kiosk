@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T09:50:02Z",
+ "updatedAt": "2026-12-12T11:56:01Z",
  "picks": [
   {
    "scout": "Matchday",
@@ -13,21 +13,6 @@
    "result": "",
    "reason": "Best: Sky Bet 1.67 (Paddy Power 1.65, avg 1.60; B365 not quoting). Early 1.80 PP shortened; outlier flag resolved. Coventry concede 5+ in 40% of L10. Correlated with Coventry under. Index: SUPPORTS (Ips NEC 53.8 MID, Pace 52.2 MID; Cov Pace 27.0 LOW)",
    "stake": "",
-   "book": "Bet365",
-   "pl": null
-  },
-  {
-   "scout": "Cards & Fouls",
-   "color": "#f5c84b",
-   "fixture": "Preston North End v Middlesbrough (Championship)",
-   "kickoff": "2026-12-12 12:30",
-   "who": "Neto Borges (Middlesbrough)",
-   "market": "Player fouls won",
-   "line": "Over 0.5",
-   "price": 1.52,
-   "result": "",
-   "reason": "L10 10/10 (1.4/start), L20 15/20 = 75%, L40 31/40 = 77.5%, at Boro 14/18 = 77.8%, at LCB 15/19 v 65.8% implied. Fit; started 4 of last 5 (1 DNP). Boro 1.48 (Bet365) away favourites v Preston 6.40 (BetMGM UK) = Boro have the ball. Preston's home opponents win 11.0 fouls/g v 10.87 Champ avg (neutral). Best: Winamax 1.52 (BetMGM UK 1.50 within 5%; no B365 line). Risk: L20 edge only +9pp; now LCB in a back three; short rest (Boro played 8 Dec, Preston 9 Dec); no XI; ref TBC. Index: NEUTRAL (Preston PPDA 17.2 LOW, Boro TCIX 98.2 HIGH; GB)",
-   "stake": "0.5",
    "book": "Bet365",
    "pl": null
   },
@@ -118,6 +103,21 @@
    "result": "",
    "reason": "NEW. Best: BetMGM UK 1.58 (avg 1.54, 6 books; B365 not refreshed 5 days). 10/10 in Championship (avg 7.0); Cardiff opp L10 80%. Saints without Downes, Dobbin; Cardiff without Osho, Ng, I. Davies. Index: SUPPORTS (SOU NEC 67 HIGH/Pace 70 HIGH; CAR Pace 99.8 HIGH)",
    "stake": "",
+   "book": "Bet365",
+   "pl": null
+  },
+  {
+   "scout": "Cards & Fouls",
+   "color": "#f5c84b",
+   "fixture": "Manchester City v Chelsea (Premier League)",
+   "kickoff": "2026-12-12 17:30",
+   "who": "Elliot Anderson (Manchester City)",
+   "market": "Player fouls won",
+   "line": "Over 1.5",
+   "price": 1.55,
+   "result": "",
+   "reason": "Recheck of the 9 Dec early WATCH (early 1.73 Bet365, now 1.53 Bet365 = shortened 11.6%). PL L10 10/10, all comps L10 9/10, L15 87%, L20 75% (2.4/start) v 64.5% implied. Predicted LCDM, started last game; City's last European game was Tue 8 Dec (4 days) so no rotation flag. City 1.67 favourites with 56.7% possession L10; City's opponents commit 15.0 fouls/g L10. Ref Samuel Barrott 3.5 cards/g L10 (3.14 in 7 PL games) = lenient-average. Risk: Chelsea commit only 9.5 fouls/g L10 and Chelsea's away opponents win 10.67 v 12.11 (under); XI predicted. Best: William Hill 1.55 (20h old; B365 1.53 within 5%, BetMGM UK 1.45, Winamax 1.43). Index: NEUTRAL (Chelsea PPDA 21.2 LOW, City TCIX 98.7 HIGH; GB)",
+   "stake": "0.5",
    "book": "Bet365",
    "pl": null
   },
