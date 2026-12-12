@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T08:09:26Z",
+ "updatedAt": "2026-12-12T09:50:02Z",
  "picks": [
   {
    "scout": "Matchday",
@@ -12,21 +12,6 @@
    "price": 1.67,
    "result": "",
    "reason": "Best: Sky Bet 1.67 (Paddy Power 1.65, avg 1.60; B365 not quoting). Early 1.80 PP shortened; outlier flag resolved. Coventry concede 5+ in 40% of L10. Correlated with Coventry under. Index: SUPPORTS (Ips NEC 53.8 MID, Pace 52.2 MID; Cov Pace 27.0 LOW)",
-   "stake": "",
-   "book": "Bet365",
-   "pl": null
-  },
-  {
-   "scout": "Early Market",
-   "color": "#c084fc",
-   "fixture": "Hamburger SV v FC Schalke 04",
-   "kickoff": "2026-12-11 19:30",
-   "who": "FC Schalke 04",
-   "market": "Team goals under",
-   "line": "1.5",
-   "price": 1.53,
-   "result": "",
-   "reason": "SEEN (1.53 Paddy Power on 9 Dec, unchanged). Best: Bet365 1.53 (avg 1.50, 3 books). 9/9 in Bundesliga (avg 0.33), L10 10/10 all comps; HSV keep opponents under 2 in 60% of L10. Schalke without Lasme, Ebimbe, Wober; HSV without Poulsen, Muheim, Nadir, Remberg, Omari. Index: SUPPORTS (S04 NEC 2 LOW/Pace 62 MID; HSV Pace 56 LOW)",
    "stake": "",
    "book": "Bet365",
    "pl": null
@@ -191,8 +176,23 @@
    "line": "1.5",
    "price": 1.73,
    "result": "",
-   "reason": "SEEN (1.73 B365 on 10 Dec, unchanged). Best: Betfred 1.73 (avg 1.66, 7 books; B365 1.73 not refreshed 3 days). 10/10 in PL (avg 2.9), 9/10 all comps; Everton opp L10 60%. Referee not named. Brighton played Monaco Thu (rotation); Dunk, Yalcouye out, Chema Andres banned. Index: NEUTRAL (BHA PPDA 98 HIGH; EVE TCIX 23 LOW)",
+   "reason": "SEEN (1.73 Betfred on 11 Dec, unchanged). Best: Betfred 1.73 (a day old; avg 1.66, 6 books; B365 1.73 not refreshed 2 days). 10/10 in PL (avg 2.9); Everton opp L10 60%. Ref Darren England: 4.2 cards/g last 10, both teams carded 10/10. Brighton played Monaco Thu (rotation risk); Chema Andres banned. Index: NEUTRAL (BHA PPDA 98 HIGH; EVE TCIX 23 LOW)",
    "stake": "",
+   "book": "Bet365",
+   "pl": null
+  },
+  {
+   "scout": "Cards & Fouls",
+   "color": "#f5c84b",
+   "fixture": "1. FSV Mainz 05 v SC Freiburg (Bundesliga)",
+   "kickoff": "2026-12-13 14:30",
+   "who": "1. FSV Mainz 05",
+   "market": "Team cards",
+   "line": "Over 1.5",
+   "price": 1.67,
+   "result": "",
+   "reason": "Mainz L10 8/10 all comps (Bundesliga 8/10) v 59.9% implied; Freiburg's opponents 7/10 all comps. Projection (Mainz 2.6 cards/g for + Freiburg opponents 2.0/g)/2 = 2.3 -> fair ~1.49 (67%). Mainz commit 12.6 fouls/g (L10) with 47.7% possession. Ref Sascha Stegemann 4.4 cards/g L10, home sides 2.2/g, 6/10 over 3.5, both teams carded 8/10 = average-to-firm. Mainz 2.43 home favourites. Against: Freiburg's Bundesliga opponents only 4/10 over 1.5; Freiburg played UECL Thu 10 Dec (rotation); prices ~21h old. Best: Betfred 1.67 (avg 1.65 over 6 books, within 5%; B365 1.67 2 days old). Index: SUPPORTS (Mainz PPDA 69.9 HIGH, Freiburg TCIX 68.1 MID; DE)",
+   "stake": "0.25",
    "book": "Bet365",
    "pl": null
   },
@@ -206,7 +206,7 @@
    "line": "3.5",
    "price": 1.62,
    "result": "",
-   "reason": "SEEN (1.62 Betfred on 10 Dec; now longer +3.1%). Best: Bet365 1.67 (avg 1.60, 7 books). 19/19 in BL (avg 6.21), L15 100% all comps; Bayern opp L10 40% (floor; 50% BL). Hoffenheim won 4-1 in UEL Thu (rotation) and miss Kramaric, Bernardo, Kabak (ban); Bayern miss Kane, Musiala, Laimer, Neuer, Kimmich (ban). Index: SUPPORTS (TSG NEC 70/Pace 79; FCB Pace 91 HIGH)",
+   "reason": "SEEN (1.67 Bet365 on 11 Dec; now shorter -3.0%). Best: Bet365 1.62 (BetVictor 1.57, avg 1.55, 7 books). 19/19 in Bundesliga (avg 6.21), L15 15/15 all comps; Bayern concede 4+ in 40% of L10. Bayern without Kane, Musiala, Olise, Laimer, Kimmich (ban); Hoffenheim without Kramaric, Kabak (ban); Hoffenheim played Anderlecht Thu. Index: SUPPORTS (HOF NEC 70 HIGH/Pace 79 MID; FCB Pace 91 HIGH)",
    "stake": "",
    "book": "Bet365",
    "pl": null
@@ -221,10 +221,70 @@
    "line": "0.5",
    "price": 1.4,
    "result": "",
-   "reason": "NEW (this fixture). Best: Bet365 1.40 (Super Sub; 10bet 1.33; BetMGM UK 1.33). 13/13 since joining Bremen; L40 80% v 71.4% implied. Leverkusen allow 5.33 SoT/g away v 6.12 avg (mild headwind). Started 5/5, fit; no lineup yet. Bremen without Arthur, Weiser, Stark. Index: SUPPORTS (SVW NEC 89 HIGH/Pace 72.5 MID; B04 Pace 80 HIGH)",
+   "reason": "SEEN (1.40 Bet365 on 10 Dec, unchanged). Best: Bet365 1.40 (Super Sub; BetVictor 1.33). 13/13 since joining Bremen, L40 80% (Super Sub) v 71.4% implied. Leverkusen allow 5.33 SoT/g away v 6.13 avg (mild headwind). Fit, predicted XI. Index: SUPPORTS (SVW NEC 89 HIGH/Pace 73 MID; B04 Pace 80 HIGH)",
    "stake": "",
    "book": "Bet365",
    "pl": null
+  },
+  {
+   "scout": "Early Market",
+   "color": "#c084fc",
+   "fixture": "SV Werder Bremen v Bayer 04 Leverkusen",
+   "kickoff": "2026-12-13 18:30",
+   "who": "Bayer 04 Leverkusen",
+   "market": "Team goals over",
+   "line": "1.5",
+   "price": 1.5,
+   "result": "",
+   "reason": "NEW. Best: BetMGM UK 1.50 (B365 1.50, PP 1.50). 5/5 in Bundesliga (avg 2.6), L10 9/10 all comps; Bremen concede 2+ in 70% of L10. Bremen 8 out incl. defenders Agu, Ndiaye, Stark, Deman; Leverkusen without Terrier, Andrich, Medina (ban), played Besiktas Thu. Index: SUPPORTS (B04 NEC 94 HIGH/Pace 80 HIGH; SVW Pace 73 MID)",
+   "stake": "",
+   "book": "Bet365",
+   "pl": null
+  },
+  {
+   "scout": "Early Market",
+   "color": "#c084fc",
+   "fixture": "Juventus v Monza",
+   "kickoff": "2026-12-14 19:45",
+   "who": "Monza",
+   "market": "Team shots on target over",
+   "line": "2.5",
+   "price": 1.73,
+   "result": "",
+   "reason": "SEEN (1.73 Bet365 WATCH on 11 Dec, unchanged). Best: BetVictor 1.73 (B365 1.73, avg 1.64, 6 books) - outlier flag cleared. 14/14 in Serie A (avg 5.21), L15 100% all comps; Juve concede 3+ SoT in 50% of L10. Juve played Hapoel Beer Sheva Thu; Monza without Birindelli, Lucchesi; Varela doubtful. Index: NEUTRAL (MON NEC 68 MID/Pace 83 HIGH; JUV Pace 5 LOW)",
+   "stake": "",
+   "book": "Bet365",
+   "pl": null
+  },
+  {
+   "scout": "Early Market",
+   "color": "#c084fc",
+   "fixture": "Espanyol v Celta Vigo",
+   "kickoff": "2026-12-14 20:00",
+   "who": "Celta Vigo",
+   "market": "Team goals under",
+   "line": "1.5",
+   "price": 1.46,
+   "result": "",
+   "reason": "NEW. Best: BetMGM UK 1.46 (B365 1.40, PP 1.36). 6/6 in LaLiga (avg 0.5), L10 9/10 all comps; Espanyol keep opponents under 2 in 60% of L10. Celta without Aspas, Nunez, Caceres; played Marseille Thu. Index: SUPPORTS (CEL NEC 2 LOW/Pace 2 LOW; ESP Pace 6 LOW)",
+   "stake": "",
+   "book": "Bet365",
+   "pl": null
+  },
+  {
+   "scout": "Early Market",
+   "color": "#c084fc",
+   "fixture": "Hamburger SV v FC Schalke 04",
+   "kickoff": "2026-12-11 19:30",
+   "who": "FC Schalke 04",
+   "market": "Team goals under",
+   "line": "1.5",
+   "price": 1.53,
+   "result": "lost",
+   "reason": "SEEN (1.53 Paddy Power on 9 Dec, unchanged). Best: Bet365 1.53 (avg 1.50, 3 books). 9/9 in Bundesliga (avg 0.33), L10 10/10 all comps; HSV keep opponents under 2 in 60% of L10. Schalke without Lasme, Ebimbe, Wober; HSV without Poulsen, Muheim, Nadir, Remberg, Omari. Index: SUPPORTS (S04 NEC 2 LOW/Pace 62 MID; HSV Pace 56 LOW) (P/L counted on first KEEP line)",
+   "stake": "",
+   "book": "Bet365",
+   "pl": -1.0
   },
   {
    "scout": "Cards & Fouls",
@@ -1110,21 +1170,6 @@
    "stake": "",
    "book": "Bet365",
    "pl": -1.0
-  },
-  {
-   "scout": "Overs",
-   "color": "#f472b6",
-   "fixture": "Swansea v Cardiff",
-   "kickoff": "2026-11-29 12:00",
-   "who": "Match",
-   "market": "Goals",
-   "line": "Over 2.5",
-   "price": 1.5,
-   "result": "won",
-   "reason": "Core 75; both PPDA>=70; Cardiff L10 avg 4.3 goals; Stamenic (SWA M) ban to 29 Nov",
-   "stake": "",
-   "book": "Bet365",
-   "pl": 0.5
   }
  ],
  "news": {
