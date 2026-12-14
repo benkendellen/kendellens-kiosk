@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T12:28:42Z",
+ "updatedAt": "2026-12-14T09:55:50Z",
  "picks": [
   {
    "scout": "Matchday",
@@ -17,21 +17,6 @@
    "pl": null
   },
   {
-   "scout": "Overs",
-   "color": "#f472b6",
-   "fixture": "Lazio v Roma",
-   "kickoff": "2026-12-13 11:30",
-   "who": "Match",
-   "market": "Goals",
-   "line": "Over 2.5",
-   "price": 1.6,
-   "result": "",
-   "reason": "KEEP #1 of 1. Core 71.1 (LAZ Pace 26.3/NEC 68.4; ROM Pace 89.5/NEC 100 league-rel); both 8/10 (L10 avg 3.5 / 4.2 match goals); Bet365 1.60, BetMGM 1.58, Paddy Power 1.57 within 5% (not stale); Roma UCL Tue 8 Dec (5 days); risk: derby caution, Roma last game 0-0, Pellegrini/Wesley/Rensch/Mancini out (no key attacker newly out)",
-   "stake": "",
-   "book": "Bet365",
-   "pl": null
-  },
-  {
    "scout": "Cards & Fouls",
    "color": "#f5c84b",
    "fixture": "Brighton & Hove Albion v Everton (Premier League)",
@@ -43,21 +28,6 @@
    "result": "",
    "reason": "Recheck of the 11 Dec early KEEP (early 1.73 Bet365, now 1.73 Bet365 = unchanged). Brighton L10 9/10 all comps, PL L10 10/10; Everton's opponents 6/10 v 57.8% implied. Projection (2.9 + 2.2)/2 = 2.55 cards. Ref Darren England 4.2 cards/g L10 (home 2.0, away 2.2), 8/10 over 3.5, both teams carded 10/10 = average-to-firm. Against: Brighton 1.80 favourites (drifted from 1.70) with the ball; Everton favourites for most cards (1.91 Sky Bet); Brighton played UECL Thu; Chema Andres suspended; XI predicted. Best: Bet365 1.73 (Coral 1.70 within 5%, 5h old; avg 1.64 over 6 books). Index: NEUTRAL (Brighton PPDA 97.8 HIGH, Everton TCIX 22.8 LOW; GB)",
    "stake": "0.5",
-   "book": "Bet365",
-   "pl": null
-  },
-  {
-   "scout": "Matchday",
-   "color": "#60a5fa",
-   "fixture": "Brighton & Hove Albion v Everton",
-   "kickoff": "2026-12-13 14:00",
-   "who": "Brighton & Hove Albion",
-   "market": "Team cards over",
-   "line": "1.5",
-   "price": 1.73,
-   "result": "",
-   "reason": "SEEN (1.73 B365 on 10 Dec, B365 unchanged; 1.73 Betfred on 11/12 Dec - Betfred not refreshed for 3 days). Best: Bet365 1.73 (Coral/Ladbrokes 1.70, BetMGM UK 1.62, PP 1.53; avg 1.63, 7 books). 10/10 in PL (avg 2.9), L10 9/10 all comps; Everton opp L10 60%. Ref Darren England 4.2 cards/g L10, both teams carded 10/10. Brighton played Monaco Thu; Chema Andres banned, Dunk, Mitoma, Yalcouye, Tzimas out. Index: NEUTRAL (BHA PPDA 97.8 HIGH; EVE TCIX 22.8 LOW)",
-   "stake": "",
    "book": "Bet365",
    "pl": null
   },
@@ -137,51 +107,6 @@
    "pl": null
   },
   {
-   "scout": "Matchday",
-   "color": "#60a5fa",
-   "fixture": "TSG Hoffenheim v FC Bayern München",
-   "kickoff": "2026-12-13 16:30",
-   "who": "TSG Hoffenheim",
-   "market": "Team corners over",
-   "line": "3.5",
-   "price": 1.62,
-   "result": "",
-   "reason": "SEEN (1.62 Betfred on 10 Dec - Betfred not refreshed; 1.67 B365 on 11 Dec - now 1.62, shortened 3.1%; 1.62 B365 on 12 Dec unchanged). Best: Bet365 1.62 (BetMGM UK 1.55; avg 1.54, 3 books). 19/19 in BL (avg 6.21), L15 15/15 all comps; Bayern concede 4+ in 40% of L10 (floor; 50% BL). Hoffenheim played Anderlecht Thu (rotation risk); without Kramaric, Bernardo, Hajdari, Kabak (ban). Bayern without Kane, Musiala, Olise, Laimer, Neuer, Urbig, Kimmich (ban). Ref Felix Zwayer. Index: SUPPORTS (TSG NEC 70.1 HIGH/Pace 79.2 HIGH; FCB Pace 90.8 HIGH)",
-   "stake": "",
-   "book": "Bet365",
-   "pl": null
-  },
-  {
-   "scout": "Matchday",
-   "color": "#60a5fa",
-   "fixture": "SV Werder Bremen v Bayer 04 Leverkusen",
-   "kickoff": "2026-12-13 18:30",
-   "who": "Niclas Fullkrug (Werder Bremen)",
-   "market": "Player shots on target over",
-   "line": "0.5",
-   "price": 1.4,
-   "result": "",
-   "reason": "SEEN (1.40 B365 on 10 & 12 Dec, unchanged). Best: BetVictor 1.44 (B365 1.40 Super Sub; Codere 1.30). 13/13 since joining Bremen; L40 77.5% v 69.4% implied. Started 5 of last 5, fit; no cup tie. Leverkusen allow 5.33 SoT/g away v 6.12 avg (mild headwind). Index: SUPPORTS (SVW NEC 88.6 HIGH/Pace 72.5 MID; B04 Pace 79.7 HIGH)",
-   "stake": "",
-   "book": "Bet365",
-   "pl": null
-  },
-  {
-   "scout": "Matchday",
-   "color": "#60a5fa",
-   "fixture": "SV Werder Bremen v Bayer 04 Leverkusen",
-   "kickoff": "2026-12-13 18:30",
-   "who": "Bayer 04 Leverkusen",
-   "market": "Team goals over",
-   "line": "1.5",
-   "price": 1.5,
-   "result": "",
-   "reason": "SEEN (1.50 BetMGM UK on 12 Dec - now 1.52, drifted 1.3%). Best: BetMGM UK 1.52 (avg 1.51, 3 books; B365 1.50). 5/5 in BL (avg 2.6), L10 9/10 all comps; Bremen concede 2+ in 70% of L10. Bremen 8 out incl. defenders Agu, Ndiaye, Stark, Deman; Leverkusen without Terrier, Andrich, Medina (ban), played Besiktas Thu. Ref Soren Storks. Index: SUPPORTS (B04 NEC 94.2 HIGH/Pace 79.7 HIGH; SVW Pace 72.5 MID)",
-   "stake": "",
-   "book": "Bet365",
-   "pl": null
-  },
-  {
    "scout": "Early Market",
    "color": "#c084fc",
    "fixture": "Juventus v Monza",
@@ -210,6 +135,171 @@
    "stake": "",
    "book": "Bet365",
    "pl": null
+  },
+  {
+   "scout": "Early Market",
+   "color": "#c084fc",
+   "fixture": "FK Jablonec v FC Iberia 1999",
+   "kickoff": "2026-12-17 20:00",
+   "who": "FK Jablonec",
+   "market": "Team goals under",
+   "line": "2.5",
+   "price": 1.57,
+   "result": "",
+   "reason": "NEW. Best: Bet365 1.57 (avg 1.53, 3 books). 11/11 in Conference League (avg 1.27), L10 10/10 all comps; Iberia allow under 2.5 in 90% of L10. Market has Jablonec O1.5 at 1.44. Milla out. Index: NEUTRAL (JAB NO INDEX; IBE NO INDEX)",
+   "stake": "",
+   "book": "Bet365",
+   "pl": null
+  },
+  {
+   "scout": "Early Market",
+   "color": "#c084fc",
+   "fixture": "Panathinaikos v Brighton & Hove Albion",
+   "kickoff": "2026-12-17 20:00",
+   "who": "Panathinaikos",
+   "market": "Team corners over",
+   "line": "2.5",
+   "price": 1.45,
+   "result": "",
+   "reason": "NEW. Best: BetMGM UK 1.45 (only book quoting; B365 not quoting). 11/11 in Conference League (avg 6.73), L10 9/10 all comps; Brighton allow 3+ in 70% of L10. Ounahi, Van Drongelen out; Brighton without Mitoma, Dunk. Index: NEUTRAL (PAO NO INDEX; BHA Pace 70.5 HIGH)",
+   "stake": "",
+   "book": "Bet365",
+   "pl": null
+  },
+  {
+   "scout": "Early Market",
+   "color": "#c084fc",
+   "fixture": "Panathinaikos v Brighton & Hove Albion",
+   "kickoff": "2026-12-17 20:00",
+   "who": "Panathinaikos",
+   "market": "Team goals over",
+   "line": "0.5",
+   "price": 1.44,
+   "result": "",
+   "reason": "NEW. Best: Bet365 1.44 (PP 1.44, avg 1.44, 3 books). 11/11 in Conference League (avg 1.91), L10 9/10 all comps; Brighton concede 1+ in 40% of L10 (at the floor). Correlated with Panathinaikos corners. Index: NEUTRAL (PAO NO INDEX; BHA Pace 70.5 HIGH)",
+   "stake": "",
+   "book": "Bet365",
+   "pl": null
+  },
+  {
+   "scout": "Early Market",
+   "color": "#c084fc",
+   "fixture": "FK Jablonec v FC Iberia 1999",
+   "kickoff": "2026-12-17 20:00",
+   "who": "FK Jablonec",
+   "market": "Team corners under",
+   "line": "6.5",
+   "price": 1.67,
+   "result": "",
+   "reason": "NEW. Best: BetMGM UK 1.67 (only book quoting; B365 not quoting). 9/9 in Conference League (avg 3.44); Iberia allow under 7 in 60% of last 5 (no L10 on record). Same team as Jablonec goals under. Index: NEUTRAL (JAB NO INDEX; IBE NO INDEX)",
+   "stake": "",
+   "book": "Bet365",
+   "pl": null
+  },
+  {
+   "scout": "Early Market",
+   "color": "#c084fc",
+   "fixture": "FC Twente v Kairat Almaty",
+   "kickoff": "2026-12-17 20:00",
+   "who": "Robin Pröpper (FC Twente)",
+   "market": "Player fouls committed over",
+   "line": "0.5",
+   "price": 1.47,
+   "result": "",
+   "reason": "NEW. Best: Winamax 1.47 (BetMGM UK 1.42; no B365). Kairat draw 11.5 fouls/g away v 12.77 avg (mild under, 2 games). No XI yet; started 5/5; L40 67.5% v 68% implied. Index: SUPPORTS (TWE PPDA 93.5 HIGH; KAI NO INDEX)",
+   "stake": "",
+   "book": "Bet365",
+   "pl": null
+  },
+  {
+   "scout": "Overs",
+   "color": "#f472b6",
+   "fixture": "FC Lugano v Sint-Truidense VV",
+   "kickoff": "2026-12-17 20:00",
+   "who": "Match",
+   "market": "Goals",
+   "line": "Over 2.5",
+   "price": 1.58,
+   "result": "",
+   "reason": "Core 81.0 (UECL tie, whole-file: LUG Pace 69.2/NEC 98.2; STV Pace 80.6/NEC 76.1); both 7/10, L10 avg 3.0 / 3.6 match goals; Bet365 1.53, Paddy Power 1.50 (not stale); no Euro/cup tie within 3 days (both play league Sun 20 Dec); risk: no XIs yet, Lugano rotate, UECL MD6 stakes unknown",
+   "stake": "",
+   "book": "BetMGM UK",
+   "pl": null
+  },
+  {
+   "scout": "Matchday",
+   "color": "#60a5fa",
+   "fixture": "SV Werder Bremen v Bayer 04 Leverkusen",
+   "kickoff": "2026-12-13 18:30",
+   "who": "Niclas Fullkrug (Werder Bremen)",
+   "market": "Player shots on target over",
+   "line": "0.5",
+   "price": 1.4,
+   "result": "won",
+   "reason": "SEEN (1.40 B365 on 10 & 12 Dec, unchanged). Best: BetVictor 1.44 (B365 1.40 Super Sub; Codere 1.30). 13/13 since joining Bremen; L40 77.5% v 69.4% implied. Started 5 of last 5, fit; no cup tie. Leverkusen allow 5.33 SoT/g away v 6.12 avg (mild headwind). Index: SUPPORTS (SVW NEC 88.6 HIGH/Pace 72.5 MID; B04 Pace 79.7 HIGH)",
+   "stake": "",
+   "book": "Bet365",
+   "pl": 0.4
+  },
+  {
+   "scout": "Matchday",
+   "color": "#60a5fa",
+   "fixture": "SV Werder Bremen v Bayer 04 Leverkusen",
+   "kickoff": "2026-12-13 18:30",
+   "who": "Bayer 04 Leverkusen",
+   "market": "Team goals over",
+   "line": "1.5",
+   "price": 1.5,
+   "result": "won",
+   "reason": "SEEN (1.50 BetMGM UK on 12 Dec - now 1.52, drifted 1.3%). Best: BetMGM UK 1.52 (avg 1.51, 3 books; B365 1.50). 5/5 in BL (avg 2.6), L10 9/10 all comps; Bremen concede 2+ in 70% of L10. Bremen 8 out incl. defenders Agu, Ndiaye, Stark, Deman; Leverkusen without Terrier, Andrich, Medina (ban), played Besiktas Thu. Ref Soren Storks. Index: SUPPORTS (B04 NEC 94.2 HIGH/Pace 79.7 HIGH; SVW Pace 72.5 MID)",
+   "stake": "",
+   "book": "Bet365",
+   "pl": 0.5
+  },
+  {
+   "scout": "Matchday",
+   "color": "#60a5fa",
+   "fixture": "TSG Hoffenheim v FC Bayern München",
+   "kickoff": "2026-12-13 16:30",
+   "who": "TSG Hoffenheim",
+   "market": "Team corners over",
+   "line": "3.5",
+   "price": 1.62,
+   "result": "won",
+   "reason": "SEEN (1.62 Betfred on 10 Dec - Betfred not refreshed; 1.67 B365 on 11 Dec - now 1.62, shortened 3.1%; 1.62 B365 on 12 Dec unchanged). Best: Bet365 1.62 (BetMGM UK 1.55; avg 1.54, 3 books). 19/19 in BL (avg 6.21), L15 15/15 all comps; Bayern concede 4+ in 40% of L10 (floor; 50% BL). Hoffenheim played Anderlecht Thu (rotation risk); without Kramaric, Bernardo, Hajdari, Kabak (ban). Bayern without Kane, Musiala, Olise, Laimer, Neuer, Urbig, Kimmich (ban). Ref Felix Zwayer. Index: SUPPORTS (TSG NEC 70.1 HIGH/Pace 79.2 HIGH; FCB Pace 90.8 HIGH)",
+   "stake": "",
+   "book": "Bet365",
+   "pl": 0.62
+  },
+  {
+   "scout": "Matchday",
+   "color": "#60a5fa",
+   "fixture": "Brighton & Hove Albion v Everton",
+   "kickoff": "2026-12-13 14:00",
+   "who": "Brighton & Hove Albion",
+   "market": "Team cards over",
+   "line": "1.5",
+   "price": 1.73,
+   "result": "won",
+   "reason": "SEEN (1.73 B365 on 10 Dec, B365 unchanged; 1.73 Betfred on 11/12 Dec - Betfred not refreshed for 3 days). Best: Bet365 1.73 (Coral/Ladbrokes 1.70, BetMGM UK 1.62, PP 1.53; avg 1.63, 7 books). 10/10 in PL (avg 2.9), L10 9/10 all comps; Everton opp L10 60%. Ref Darren England 4.2 cards/g L10, both teams carded 10/10. Brighton played Monaco Thu; Chema Andres banned, Dunk, Mitoma, Yalcouye, Tzimas out. Index: NEUTRAL (BHA PPDA 97.8 HIGH; EVE TCIX 22.8 LOW)",
+   "stake": "",
+   "book": "Bet365",
+   "pl": 0.73
+  },
+  {
+   "scout": "Overs",
+   "color": "#f472b6",
+   "fixture": "Lazio v Roma",
+   "kickoff": "2026-12-13 11:30",
+   "who": "Match",
+   "market": "Goals",
+   "line": "Over 2.5",
+   "price": 1.6,
+   "result": "won",
+   "reason": "KEEP #1 of 1. Core 71.1 (LAZ Pace 26.3/NEC 68.4; ROM Pace 89.5/NEC 100 league-rel); both 8/10 (L10 avg 3.5 / 4.2 match goals); Bet365 1.60, BetMGM 1.58, Paddy Power 1.57 within 5% (not stale); Roma UCL Tue 8 Dec (5 days); risk: derby caution, Roma last game 0-0, Pellegrini/Wesley/Rensch/Mancini out (no key attacker newly out) (P/L counted on first KEEP line)",
+   "stake": "",
+   "book": "Bet365",
+   "pl": 0.6
   },
   {
    "scout": "Matchday",
@@ -1035,814 +1125,70 @@
    "stake": "",
    "book": "Bet365",
    "pl": 0.62
-  },
-  {
-   "scout": "Cards & Fouls",
-   "color": "#f5c84b",
-   "fixture": "SC Freiburg v TSG Hoffenheim (Bundesliga)",
-   "kickoff": "2026-12-05 14:30",
-   "who": "SC Freiburg",
-   "market": "Team cards",
-   "line": "Over 1.5",
-   "price": 1.8,
-   "result": "won",
-   "reason": "Recheck of early KEEP (Betfred 1.80; Betfred feed 2 days old, best now BetMGM UK 1.83 = drifted slightly). Proj (Freiburg 2.3 + Hoffenheim opp 3.0)/2 = 2.65 v 54.6% implied; Hoffenheim press (PPDA 95.3) and their opponents commit 11.6 fouls/g. Ref Osmers 4.2 cards/g L10, 2.2/g to home sides, both teams carded 9/10. Best: BetMGM UK 1.83 (13 min old; avg 1.77 over 6 books; B365 under 1.5 2.00). Risk: Freiburg commit only 10.6 fouls/g; 0 cards v Leipzig 29 Nov; 1.81 favourites; Pokal 2 Dec. XI predicted. Index: SUPPORTS (Freiburg PPDA 37.3 MID in DE, Hoffenheim TCIX 78.8 HIGH) (P/L counted on first KEEP line) (P/L counted on first KEEP line)",
-   "stake": "0.25",
-   "book": "Bet365",
-   "pl": 0.2
-  },
-  {
-   "scout": "Matchday",
-   "color": "#60a5fa",
-   "fixture": "SC Freiburg v TSG Hoffenheim",
-   "kickoff": "2026-12-05 14:30",
-   "who": "TSG Hoffenheim",
-   "market": "Team corners over",
-   "line": "3.5",
-   "price": 1.62,
-   "result": "won",
-   "reason": "Best: BetVictor 1.61 (BetMGM UK 1.57; avg 1.58, 6 books; B365/Betfred no current price). Early 1.62 (B365 2 Dec / Betfred 4 Dec). Freiburg concede 4+ in 60% of L10. Kabak, Rots banned; Hajdari, Hranac, Gendrey, De Cat, Burger out. Index: SUPPORTS (TSG NEC 70/Pace 79 HIGH; SCF Pace 28 LOW) Settled: 5 corners. (settled at first-flagged price 1.62)",
-   "stake": "",
-   "book": "Bet365",
-   "pl": 0.62
-  },
-  {
-   "scout": "Matchday",
-   "color": "#60a5fa",
-   "fixture": "1. FC Union Berlin v Hamburger SV",
-   "kickoff": "2026-12-05 14:30",
-   "who": "1. FC Union Berlin",
-   "market": "Team goals under",
-   "line": "1.5",
-   "price": 1.67,
-   "result": "won",
-   "reason": "Best: BetMGM UK 1.62 (B365 1.62; avg 1.62, 3 books). Early 1.67 B365 shortened. HSV keep opponents under 2 in 50% of L10. Union lost 3 straight; 7 out incl. Khedira, Skov. Index: SUPPORTS (FCU NEC 19 LOW/Pace 65 MID; HSV Pace 56 LOW) Settled: 1 goal (1-2). (settled at first-flagged price 1.67)",
-   "stake": "",
-   "book": "Bet365",
-   "pl": 0.67
-  },
-  {
-   "scout": "Matchday",
-   "color": "#60a5fa",
-   "fixture": "FC Augsburg v 1. FC Köln",
-   "kickoff": "2026-12-05 14:30",
-   "who": "Said El Mala (1. FC Köln)",
-   "market": "Player shots over",
-   "line": "2.5",
-   "price": 1.5,
-   "result": "won",
-   "reason": "Best: Bet365 1.50 (Betway 1.45; Ladbrokes/Coral 1.44). 19 shots in last 5; started 5/5 (cup 1 Dec, 4 days). Augsburg allow 15.67 shots/g at home v 14.44. Dallinga, Rondic, Skhiri out. Index: NEUTRAL (KOE NEC 26 LOW/Pace 63 MID; FCA Pace 99.6 HIGH) Settled: 3 shots.",
-   "stake": "",
-   "book": "Bet365",
-   "pl": 0.5
-  },
-  {
-   "scout": "Matchday",
-   "color": "#60a5fa",
-   "fixture": "Monza v Como",
-   "kickoff": "2026-12-05 14:00",
-   "who": "Samuele Birindelli (Monza)",
-   "market": "Player shots over",
-   "line": "0.5",
-   "price": 1.47,
-   "result": "lost",
-   "reason": "Best: BetVictor 1.47 (LeoVegas 1.48; BetMGM UK 1.40; B365 1.33). Early 1.53 B365 shortened to 1.33. Started 5/5. Como allow 15.29 shots/g away v 15.36 (neutral); Kean, Rodriguez, Milla out. Index: SUPPORTS (MON NEC 68 MID/Pace 83 HIGH; COM Pace 46 MID) Settled: 0 shots (started, 45 min).",
-   "stake": "",
-   "book": "Bet365",
-   "pl": -1.0
   }
  ],
  "news": {
-  "updatedAt": "2026-12-13T07:51:50Z",
+  "updatedAt": "2026-12-14T07:49:39Z",
   "fixtures": [
    {
-    "fixture": "Brighton & Hove Albion v Everton",
-    "competition": "Premier League",
-    "kickoff": "2026-12-13 14:00",
-    "home": {
-     "name": "Brighton & Hove Albion",
-     "color": "#0057b8",
-     "color2": "#ffffff"
-    },
-    "away": {
-     "name": "Everton",
-     "color": "#003399",
-     "color2": "#ffffff"
-    },
-    "stories": [
-     {
-      "headline": "Brighton without Dunk and banned Chema Andrés as Tarkowski returns for Everton",
-      "summary": "Brighton captain Lewis Dunk misses out with a hip problem and Chema Andrés serves a one-game ban for five bookings, with Mitoma, Yalcouyé and Ferguson also absent. Everton have Tarkowski back from suspension but are still without Nørgaard.",
-      "source": "Read Everton",
-      "url": "https://readeverton.com/brighton-everton-how-to-watch-team-news-match-details",
-      "publishedAt": "12 Dec 08:33",
-      "type": "team-news",
-      "affects": [
-       "Brighton o1.5 cards"
-      ],
-      "video": "",
-      "graphic": {
-       "team": "home",
-       "position": "CB",
-       "status": "out"
-      }
-     },
-     {
-      "headline": "Darren England takes charge at the Amex",
-      "summary": "The Premier League has given Brighton v Everton to Darren England. StatsHub has him at 4.2 cards a game over his last 10, with 8 of those going over 3.5 cards and both sides booked in all 10.",
-      "source": "Read Everton",
-      "url": "https://readeverton.com/darren-england-to-referee-evertons-trip-to-brighton-on-sunday/",
-      "publishedAt": "11 Dec 10:15",
-      "type": "referee",
-      "affects": [
-       "Brighton o1.5 cards",
-       "Michael Svoboda fouls o0.5"
-      ],
-      "video": "",
-      "graphic": {
-       "referee": "Darren England",
-       "refCardsPerGame": 4.2
-      }
-     }
-    ]
-   },
-   {
-    "fixture": "Arsenal v Bournemouth",
-    "competition": "Premier League",
-    "kickoff": "2026-12-13 14:00",
-    "home": {
-     "name": "Arsenal",
-     "color": "#ef0107",
-     "color2": "#ffffff"
-    },
-    "away": {
-     "name": "Bournemouth",
-     "color": "#da291c",
-     "color2": "#000000"
-    },
-    "stories": [
-     {
-      "headline": "Arteta expects Zubimendi to be fit but Saka is still sidelined",
-      "summary": "Arteta said Martín Zubimendi should be available after returning to full training, pending a final check. Bukayo Saka remains out with a thigh injury and could be back training in seven to ten days. Saliba's workload is being managed after a long lay-off.",
-      "source": "Daily Cannon",
-      "url": "https://dailycannon.com/2026/12/arsenal-bournemouth-injury-update/",
-      "publishedAt": "11 Dec 14:39",
-      "type": "team-news",
-      "affects": [],
-      "video": "",
-      "graphic": {
-       "team": "home",
-       "position": "RW",
-       "status": "out"
-      }
-     },
-     {
-      "headline": "Opta makes winless Arsenal clear favourites against goal-shy Bournemouth",
-      "summary": "Arsenal have gone six games without a win in all competitions but still have the league's best non-penalty xGA. Bournemouth have failed to score in their last two games and are without Araujo, Tóth and Juanlu. Opta's model puts Arsenal's win chance at about 58%.",
-      "source": "The Analyst (Opta)",
-      "url": "https://theanalyst.com/articles/arsenal-vs-bournemouth-prediction-premier-league-preview-12-2026",
-      "publishedAt": "11 Dec",
-      "type": "preview",
-      "affects": [
-       "Bournemouth o3.5 SOT"
-      ],
-      "video": "",
-      "graphic": {
-       "probs": [
-        58,
-        22,
-        20
-       ]
-      }
-     },
-     {
-      "headline": "Andy Madley appointed for Arsenal v Bournemouth",
-      "summary": "Andy Madley referees at the Emirates. StatsHub shows him averaging 4.5 cards per game over his last 10 matches and 5.0 per game in seven Premier League games this season, with four of the 10 going over 5.5 cards.",
-      "source": "StatsHub",
-      "url": "https://www.statshub.com/referee/andy-madley",
-      "publishedAt": "",
-      "type": "referee",
-      "affects": [
-       "Rayan Vitor fouls o0.5"
-      ],
-      "video": "",
-      "graphic": {
-       "referee": "Andy Madley",
-       "refCardsPerGame": 4.5
-      }
-     }
-    ]
-   },
-   {
-    "fixture": "Sunderland v Nottingham Forest",
-    "competition": "Premier League",
-    "kickoff": "2026-12-13 14:00",
-    "home": {
-     "name": "Sunderland",
-     "color": "#eb172b",
-     "color2": "#ffffff"
-    },
-    "away": {
-     "name": "Nottingham Forest",
-     "color": "#dd0000",
-     "color2": "#ffffff"
-    },
-    "stories": [
-     {
-      "headline": "Depleted Sunderland face in-form Gibbs-White and Forest",
-      "summary": "Sunderland are still missing Xhaka, Le Fée, Ballard, Alderete and Mundle. Meunier serves the last game of his ban and Sadiki is a doubt with a calf problem, though Brobbey and Diarra could return. Forest have Delap back from suspension but lose McAtee for about four weeks.",
-      "source": "Football365",
-      "url": "https://www.football365.com/match-preview/sunderland-vs-nottingham-forest-prediction-gibbs-white-to-hit-heights-at-the-light",
-      "publishedAt": "11 Dec 20:43",
-      "type": "team-news",
-      "affects": [
-       "Sunderland u3.5 SOT"
-      ],
-      "video": "",
-      "graphic": {
-       "team": "home",
-       "position": "CM",
-       "status": "out"
-      }
-     },
-     {
-      "headline": "Robert Jones referees at the Stadium of Light",
-      "summary": "Robert Jones is the appointed referee. StatsHub shows him averaging 4.0 cards per game over his last 10 matches, but only 2.83 per game in six Premier League games this season.",
-      "source": "StatsHub",
-      "url": "https://www.statshub.com/referee/robert-jones",
-      "publishedAt": "",
-      "type": "referee",
-      "affects": [],
-      "video": "",
-      "graphic": {
-       "referee": "Robert Jones",
-       "refCardsPerGame": 4.0
-      }
-     }
-    ]
-   },
-   {
-    "fixture": "Inter v Torino",
+    "fixture": "Atalanta v Genoa",
     "competition": "Serie A",
-    "kickoff": "2026-12-13 14:00",
+    "kickoff": "2026-12-14 17:30",
     "home": {
-     "name": "Inter",
-     "color": "#0068a8",
+     "name": "Atalanta",
+     "color": "#1e71b8",
      "color2": "#000000"
     },
     "away": {
-     "name": "Torino",
-     "color": "#8a1e03",
-     "color2": "#ffffff"
+     "name": "Genoa",
+     "color": "#a6192e",
+     "color2": "#00205b"
     },
     "stories": [
      {
-      "headline": "Casadei expected in Torino's midfield three; Bisseck out after car accident",
-      "summary": "Pazzidifanta's final predicted XIs have both sides in a 3-5-2, with Casadei starting next to Vlasic and Mandragora and Zapata up front ahead of Simeone. Inter's Bisseck misses out after a road accident overnight on 11-12 December.",
-      "source": "Pazzidifanta",
-      "url": "https://www.pazzidifanta.com/news/inter-torino-probabili-formazioni-15a-giornata-seriea-2026-2027-461362",
-      "publishedAt": "12 Dec 14:45",
-      "type": "lineup",
-      "affects": [
-       "Cesare Casadei fouls o0.5"
-      ],
-      "video": "",
-      "graphic": {
-       "team": "away",
-       "formation": "3-5-2"
-      }
-     },
-     {
-      "headline": "Casadei and Braganca compete for a Torino midfield place",
-      "summary": "SOS Fanta has Torino in a 4-3-1-2 with Casadei or Braganca at left-centre midfield. Inter are still without Bastoni, Carlos Augusto and Calhanoglu, and Zielinski is doubtful with a foot problem.",
-      "source": "SOS Fanta",
-      "url": "https://www.sosfanta.com/news/inter-torino-probabili-formazioni-belghali-cacciamani-jones-diouf-lautaro/",
-      "publishedAt": "11 Dec 12:00",
-      "type": "lineup",
-      "affects": [
-       "Cesare Casadei fouls o0.5"
-      ],
-      "video": "",
-      "graphic": {
-       "team": "away",
-       "formation": "4-3-1-2"
-      }
-     },
-     {
-      "headline": "Zufferli to referee at San Siro",
-      "summary": "The official appointments put Luca Zufferli in charge of Inter-Torino, with Marini on VAR and Pezzuto as AVAR.",
-      "source": "Fantacalcio.it",
-      "url": "https://www.fantacalcio.it/news/calcio-italia/10_12_2026/serie-a-le-designazioni-arbitrali-della-15-giornata-501851",
-      "publishedAt": "10 Dec 11:21",
-      "type": "referee",
-      "affects": [
-       "Inter o0.5 cards"
-      ],
-      "video": "",
-      "graphic": {
-       "referee": "Luca Zufferli"
-      }
-     },
-     {
-      "headline": "Zufferli has shown 2.7 cards per game in his last 10",
-      "summary": "StatsHub shows Zufferli averaging 2.7 cards per game over his last 10 matches, with 3 of them going over 3.5 cards. That is below his 3.99 average across 98 recorded games, and he showed only 1 card in his most recent Serie A match.",
-      "source": "StatsHub",
-      "url": "https://www.statshub.com/referee/luca-zufferli",
-      "publishedAt": "",
-      "type": "referee",
-      "affects": [
-       "Inter o0.5 cards"
-      ],
-      "video": "",
-      "graphic": {
-       "referee": "Luca Zufferli",
-       "refCardsPerGame": 2.7
-      }
-     }
-    ]
-   },
-   {
-    "fixture": "Lorient v Lille",
-    "competition": "Ligue 1",
-    "kickoff": "2026-12-13 14:00",
-    "home": {
-     "name": "Lorient",
-     "color": "#f58220",
-     "color2": "#000000"
-    },
-    "away": {
-     "name": "Lille",
-     "color": "#e01e13",
-     "color2": "#1a2b5e"
-    },
-    "stories": [
-     {
-      "headline": "Lille travel to Brittany without three injured players",
-      "summary": "TopMercato's preview says Tiago Santos, Hamza Igamane and Tanguy Nianzou all miss out for Lille. Lorient are without Adjei and Katseris is a doubt. Its predicted Lorient 3-4-2-1 has Makengo and Faye behind Koné.",
-      "source": "TopMercato",
-      "url": "https://www.topmercato.com/2161899-pronostic-lorient-vs-lille-13-12-2026/",
-      "publishedAt": "11 Dec 21:00",
-      "type": "team-news",
-      "affects": [
-       "Jean-Victor Makengo fouls won o1.5"
-      ],
-      "video": "",
-      "graphic": {
-       "team": "away",
-       "position": "CB",
-       "status": "out"
-      }
-     },
-     {
-      "headline": "Sports Mole tips Lille to edge a tight game at the Moustoir",
-      "summary": "Sports Mole predicts a 1-0 away win. It lists Makengo in Lorient's front line with Koné and Jensen, and names Mohamed Bamba as doubtful for the hosts.",
-      "source": "Sports Mole",
-      "url": "https://sportsmole.co.uk/football/lorient/preview/lorient-vs-lille-prediction-team-news-lineups_610952.html",
-      "publishedAt": "10 Dec 21:33",
-      "type": "preview",
-      "affects": [
-       "Jean-Victor Makengo fouls won o1.5"
-      ],
-      "video": "",
-      "graphic": {
-       "probs": [
-        31,
-        31,
-        38
-       ]
-      }
-     },
-     {
-      "headline": "Makengo pencilled in behind Koné; Stinat to referee",
-      "summary": "Flashscore's matchday preview expects Makengo to start in Lorient's attacking midfield pair alongside Faye and names Jérémy Stinat as referee. It adds that Dujeux rarely rotates and leans on a core of about fifteen players.",
-      "source": "Flashscore",
-      "url": "https://www.flashscore.fr/actualites/football-ligue-1-fc-lorient-losc-ou-regarder-le-match-de-ligue-1-j14-heure-et-compos/8pEj5bHa/",
-      "publishedAt": "",
-      "type": "lineup",
-      "affects": [
-       "Jean-Victor Makengo fouls won o1.5"
-      ],
-      "video": "",
-      "graphic": {
-       "team": "home",
-       "formation": "3-4-2-1"
-      }
-     },
-     {
-      "headline": "Jérémy Stinat in charge: 3.3 cards a game recently",
-      "summary": "Stinat has shown 33 cards in his last 10 games, 3.3 per game, and 5 of those 10 games went over 3.5 cards. Across 144 recorded games he averages 3.99.",
-      "source": "StatsHub",
-      "url": "https://www.statshub.com/referee/jeremy-stinat",
-      "publishedAt": "",
-      "type": "referee",
-      "affects": [
-       "Jean-Victor Makengo fouls won o1.5"
-      ],
-      "video": "",
-      "graphic": {
-       "referee": "Jeremy Stinat",
-       "refCardsPerGame": 3.3
-      }
-     }
-    ]
-   },
-   {
-    "fixture": "1. FSV Mainz 05 v SC Freiburg",
-    "competition": "Bundesliga",
-    "kickoff": "2026-12-13 14:30",
-    "home": {
-     "name": "1. FSV Mainz 05",
-     "color": "#c3141e",
-     "color2": "#ffffff"
-    },
-    "away": {
-     "name": "SC Freiburg",
-     "color": "#e2001a",
-     "color2": "#000000"
-    },
-    "stories": [
-     {
-      "headline": "Matchday 13 team news: Kohr still missing for Mainz",
-      "summary": "Mainz are without Dominik Kohr (ankle), Kacper Potulski and Silas. Freiburg are missing Florent Muslija and Derry Scherhant and are expected to line up 4-2-3-1 with Matanovic up front. Kohr is usually one of Mainz's most-booked players, so his absence takes away a regular source of cards.",
-      "source": "Bundesliga.com",
-      "url": "https://www.bundesliga.com/en/bundesliga/news/team-news-line-ups-2026-27-bayern-dortmund-fantasy-20707",
-      "publishedAt": "12 Dec",
-      "type": "team-news",
-      "affects": [
-       "Mainz o1.5 cards"
-      ],
-      "video": "",
-      "graphic": {
-       "team": "away",
-       "formation": "4-2-3-1"
-      }
-     },
-     {
-      "headline": "Set pieces the talking point as Mainz host in-form Freiburg",
-      "summary": "Both coaches, Julian Schuster and Urs Fischer, pointed to dead-ball situations as a key battleground. Freiburg have scored in every league game this season, and Mainz arrive off a 3-1 win at Leipzig. Predicted XIs: a three-at-the-back Mainz against Freiburg's 4-2-3-1.",
-      "source": "Bundesliga.com",
-      "url": "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/13/1-fsv-mainz-05-vs-sport-club-freiburg",
-      "publishedAt": "",
+      "headline": "Bookmakers make Atalanta clear favourites",
+      "summary": "Average UK prices imply roughly a 52% chance of a home win, with Genoa around 23%.",
+      "source": "StatsHub (odds)",
+      "url": "https://www.statshub.com/fixture/atalanta-vs-genoa-mvy21f/582826",
+      "publishedAt": "14 Dec 07:49",
       "type": "preview",
       "affects": [],
       "video": "",
       "graphic": {
        "probs": [
-        38,
-        28,
-        34
-       ]
-      }
-     },
-     {
-      "headline": "Sascha Stegemann to referee at the MEWA Arena",
-      "summary": "Stegemann has averaged 4.4 cards a game over his last 10 matches, split evenly at 2.2 per side, and 6 of those 10 went over 3.5 cards. He also refereed Mainz's 4-1 defeat at Elversberg in October, which had 5 cards including a red.",
-      "source": "StatsHub",
-      "url": "https://www.statshub.com/referee/stegemann-sascha",
-      "publishedAt": "",
-      "type": "referee",
-      "affects": [
-       "Mainz o1.5 cards"
-      ],
-      "video": "",
-      "graphic": {
-       "referee": "Sascha Stegemann",
-       "refCardsPerGame": 4.4
-      }
-     },
-     {
-      "headline": "Mainz win at Leipzig before hosting Freiburg",
-      "summary": "Phillip Tietz, back in the starting XI, scored early and two late goals completed a 3-1 away win for Mainz. The piece calls Freiburg, Mainz's next opponents, the benchmark side.",
-      "source": "Get Football News Germany",
-      "url": "https://www.getfootballnewsgermany.com/2026/mainz-leipzig-upset-freiburg/",
-      "publishedAt": "5 Dec 21:20",
-      "type": "preview",
-      "affects": [],
-      "video": "",
-      "graphic": {}
-     }
-    ]
-   },
-   {
-    "fixture": "Deportivo La Coruña v Athletic Club",
-    "competition": "LaLiga",
-    "kickoff": "2026-12-13 15:15",
-    "home": {
-     "name": "Deportivo La Coruña",
-     "color": "#0055a4",
-     "color2": "#ffffff"
-    },
-    "away": {
-     "name": "Athletic Club",
-     "color": "#ee2523",
-     "color2": "#ffffff"
-    },
-    "stories": [
-     {
-      "headline": "Gerenabarrena banned as Athletic wait on Vivian and Sannadi",
-      "summary": "Comuniate reports that Gerenabarrena is suspended after collecting too many yellow cards. Vivian and Sannadi trained with the group on Friday but are not confirmed as available. Hidalgo is expected to keep the Depor side that won in Santander.",
-      "source": "Comuniate",
-      "url": "https://www.comuniate.com/noticias/39649/deportivo-athletic-club-previa-alineaciones-probables-y-consejos-fantasy-jornada-16-de-laliga",
-      "publishedAt": "11 Dec 12:00",
-      "type": "team-news",
-      "affects": [],
-      "video": "",
-      "graphic": {}
-     },
-     {
-      "headline": "Luismi in Depor's probable group; Guruzeta out long-term",
-      "summary": "Asesorías Fantasy includes Luismi in Deportivo's possible lineup and notes that Quagliata, Giménez and Amatucci are one booking from a ban. Guruzeta (ACL) and Egiluz are out for Athletic, and Vivian is a doubt.",
-      "source": "Asesorías Fantasy",
-      "url": "https://asesoriasfantasy.com/previa-fantasy-jornada-16-deportivo-vs-athletic-club/",
-      "publishedAt": "8 Dec",
-      "type": "lineup",
-      "affects": [
-       "Luismi Cruz fouls o0.5"
-      ],
-      "video": "",
-      "graphic": {
-       "team": "away",
-       "position": "ST",
-       "status": "out"
-      }
-     },
-     {
-      "headline": "Deportivo without Ede and Carrillo at Riazor",
-      "summary": "Comuniate's match page lists Bright Ede (hamstring) and Noé Carrillo (calf) as Deportivo's injury absences for the 16:15 local kick-off.",
-      "source": "Comuniate",
-      "url": "https://www.comuniate.com/partido/26/2/16/deportivo-athletic-club",
-      "publishedAt": "",
-      "type": "injury",
-      "affects": [],
-      "video": "",
-      "graphic": {}
-     }
-    ]
-   },
-   {
-    "fixture": "Stade Rennais v AS Monaco",
-    "competition": "Ligue 1",
-    "kickoff": "2026-12-13 16:15",
-    "home": {
-     "name": "Stade Rennais",
-     "color": "#e2001a",
-     "color2": "#000000"
-    },
-    "away": {
-     "name": "AS Monaco",
-     "color": "#e7111c",
-     "color2": "#ffffff"
-    },
-    "stories": [
-     {
-      "headline": "Monaco expected in a 3-4-2-1 with Camara and Zakaria in midfield",
-      "summary": "TopMercato's predicted Monaco XI pairs Camara with Zakaria in central midfield. Rennes are without Samba, Mahdi Camara, Merlin and Do Marcolino. Thomasson and Vanderson can play, as their bans start on 15 December.",
-      "source": "TopMercato",
-      "url": "https://www.topmercato.com/2161884-pronostic-rennes-vs-monaco-13-12-2026/",
-      "publishedAt": "11 Dec 20:30",
-      "type": "lineup",
-      "affects": [
-       "Lamine Camara fouls won o1.5"
-      ],
-      "video": "",
-      "graphic": {
-       "team": "away",
-       "formation": "3-4-2-1"
-      }
-     },
-     {
-      "headline": "Squawka backs in-form Rennes at home; Lamine Camara is Monaco's top tackler",
-      "summary": "Squawka predicts a 2-1 Rennes win, noting they have won five of seven home league games. Its stats panel has Lamine Camara leading Monaco for tackles won, and it rates Mahdi Camara at 50% to play for Rennes.",
-      "source": "Squawka",
-      "url": "https://www.squawka.com/en/news/previews/rennes-vs-monaco-predictions-betting-tips-13-12-26/",
-      "publishedAt": "11 Dec 15:42",
-      "type": "preview",
-      "affects": [
-       "Lamine Camara fouls won o1.5"
-      ],
-      "video": "",
-      "graphic": {
-       "probs": [
-        41,
-        26,
-        33
-       ]
-      }
-     },
-     {
-      "headline": "Monaco missing Brunner, Fati and Golovin",
-      "summary": "Sports Mole lists hamstring problems for Brunner and Ansu Fati, a calf issue for Golovin and a doubt over Kohn. Rennes may lose Mahdi Camara to an ankle problem.",
-      "source": "Sports Mole",
-      "url": "https://sportsmole.co.uk/football/rennes/preview/rennes-vs-monaco-prediction-team-news-lineups_611004.html",
-      "publishedAt": "11 Dec 14:01",
-      "type": "injury",
-      "affects": [],
-      "video": "",
-      "graphic": {
-       "team": "away",
-       "position": "AM",
-       "status": "out"
-      }
-     },
-     {
-      "headline": "Romain Lissorgue appointed: 3.1 cards a game recently",
-      "summary": "Lissorgue has shown 31 cards in his last 10 games, 3.1 per game, with only 3 of those games over 3.5 cards. Most of his cards come after half-time. Across 131 recorded games he averages 3.95.",
-      "source": "StatsHub",
-      "url": "https://www.statshub.com/referee/lissorgue-romain",
-      "publishedAt": "",
-      "type": "referee",
-      "affects": [
-       "Lamine Camara fouls won o1.5"
-      ],
-      "video": "",
-      "graphic": {
-       "referee": "Romain Lissorgue",
-       "refCardsPerGame": 3.1
-      }
-     }
-    ]
-   },
-   {
-    "fixture": "Coventry City v Aston Villa",
-    "competition": "Premier League",
-    "kickoff": "2026-12-13 16:30",
-    "home": {
-     "name": "Coventry City",
-     "color": "#59cbe8",
-     "color2": "#ffffff"
-    },
-    "away": {
-     "name": "Aston Villa",
-     "color": "#670e36",
-     "color2": "#95bfe5"
-    },
-    "stories": [
-     {
-      "headline": "Villa without Onana for Coventry trip as Mings steps up recovery",
-      "summary": "Amadou Onana is out for months with a knee injury. Tyrone Mings has resumed training and Ruggeri is pushing for a return. Coventry are missing Awoniyi, Wright, Eccles, Woolfenden and Amenda, and Yirenkyi is a doubt.",
-      "source": "Read Aston Villa",
-      "url": "https://readastonvilla.com/2026/12/11/aston-villa-face-coventry-test-as-emery-looks-to-turn-draws-into-wins/",
-      "publishedAt": "11 Dec 11:56",
-      "type": "team-news",
-      "affects": [],
-      "video": "",
-      "graphic": {
-       "team": "away",
-       "position": "DM",
-       "status": "out"
-      }
-     },
-     {
-      "headline": "Opta gives Villa the edge in the first league meeting since 2001",
-      "summary": "Opta's supercomputer puts Villa's win chance at about 43% and Coventry's at 32%. Villa have scored a league-high five goals from substitutes, and Coventry have scored only twice from losing positions.",
-      "source": "The Analyst (Opta)",
-      "url": "https://theanalyst.com/articles/coventry-vs-aston-villa-prediction-premier-league-preview-12-2026",
-      "publishedAt": "11 Dec 10:15",
-      "type": "preview",
-      "affects": [],
-      "video": "",
-      "graphic": {
-       "probs": [
-        32,
+        52,
         25,
-        43
+        23
        ]
       }
      },
      {
-      "headline": "Lampard wants a response from Coventry after Old Trafford defeat",
-      "summary": "After the 3-1 loss at Manchester United, Lampard told Sky Sports that dwelling on poor away form is pointless and that the reaction is what counts. Coventry have won their last three home games.",
-      "source": "SoccerNews",
-      "url": "https://www.soccernews.com/lampard-urges-coventry-to-react-after-man-utd-setback/409833/",
-      "publishedAt": "10 Dec 17:33",
-      "type": "press",
-      "affects": [],
-      "video": "",
-      "graphic": {
-       "quote": "No use moping over away results; what matters is how a largely ex-Championship squad bounces back"
-      }
-     },
-     {
-      "headline": "Jarred Gillett in charge for Coventry v Villa",
-      "summary": "Jarred Gillett referees the game. StatsHub shows 5.8 cards per game over his last 10 matches and 5.43 per game in seven Premier League games this season.",
-      "source": "StatsHub",
-      "url": "https://www.statshub.com/referee/gillett-jarred",
-      "publishedAt": "",
-      "type": "referee",
-      "affects": [],
-      "video": "",
-      "graphic": {
-       "referee": "Jarred Gillett",
-       "refCardsPerGame": 5.8
-      }
-     }
-    ]
-   },
-   {
-    "fixture": "TSG Hoffenheim v FC Bayern München",
-    "competition": "Bundesliga",
-    "kickoff": "2026-12-13 16:30",
-    "home": {
-     "name": "TSG Hoffenheim",
-     "color": "#1961b5",
-     "color2": "#ffffff"
-    },
-    "away": {
-     "name": "FC Bayern München",
-     "color": "#dc052d",
-     "color2": "#ffffff"
-    },
-    "stories": [
-     {
-      "headline": "Kompany: Olise probably unavailable for Hoffenheim trip",
-      "summary": "At Bayern's pre-match press conference, Kompany said Michael Olise would most likely miss the game. The club's live blog gives no further team news.",
-      "source": "FC Bayern",
-      "url": "https://fcbayern.com/en/news/2026/12/live-blog-press-conference-before-bundesliga-match-at-hoffenheim",
-      "publishedAt": "12 Dec 09:30",
-      "type": "press",
-      "affects": [],
-      "video": "",
-      "graphic": {
-       "quote": "Kompany says Olise is probably not available for the trip to Hoffenheim"
-      }
-     },
-     {
-      "headline": "Bayern line-up without Kane, Kimmich and probably Olise",
-      "summary": "The probable Bayern 4-2-3-1 has Upamecano and Tah in central defence. Kane, Musiala, Laimer and Neuer are injured, Kimmich is suspended and Olise is doubtful. Hoffenheim are missing the suspended Kabak, and Kramaric is a doubt with a knock.",
-      "source": "Bundesliga.com",
-      "url": "https://www.bundesliga.com/en/bundesliga/news/team-news-line-ups-2026-27-bayern-dortmund-fantasy-20707",
-      "publishedAt": "12 Dec",
-      "type": "lineup",
-      "affects": [
-       "Dayot Upamecano fouls o0.5"
-      ],
-      "video": "",
-      "graphic": {
-       "team": "away",
-       "formation": "4-2-3-1"
-      }
-     },
-     {
-      "headline": "Kompany expects an intense Hoffenheim; Ilzer wants Bayern at their best",
-      "summary": "Kompany warned that Hoffenheim run in behind a lot and play with high intensity. Ilzer expects Bayern to react strongly after their 5-3 Champions League defeat to Slavia Prague. The predicted Bayern XI has Upamecano starting at centre-back next to Tah.",
-      "source": "Bundesliga.com",
-      "url": "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/13/tsg-hoffenheim-vs-fc-bayern-muenchen",
-      "publishedAt": "",
-      "type": "preview",
-      "affects": [
-       "Dayot Upamecano fouls o0.5"
-      ],
-      "video": "",
-      "graphic": {
-       "probs": [
-        27,
-        23,
-        50
-       ]
-      }
-     },
-     {
-      "headline": "Felix Zwayer in charge in Sinsheim",
-      "summary": "Zwayer has averaged 4.2 cards a game over his last 10 matches, with no reds, and gives most of his cards after the break (3.1 per game in the second half). His four Bundesliga games this season average 5.25 cards.",
-      "source": "StatsHub",
-      "url": "https://www.statshub.com/referee/zwayer-felix",
-      "publishedAt": "",
+      "headline": "Pairetto to referee in Bergamo",
+      "summary": "Luca Pairetto takes charge; Atalanta have won 9 of 14 games under him. His StatsHub record is 4.76 cards per game.",
+      "source": "Bergamonews",
+      "url": "https://www.bergamonews.it/2026/12/14/prepartita-probabili-formazioni-atalanta-genoa-giornata-15-serie-a-2026-27/944280",
+      "publishedAt": "14 Dec 05:04",
       "type": "referee",
       "affects": [
-       "Dayot Upamecano fouls o0.5"
+       "Atalanta cards o1.5",
+       "Scalvini fouls o0.5",
+       "Osmajic fouls o0.5"
       ],
       "video": "",
       "graphic": {
-       "referee": "Felix Zwayer",
-       "refCardsPerGame": 4.2
+       "referee": "Luca Pairetto",
+       "refCardsPerGame": 4.76
       }
-     }
-    ]
-   },
-   {
-    "fixture": "SV Werder Bremen v Bayer 04 Leverkusen",
-    "competition": "Bundesliga",
-    "kickoff": "2026-12-13 18:30",
-    "home": {
-     "name": "SV Werder Bremen",
-     "color": "#1d9053",
-     "color2": "#ffffff"
-    },
-    "away": {
-     "name": "Bayer 04 Leverkusen",
-     "color": "#e32221",
-     "color2": "#000000"
-    },
-    "stories": [
+     },
      {
-      "headline": "Matchday 13 teams: Füllkrug up front, long Bremen absence list",
-      "summary": "Bremen's probable 4-2-3-1 has Füllkrug as the lone striker, with Agu, Deman, Musah, Ndiaye, Stage, Topp and Weiser all out. Leverkusen are without Andrich, Terrier and the suspended Medina, and Boniface is doubtful.",
-      "source": "Bundesliga.com",
-      "url": "https://www.bundesliga.com/en/bundesliga/news/team-news-line-ups-2026-27-bayern-dortmund-fantasy-20707",
-      "publishedAt": "12 Dec",
+      "headline": "Kessié back as Sarri sticks with 4-2-3-1",
+      "summary": "Atalanta are expected to line up 4-2-3-1 with Scalvini partnering Kristensen at centre-back. Carnesecchi, Hien and Raspadori are out; Kessié is over his back problem.",
+      "source": "Bergamonews",
+      "url": "https://www.bergamonews.it/2026/12/14/prepartita-probabili-formazioni-atalanta-genoa-giornata-15-serie-a-2026-27/944280",
+      "publishedAt": "14 Dec 05:04",
       "type": "lineup",
       "affects": [
-       "Niclas Füllkrug SOT o0.5"
+       "Scalvini fouls o0.5"
       ],
       "video": "",
       "graphic": {
@@ -1851,131 +1197,33 @@
       }
      },
      {
-      "headline": "Werder left-back Deman ruled out for rest of 2026",
-      "summary": "Thioune said Olivier Deman has tendon irritation in his foot, on top of an infection earlier in the week, and will miss Sunday's game and the rest of the year.",
-      "source": "90min",
-      "url": "https://www.90min.de/vor-topspiel-gegen-leverkusen-2026-fur-werder-stammkraft-gelaufen",
-      "publishedAt": "11 Dec 13:13",
-      "type": "injury",
+      "headline": "De Rossi: Atalanta have found their identity",
+      "summary": "Genoa's coach said he would rather have met Atalanta earlier in Sarri's reign, and named Zalewski as the player he'd most like to remove from their side.",
+      "source": "Bergamonews",
+      "url": "https://www.bergamonews.it/2026/12/14/prepartita-probabili-formazioni-atalanta-genoa-giornata-15-serie-a-2026-27/944280",
+      "publishedAt": "14 Dec 05:04",
+      "type": "press",
       "affects": [],
       "video": "",
       "graphic": {
-       "team": "home",
-       "position": "LB",
-       "status": "out"
+       "quote": "Atalanta are now settled under Sarri; I'd have preferred to face them a couple of months ago."
       }
      },
      {
-      "headline": "Schick's 13 goals drive Leverkusen's title push",
-      "summary": "Patrik Schick has scored in every league game except against Hoffenheim, and has 13 goals to lead the scoring chart ahead of Füllkrug. Leverkusen are one point behind Bayern and two behind leaders Dortmund.",
-      "source": "Bundesliga.com",
-      "url": "https://www.bundesliga.com/en/bundesliga/news/patrik-schick-boosting-bayer-leverkusen-growing-title-challenge-40302",
-      "publishedAt": "10 Dec",
-      "type": "preview",
+      "headline": "Osmajic to lead Genoa line, Vásquez in back three",
+      "summary": "Predicted XIs have Osmajic as Genoa's undisputed striker with Messias behind, and Vásquez starting at centre-back. Ostigard's return is not yet confirmed.",
+      "source": "Pazzi di Fanta",
+      "url": "https://www.pazzidifanta.com/news/atalanta-genoa-probabili-formazioni-15-giornata-seriea-2026-27-461368",
+      "publishedAt": "13 Dec 20:58",
+      "type": "lineup",
       "affects": [
-       "Leverkusen o1.5 goals"
+       "Osmajic fouls o0.5",
+       "Vasquez shots o0.5"
       ],
-      "video": "",
-      "graphic": {}
-     },
-     {
-      "headline": "Füllkrug named Bundesliga Player of the Month again",
-      "summary": "The Bremen striker won the November award, his second in a row. He has 11 league goals this season and had one of the league's highest shot counts in an earlier three-game run.",
-      "source": "Bundesliga.com",
-      "url": "https://www.bundesliga.com/en/bundesliga/news/vote-player-of-the-month-2026-27-ea-sports-winners-39299",
-      "publishedAt": "10 Dec",
-      "type": "team-news",
-      "affects": [
-       "Niclas Füllkrug SOT o0.5"
-      ],
-      "video": "",
-      "graphic": {}
-     },
-     {
-      "headline": "Unbeaten-at-home Bremen face title-chasing Leverkusen",
-      "summary": "Bremen have not lost at the Weserstadion this season (four wins, two draws) but have lost their last three away games. Thioune called Leverkusen one of the league's very best sides. Füllkrug is expected to lead the line.",
-      "source": "Bundesliga.com",
-      "url": "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/13/sv-werder-bremen-vs-bayer-04-leverkusen",
-      "publishedAt": "",
-      "type": "preview",
-      "affects": [
-       "Niclas Füllkrug SOT o0.5",
-       "Leverkusen o1.5 goals"
-      ],
-      "video": "",
-      "graphic": {
-       "probs": [
-        26,
-        23,
-        51
-       ]
-      }
-     }
-    ]
-   },
-   {
-    "fixture": "Crystal Palace v Manchester United",
-    "competition": "Premier League",
-    "kickoff": "2026-12-13 19:00",
-    "home": {
-     "name": "Crystal Palace",
-     "color": "#1b458f",
-     "color2": "#c4122e"
-    },
-    "away": {
-     "name": "Manchester United",
-     "color": "#da291c",
-     "color2": "#000000"
-    },
-    "stories": [
-     {
-      "headline": "United sweat on Shaw while Rashford and Tielemans could return",
-      "summary": "Shaw is a worry after coming off against Leipzig, and Mainoo has missed two games through illness, while Rashford and Tielemans could be back in the squad. For Palace, Chilwell and Mitchell did not travel to Poland and Sarr is a doubt.",
-      "source": "Read Man Utd",
-      "url": "https://readmanutd.com/2026/12/11/crystal-palace-man-utd-how-to-watch-team-news-match-details/",
-      "publishedAt": "11 Dec 07:39",
-      "type": "team-news",
-      "affects": [],
       "video": "",
       "graphic": {
        "team": "away",
-       "position": "LB",
-       "status": "doubtful"
-      }
-     },
-     {
-      "headline": "Palace tipped to line up in a 3-4-2-1 with Canvot in the back three",
-      "summary": "Squawka's preview names Riad and Sarr among Palace's absentees and has Mitchell and Tomiyasu as doubts. It predicts a 3-4-2-1 with Jaydee Canvot at left centre-back alongside Disasi and Richards, and says United have no new absences.",
-      "source": "Squawka",
-      "url": "https://www.squawka.com/us/news/premier-league/match-preview-crystal-palace-vs-manchester-united-13-12-26-premier-league/",
-      "publishedAt": "11 Dec",
-      "type": "lineup",
-      "affects": [
-       "Jaydee Canvot fouls o0.5"
-      ],
-      "video": "",
-      "graphic": {
-       "team": "home",
-       "formation": "3-4-2-1"
-      }
-     },
-     {
-      "headline": "Opta makes Palace narrow favourites in a meeting of two bottom-three sides",
-      "summary": "The Analyst's model gives Palace about a 39% chance of winning, against 27% for the draw and 34% for United. Its predicted Palace XI has Canvot at centre-back, and it reports that Yoro is out until January.",
-      "source": "The Analyst (Opta)",
-      "url": "https://theanalyst.com/articles/crystal-palace-vs-man-utd-prediction-premier-league-preview-12-2026",
-      "publishedAt": "11 Dec",
-      "type": "preview",
-      "affects": [
-       "Jaydee Canvot fouls o0.5"
-      ],
-      "video": "",
-      "graphic": {
-       "probs": [
-        39,
-        27,
-        34
-       ]
+       "formation": "3-5-1-1"
       }
      }
     ]
@@ -1991,34 +1239,53 @@
     },
     "away": {
      "name": "Monza",
-     "color": "#e2001a",
+     "color": "#e30613",
      "color2": "#ffffff"
     },
     "stories": [
      {
-      "headline": "Juric waits on Varela and has Cutrone ready to lead the line",
-      "summary": "In his pre-match press conference, Monza coach Juric said Varela's fitness would be clearer once he trained with the group again, and that Cutrone would start up front if needed. He also confirmed Birindelli has a long-term fracture and that Lucchesi is likely to miss the game.",
-      "source": "Pazzidifanta",
-      "url": "https://www.pazzidifanta.com/news/juventus-monza-juric-conferenza-stampa-varela-serie-a-2026-27-461357",
-      "publishedAt": "11 Dec 15:15",
-      "type": "press",
+      "headline": "Juventus heavy favourites against Monza",
+      "summary": "Average UK prices imply about a 69% chance of a Juventus win and around 12% for Monza.",
+      "source": "StatsHub (odds)",
+      "url": "https://www.statshub.com/fixture/juventus-vs-monza-mvy21h/582827",
+      "publishedAt": "14 Dec 07:49",
+      "type": "preview",
       "affects": [
-       "Monza o2.5 SOT"
+       "Monza SoT o2.5"
       ],
       "video": "",
       "graphic": {
-       "quote": "Juric: Varela's fitness to be judged after training; Cutrone starts up front if he can't play"
+       "probs": [
+        69,
+        19,
+        12
+       ]
       }
      },
      {
-      "headline": "Both sides expected in a 3-4-2-1; Kolo Muani suspended",
-      "summary": "SOS Fanta predicts a 3-4-2-1 for both teams, with Varela or Cutrone up front for Monza and a decision on Varela due by Monday. Juventus are without the suspended Kolo Muani.",
-      "source": "SOS Fanta",
-      "url": "https://www.sosfanta.com/news/probabili-formazioni-juve-monza-varela-conceicao-boga-cutrone-alajbegovic-lucumi/",
-      "publishedAt": "11 Dec 15:00",
+      "headline": "Marchetti appointed for Juve-Monza",
+      "summary": "Matteo Marchetti referees; StatsHub has him at 4.3 cards per game across his recorded matches.",
+      "source": "StatsHub",
+      "url": "https://www.statshub.com/fixture/juventus-vs-monza-mvy21h/582827",
+      "publishedAt": "14 Dec 07:49",
+      "type": "referee",
+      "affects": [],
+      "video": "",
+      "graphic": {
+       "referee": "Matteo Marchetti",
+       "refCardsPerGame": 4.3
+      }
+     },
+     {
+      "headline": "Cutrone tipped to start as Varela remains a doubt",
+      "summary": "Sky's predicted XIs have Monza in a 3-4-2-1 with Cutrone up front, Mota and Robinson behind; Yvan Maye is not in the predicted XI. Juventus go 3-4-3 with Woltemade central.",
+      "source": "Sky Sport",
+      "url": "https://sport.sky.it/calcio/serie-a/2026/12/13/juventus-monza-probabili-formazioni-15-giornata",
+      "publishedAt": "13 Dec 18:24",
       "type": "lineup",
       "affects": [
-       "Monza o2.5 SOT"
+       "Monza SoT o2.5",
+       "Yvan Maye fouls won o0.5"
       ],
       "video": "",
       "graphic": {
@@ -2027,32 +1294,123 @@
       }
      },
      {
-      "headline": "Birindelli's serious injury hands Touré a start for Monza",
-      "summary": "Fantamaster expects Touré to replace the badly injured Birindelli, with Mota and Robinson behind the striker. Woltemade returns to Juventus's XI after being rested in Europe.",
-      "source": "Fantamaster",
-      "url": "https://www.fantamaster.it/probabili-formazioni-juventus-monza-15-giornata-seriea-2026-2027/",
-      "publishedAt": "10 Dec",
-      "type": "injury",
+      "headline": "Spalletti skips press conference, plans turnover",
+      "summary": "Juventus cancelled the pre-match media session because of the fixture load. Kalulu and Vicario are expected back; Kolo Muani serves the second game of his ban.",
+      "source": "Tuttosport",
+      "url": "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/12-153243490/spalletti_niente_conferenza_stampa_per_juve-monza_perch_non_parla_e_le_novit_dall_allenamento",
+      "publishedAt": "12 Dec 16:13",
+      "type": "team-news",
       "affects": [],
       "video": "",
       "graphic": {
-       "team": "away",
-       "position": "RWB",
+       "team": "home",
+       "position": "ST",
        "status": "out"
       }
      },
      {
-      "headline": "Marchetti appointed; 3.2 cards per game in his last 10",
-      "summary": "Matteo Marchetti referees the game. StatsHub shows him averaging 3.2 cards per game over his last 10 matches, with 5 of them going over 3.5 cards, and 4.3 per game across 123 recorded games.",
+      "headline": "Juric: perfect defensive game needed",
+      "summary": "Monza's coach called Juventus very strong and said Varela would be assessed in training, with Cutrone the alternative. Birindelli is out long-term with a fracture and Lucchesi is unlikely to play.",
+      "source": "Calcio News 24",
+      "url": "https://www.calcionews24.com/juric-conferenza-stampa-juve-monza-parole-vigilia-serie-a-2026-27/",
+      "publishedAt": "11 Dec 14:25",
+      "type": "press",
+      "affects": [
+       "Monza SoT o2.5"
+      ],
+      "video": "",
+      "graphic": {
+       "quote": "Juventus are very strong; we'll check Varela in training, and Cutrone is ready if needed."
+      }
+     }
+    ]
+   },
+   {
+    "fixture": "Hull City v Tottenham Hotspur",
+    "competition": "Premier League",
+    "kickoff": "2026-12-14 20:00",
+    "home": {
+     "name": "Hull City",
+     "color": "#f5a12d",
+     "color2": "#000000"
+    },
+    "away": {
+     "name": "Tottenham Hotspur",
+     "color": "#ffffff",
+     "color2": "#132257"
+    },
+    "stories": [
+     {
+      "headline": "Spurs priced as favourites at the MKM",
+      "summary": "Average UK prices imply about a 50% chance of a Tottenham win, with Hull around 23%.",
+      "source": "StatsHub (odds)",
+      "url": "https://www.statshub.com/fixture/hull-city-vs-tottenham-hotspur-mvxrrf/582744",
+      "publishedAt": "14 Dec 07:49",
+      "type": "preview",
+      "affects": [],
+      "video": "",
+      "graphic": {
+       "probs": [
+        23,
+        27,
+        50
+       ]
+      }
+     },
+     {
+      "headline": "Tony Harrington takes charge",
+      "summary": "Harrington referees Monday's game; StatsHub has him at 3.48 cards per game over his recorded matches.",
       "source": "StatsHub",
-      "url": "https://www.statshub.com/referee/matteo-marchetti",
-      "publishedAt": "",
+      "url": "https://www.statshub.com/fixture/hull-city-vs-tottenham-hotspur-mvxrrf/582744",
+      "publishedAt": "14 Dec 07:49",
       "type": "referee",
       "affects": [],
       "video": "",
       "graphic": {
-       "referee": "Matteo Marchetti",
-       "refCardsPerGame": 3.2
+       "referee": "Tony Harrington",
+       "refCardsPerGame": 3.48
+      }
+     },
+     {
+      "headline": "Belloumi on the right in Hull's predicted 5-4-1",
+      "summary": "Hull are expected to set up 5-4-1 with Belloumi wide right and McBurnie back from suspension; Vaz misses out with a knock. Tel is a doubt for Spurs.",
+      "source": "The Hard Tackle",
+      "url": "https://thehardtackle.com/round-up/2026/12/13/hull-city-vs-tottenham-preview-prediction-probable-lineups-tactics-team-news-key-stats/",
+      "publishedAt": "13 Dec 12:12",
+      "type": "lineup",
+      "affects": [
+       "Belloumi shots o1.5"
+      ],
+      "video": "",
+      "graphic": {
+       "team": "home",
+       "formation": "5-4-1"
+      }
+     },
+     {
+      "headline": "Jakirovic expects a demanding night",
+      "summary": "Hull's head coach praised De Zerbi's style of play. Gelhardt is back in contention after a thigh problem.",
+      "source": "To The Lane And Back",
+      "url": "https://tothelaneandback.com/2026/12/12/hull-city-sergej-jakirovic-roberto-de-zerbi-great-brand-football-ahead-tottenham-clash/",
+      "publishedAt": "12 Dec 17:28",
+      "type": "press",
+      "affects": [],
+      "video": "",
+      "graphic": {
+       "quote": "Spurs play a great brand of football; this will be a very demanding game for us."
+      }
+     },
+     {
+      "headline": "De Zerbi: no big problems for Van de Ven",
+      "summary": "Van de Ven and Luca missed Thursday training but are expected to be fine, while Tel is available. Odobert is out until around the end of January.",
+      "source": "Tottenham Hotspur",
+      "url": "https://www.tottenhamhotspur.com/news/1270829/hull-vs-spurs-every-word-of-roberto-de-zerbis-pre-match-press-conference",
+      "publishedAt": "10 Dec",
+      "type": "press",
+      "affects": [],
+      "video": "",
+      "graphic": {
+       "quote": "Hull deserve their league position, and we must play well even when the conditions are very different."
       }
      }
     ]
@@ -2063,21 +1421,40 @@
     "kickoff": "2026-12-14 20:00",
     "home": {
      "name": "Espanyol",
-     "color": "#007fc8",
+     "color": "#0072ce",
      "color2": "#ffffff"
     },
     "away": {
      "name": "Celta Vigo",
      "color": "#8ac3ee",
-     "color2": "#ffffff"
+     "color2": "#d81e3c"
     },
     "stories": [
      {
-      "headline": "Celta's injuries pile up as Cáceres joins Aspas on the sidelines",
-      "summary": "Cáceres tore a hamstring in the warm-up at Marseille and could be out for around four weeks, and Celta have confirmed Aspas has a low-grade tear with a similar timeline. On the plus side, Starfelt is back in the squad and Borja Iglesias is getting minutes again.",
-      "source": "Comuniate",
-      "url": "https://www.comuniate.com/noticias/39680/el-celta-no-levanta-cabeza-con-las-lesiones-caceres-podria-despedirse-de-2026",
-      "publishedAt": "11 Dec 18:41",
+      "headline": "Little to separate the sides in the betting",
+      "summary": "Average UK prices imply about 37% for Espanyol, 30% for the draw and 33% for Celta.",
+      "source": "StatsHub (odds)",
+      "url": "https://www.statshub.com/fixture/espanyol-vs-celta-vigo-mvxqsi/582697",
+      "publishedAt": "14 Dec 07:49",
+      "type": "preview",
+      "affects": [
+       "Celta u1.5 goals"
+      ],
+      "video": "",
+      "graphic": {
+       "probs": [
+        37,
+        30,
+        33
+       ]
+      }
+     },
+     {
+      "headline": "Celta still chasing first away win",
+      "summary": "Celta are six games without a win and have not won away this season. Aspas, Núñez and Cáceres are out until January; Hugo González and Starfelt are close to returning.",
+      "source": "Atlántico",
+      "url": "https://www.atlantico.net/celtismo/celta-visita-hoy-espanyol_1_20261214-4530230.html",
+      "publishedAt": "14 Dec 07:35",
       "type": "injury",
       "affects": [
        "Celta u1.5 goals"
@@ -2090,12 +1467,26 @@
       }
      },
      {
-      "headline": "Espanyol stick with a 3-5-2; Celta's attack seen as blunt",
-      "summary": "Comuniate's preview expects Espanyol to keep their 3-5-2, with El Hilali suspended. It describes Celta's attack as ineffective all season, with Borja Iglesias likely up front and the second forward not yet clear.",
-      "source": "Comuniate",
-      "url": "https://www.comuniate.com/noticias/39639/espanyol-celta-previa-alineaciones-probables-y-consejos-fantasy-jornada-16-de-laliga",
-      "publishedAt": "10 Dec 19:45",
-      "type": "preview",
+      "headline": "Soto Grado gets the whistle",
+      "summary": "César Soto Grado referees at the RCDE Stadium. StatsHub has him at 5.23 cards per game over his recorded matches.",
+      "source": "El 1900",
+      "url": "https://el1900.com/rcd-espanol-celta-vigo-rcde-stadium-previa",
+      "publishedAt": "14 Dec 00:07",
+      "type": "referee",
+      "affects": [],
+      "video": "",
+      "graphic": {
+       "referee": "César Soto Grado",
+       "refCardsPerGame": 5.23
+      }
+     },
+     {
+      "headline": "Sports Mole backs a narrow Espanyol win",
+      "summary": "The preview expects Espanyol in a 3-5-2 and Celta in a 3-4-3, and predicts a 1-0 home win. El Hilali is suspended for Espanyol.",
+      "source": "Sports Mole",
+      "url": "https://www.sportsmole.co.uk/football/espanyol/preview/espanyol-vs-celta-vigo-prediction-team-news-lineups_611082.html",
+      "publishedAt": "13 Dec 20:42",
+      "type": "lineup",
       "affects": [
        "Celta u1.5 goals"
       ],
@@ -2106,20 +1497,18 @@
       }
      },
      {
-      "headline": "Aspas hamstring scare, and Álvaro Núñez has appendix surgery",
-      "summary": "Celta feared a tear in Aspas's right hamstring after a training session, which would likely rule him out against Marseille and Espanyol. Álvaro Núñez has had appendicitis surgery.",
-      "source": "Flashscore",
-      "url": "https://www.flashscore.es/noticias/futbol-laliga-temor-iago-aspas-alvaro-nunez-operado-hugo-alvarez-vuelve/nP6D3HX0/",
-      "publishedAt": "",
-      "type": "injury",
+      "headline": "Giráldez: Borja Iglesias won't last 90 minutes",
+      "summary": "Celta's coach said Iglesias's minutes stay limited until the break and admitted the team's scoring numbers are not good enough.",
+      "source": "La Grada",
+      "url": "https://lagrada.org/claudio-giraldez-rueda-prensa-previa-espanyol-celta-eder-sarabia-borja-iglesias/",
+      "publishedAt": "13 Dec 12:56",
+      "type": "press",
       "affects": [
        "Celta u1.5 goals"
       ],
       "video": "",
       "graphic": {
-       "team": "away",
-       "position": "ST",
-       "status": "out"
+       "quote": "Borja's minutes are restricted until the break, and our goal numbers aren't where we want them."
       }
      }
     ]
