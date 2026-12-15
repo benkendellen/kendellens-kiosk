@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T11:44:15Z",
+ "updatedAt": "2026-12-15T08:30:43Z",
  "picks": [
   {
    "scout": "Matchday",
@@ -1113,387 +1113,495 @@
   }
  ],
  "news": {
-  "updatedAt": "2026-12-14T07:49:39Z",
+  "updatedAt": "2026-12-15T07:49:55Z",
   "fixtures": [
    {
-    "fixture": "Atalanta v Genoa",
-    "competition": "Serie A",
-    "kickoff": "2026-12-14 17:30",
+    "fixture": "Panathinaikos v Brighton & Hove Albion",
+    "competition": "UEFA Conference League",
+    "kickoff": "2026-12-17 20:00",
     "home": {
-     "name": "Atalanta",
-     "color": "#1e71b8",
-     "color2": "#000000"
+     "name": "Panathinaikos",
+     "color": "#00703C",
+     "color2": "#FFFFFF"
     },
     "away": {
-     "name": "Genoa",
-     "color": "#a6192e",
-     "color2": "#00205b"
+     "name": "Brighton & Hove Albion",
+     "color": "#0057B8",
+     "color2": "#FFFFFF"
     },
     "stories": [
      {
-      "headline": "Bookmakers make Atalanta clear favourites",
-      "summary": "Average UK prices imply roughly a 52% chance of a home win, with Genoa around 23%.",
-      "source": "StatsHub (odds)",
-      "url": "https://www.statshub.com/fixture/atalanta-vs-genoa-mvy21f/582826",
-      "publishedAt": "14 Dec 07:49",
-      "type": "preview",
-      "affects": [],
-      "video": "",
-      "graphic": {
-       "probs": [
-        52,
-        25,
-        23
-       ]
-      }
-     },
-     {
-      "headline": "Pairetto to referee in Bergamo",
-      "summary": "Luca Pairetto takes charge; Atalanta have won 9 of 14 games under him. His StatsHub record is 4.76 cards per game.",
-      "source": "Bergamonews",
-      "url": "https://www.bergamonews.it/2026/12/14/prepartita-probabili-formazioni-atalanta-genoa-giornata-15-serie-a-2026-27/944280",
-      "publishedAt": "14 Dec 05:04",
-      "type": "referee",
-      "affects": [
-       "Atalanta cards o1.5",
-       "Scalvini fouls o0.5",
-       "Osmajic fouls o0.5"
-      ],
-      "video": "",
-      "graphic": {
-       "referee": "Luca Pairetto",
-       "refCardsPerGame": 4.76
-      }
-     },
-     {
-      "headline": "Kessié back as Sarri sticks with 4-2-3-1",
-      "summary": "Atalanta are expected to line up 4-2-3-1 with Scalvini partnering Kristensen at centre-back. Carnesecchi, Hien and Raspadori are out; Kessié is over his back problem.",
-      "source": "Bergamonews",
-      "url": "https://www.bergamonews.it/2026/12/14/prepartita-probabili-formazioni-atalanta-genoa-giornata-15-serie-a-2026-27/944280",
-      "publishedAt": "14 Dec 05:04",
-      "type": "lineup",
-      "affects": [
-       "Scalvini fouls o0.5"
-      ],
-      "video": "",
-      "graphic": {
-       "team": "home",
-       "formation": "4-2-3-1"
-      }
-     },
-     {
-      "headline": "De Rossi: Atalanta have found their identity",
-      "summary": "Genoa's coach said he would rather have met Atalanta earlier in Sarri's reign, and named Zalewski as the player he'd most like to remove from their side.",
-      "source": "Bergamonews",
-      "url": "https://www.bergamonews.it/2026/12/14/prepartita-probabili-formazioni-atalanta-genoa-giornata-15-serie-a-2026-27/944280",
-      "publishedAt": "14 Dec 05:04",
-      "type": "press",
-      "affects": [],
-      "video": "",
-      "graphic": {
-       "quote": "Atalanta are now settled under Sarri; I'd have preferred to face them a couple of months ago."
-      }
-     },
-     {
-      "headline": "Osmajic to lead Genoa line, Vásquez in back three",
-      "summary": "Predicted XIs have Osmajic as Genoa's undisputed striker with Messias behind, and Vásquez starting at centre-back. Ostigard's return is not yet confirmed.",
-      "source": "Pazzi di Fanta",
-      "url": "https://www.pazzidifanta.com/news/atalanta-genoa-probabili-formazioni-15-giornata-seriea-2026-27-461368",
-      "publishedAt": "13 Dec 20:58",
-      "type": "lineup",
-      "affects": [
-       "Osmajic fouls o0.5",
-       "Vasquez shots o0.5"
-      ],
-      "video": "",
-      "graphic": {
-       "team": "away",
-       "formation": "3-5-1-1"
-      }
-     }
-    ]
-   },
-   {
-    "fixture": "Juventus v Monza",
-    "competition": "Serie A",
-    "kickoff": "2026-12-14 19:45",
-    "home": {
-     "name": "Juventus",
-     "color": "#000000",
-     "color2": "#ffffff"
-    },
-    "away": {
-     "name": "Monza",
-     "color": "#e30613",
-     "color2": "#ffffff"
-    },
-    "stories": [
-     {
-      "headline": "Juventus heavy favourites against Monza",
-      "summary": "Average UK prices imply about a 69% chance of a Juventus win and around 12% for Monza.",
-      "source": "StatsHub (odds)",
-      "url": "https://www.statshub.com/fixture/juventus-vs-monza-mvy21h/582827",
-      "publishedAt": "14 Dec 07:49",
-      "type": "preview",
-      "affects": [
-       "Monza SoT o2.5"
-      ],
-      "video": "",
-      "graphic": {
-       "probs": [
-        69,
-        19,
-        12
-       ]
-      }
-     },
-     {
-      "headline": "Marchetti appointed for Juve-Monza",
-      "summary": "Matteo Marchetti referees; StatsHub has him at 4.3 cards per game across his recorded matches.",
+      "headline": "Brighton still without Dunk, Mitoma and Yalcouyé",
+      "summary": "StatsHub's records list four Brighton absentees: captain Lewis Dunk (knock), Kaoru Mitoma (hamstring), Malick Yalcouyé (appendicitis) and Stefanos Tzimas (knee). Dunk's absence leaves Brighton without their first-choice centre-back.",
       "source": "StatsHub",
-      "url": "https://www.statshub.com/fixture/juventus-vs-monza-mvy21h/582827",
-      "publishedAt": "14 Dec 07:49",
-      "type": "referee",
-      "affects": [],
-      "video": "",
-      "graphic": {
-       "referee": "Matteo Marchetti",
-       "refCardsPerGame": 4.3
-      }
-     },
-     {
-      "headline": "Cutrone tipped to start as Varela remains a doubt",
-      "summary": "Sky's predicted XIs have Monza in a 3-4-2-1 with Cutrone up front, Mota and Robinson behind; Yvan Maye is not in the predicted XI. Juventus go 3-4-3 with Woltemade central.",
-      "source": "Sky Sport",
-      "url": "https://sport.sky.it/calcio/serie-a/2026/12/13/juventus-monza-probabili-formazioni-15-giornata",
-      "publishedAt": "13 Dec 18:24",
-      "type": "lineup",
+      "url": "https://www.statshub.com/fixture/panathinaikos-vs-brighton-and-hove-albion-mvzz63/587288",
+      "publishedAt": "15 Dec 05:15",
+      "type": "team-news",
       "affects": [
-       "Monza SoT o2.5",
-       "Yvan Maye fouls won o0.5"
+       "Panathinaikos o0.5 goals"
       ],
       "video": "",
       "graphic": {
        "team": "away",
-       "formation": "3-4-2-1"
-      }
-     },
-     {
-      "headline": "Spalletti skips press conference, plans turnover",
-      "summary": "Juventus cancelled the pre-match media session because of the fixture load. Kalulu and Vicario are expected back; Kolo Muani serves the second game of his ban.",
-      "source": "Tuttosport",
-      "url": "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/12-153243490/spalletti_niente_conferenza_stampa_per_juve-monza_perch_non_parla_e_le_novit_dall_allenamento",
-      "publishedAt": "12 Dec 16:13",
-      "type": "team-news",
-      "affects": [],
-      "video": "",
-      "graphic": {
-       "team": "home",
-       "position": "ST",
+       "position": "CB",
        "status": "out"
       }
      },
      {
-      "headline": "Juric: perfect defensive game needed",
-      "summary": "Monza's coach called Juventus very strong and said Varela would be assessed in training, with Cutrone the alternative. Birindelli is out long-term with a fracture and Lucchesi is unlikely to play.",
-      "source": "Calcio News 24",
-      "url": "https://www.calcionews24.com/juric-conferenza-stampa-juve-monza-parole-vigilia-serie-a-2026-27/",
-      "publishedAt": "11 Dec 14:25",
-      "type": "press",
-      "affects": [
-       "Monza SoT o2.5"
-      ],
+      "headline": "Panathinaikos lose Van Drongelen to muscle injury",
+      "summary": "Centre-back Rick van Drongelen is out with a pulled muscle, with no return date, joining long-term absentees Azzedine Ounahi and Stavros Ioannou on StatsHub's injury list.",
+      "source": "StatsHub",
+      "url": "https://www.statshub.com/fixture/panathinaikos-vs-brighton-and-hove-albion-mvzz63/587288",
+      "publishedAt": "15 Dec 05:11",
+      "type": "injury",
+      "affects": [],
       "video": "",
       "graphic": {
-       "quote": "Juventus are very strong; we'll check Varela in training, and Cutrone is ready if needed."
+       "team": "home",
+       "position": "CB",
+       "status": "out"
       }
-     }
-    ]
-   },
-   {
-    "fixture": "Hull City v Tottenham Hotspur",
-    "competition": "Premier League",
-    "kickoff": "2026-12-14 20:00",
-    "home": {
-     "name": "Hull City",
-     "color": "#f5a12d",
-     "color2": "#000000"
-    },
-    "away": {
-     "name": "Tottenham Hotspur",
-     "color": "#ffffff",
-     "color2": "#132257"
-    },
-    "stories": [
+     },
      {
-      "headline": "Spurs priced as favourites at the MKM",
-      "summary": "Average UK prices imply about a 50% chance of a Tottenham win, with Hull around 23%.",
-      "source": "StatsHub (odds)",
-      "url": "https://www.statshub.com/fixture/hull-city-vs-tottenham-hotspur-mvxrrf/582744",
-      "publishedAt": "14 Dec 07:49",
+      "headline": "Panathinaikos chase record crowd for Brighton",
+      "summary": "Around 32,000 tickets had gone by Monday for the decisive final league-phase game at OAKA. Coach Jacob Neestrup released a video urging fans to fill the stadium, with a 50,000 target.",
+      "source": "Gazzetta.gr",
+      "url": "https://www.gazzetta.gr/football/europa-conference-league/2595108/panathinaikos-paei-gia-proseleysi-rekor-kontra-sti",
+      "publishedAt": "14 Dec 15:09",
+      "type": "press",
+      "affects": [],
+      "video": "",
+      "graphic": {
+       "quote": "Neestrup calls on supporters to pack OAKA, aiming for a 50,000 crowd against Brighton"
+      }
+     },
+     {
+      "headline": "Press conferences set for Wednesday in Athens",
+      "summary": "Panathinaikos coach Neestrup and a player speak at 14:45 Greek time on Wednesday at the Olympic Stadium; Fabian Hürzeler and a Brighton player follow at 21:30.",
+      "source": "Panathinaikos FC",
+      "url": "https://www.pao.gr/fc/to-programma-tis-paramonis-tou-agona-panathinaikos-mpraiton/",
+      "publishedAt": "14 Dec 14:47",
+      "type": "preview",
+      "affects": [],
+      "video": "",
+      "graphic": {}
+     },
+     {
+      "headline": "Odds make Brighton favourites",
+      "summary": "Best UK prices collected by StatsHub imply roughly 23% Panathinaikos, 25% draw and 52% Brighton (bookmaker margin removed). Kick-off 20:00 UK on Thursday.",
+      "source": "StatsHub",
+      "url": "https://www.statshub.com/fixture/panathinaikos-vs-brighton-and-hove-albion-mvzz63/587288",
+      "publishedAt": "15 Dec 07:50",
       "type": "preview",
       "affects": [],
       "video": "",
       "graphic": {
        "probs": [
         23,
-        27,
-        50
+        25,
+        52
        ]
-      }
-     },
-     {
-      "headline": "Tony Harrington takes charge",
-      "summary": "Harrington referees Monday's game; StatsHub has him at 3.48 cards per game over his recorded matches.",
-      "source": "StatsHub",
-      "url": "https://www.statshub.com/fixture/hull-city-vs-tottenham-hotspur-mvxrrf/582744",
-      "publishedAt": "14 Dec 07:49",
-      "type": "referee",
-      "affects": [],
-      "video": "",
-      "graphic": {
-       "referee": "Tony Harrington",
-       "refCardsPerGame": 3.48
-      }
-     },
-     {
-      "headline": "Belloumi on the right in Hull's predicted 5-4-1",
-      "summary": "Hull are expected to set up 5-4-1 with Belloumi wide right and McBurnie back from suspension; Vaz misses out with a knock. Tel is a doubt for Spurs.",
-      "source": "The Hard Tackle",
-      "url": "https://thehardtackle.com/round-up/2026/12/13/hull-city-vs-tottenham-preview-prediction-probable-lineups-tactics-team-news-key-stats/",
-      "publishedAt": "13 Dec 12:12",
-      "type": "lineup",
-      "affects": [
-       "Belloumi shots o1.5"
-      ],
-      "video": "",
-      "graphic": {
-       "team": "home",
-       "formation": "5-4-1"
-      }
-     },
-     {
-      "headline": "Jakirovic expects a demanding night",
-      "summary": "Hull's head coach praised De Zerbi's style of play. Gelhardt is back in contention after a thigh problem.",
-      "source": "To The Lane And Back",
-      "url": "https://tothelaneandback.com/2026/12/12/hull-city-sergej-jakirovic-roberto-de-zerbi-great-brand-football-ahead-tottenham-clash/",
-      "publishedAt": "12 Dec 17:28",
-      "type": "press",
-      "affects": [],
-      "video": "",
-      "graphic": {
-       "quote": "Spurs play a great brand of football; this will be a very demanding game for us."
-      }
-     },
-     {
-      "headline": "De Zerbi: no big problems for Van de Ven",
-      "summary": "Van de Ven and Luca missed Thursday training but are expected to be fine, while Tel is available. Odobert is out until around the end of January.",
-      "source": "Tottenham Hotspur",
-      "url": "https://www.tottenhamhotspur.com/news/1270829/hull-vs-spurs-every-word-of-roberto-de-zerbis-pre-match-press-conference",
-      "publishedAt": "10 Dec",
-      "type": "press",
-      "affects": [],
-      "video": "",
-      "graphic": {
-       "quote": "Hull deserve their league position, and we must play well even when the conditions are very different."
       }
      }
     ]
    },
    {
-    "fixture": "Espanyol v Celta Vigo",
-    "competition": "LaLiga",
-    "kickoff": "2026-12-14 20:00",
+    "fixture": "Atalanta v Mjällby AIF",
+    "competition": "UEFA Conference League",
+    "kickoff": "2026-12-17 20:00",
     "home": {
-     "name": "Espanyol",
-     "color": "#0072ce",
-     "color2": "#ffffff"
+     "name": "Atalanta",
+     "color": "#1E71B8",
+     "color2": "#000000"
     },
     "away": {
-     "name": "Celta Vigo",
-     "color": "#8ac3ee",
-     "color2": "#d81e3c"
+     "name": "Mjällby AIF",
+     "color": "#FFE000",
+     "color2": "#000000"
     },
     "stories": [
      {
-      "headline": "Little to separate the sides in the betting",
-      "summary": "Average UK prices imply about 37% for Espanyol, 30% for the draw and 33% for Celta.",
-      "source": "StatsHub (odds)",
-      "url": "https://www.statshub.com/fixture/espanyol-vs-celta-vigo-mvxqsi/582697",
-      "publishedAt": "14 Dec 07:49",
-      "type": "preview",
-      "affects": [
-       "Celta u1.5 goals"
-      ],
+      "headline": "Raspadori and Carnesecchi ruled out",
+      "summary": "StatsHub lists forward Giacomo Raspadori (thigh, back late December) and goalkeeper Marco Carnesecchi (meniscus, late January) as out for Atalanta. Mjällby are without midfielders Timo Stavitski and Villum Dalsgaard.",
+      "source": "StatsHub",
+      "url": "https://www.statshub.com/fixture/atalanta-vs-mjallby-aif-mvzz63/587287",
+      "publishedAt": "15 Dec 05:03",
+      "type": "injury",
+      "affects": [],
       "video": "",
       "graphic": {
-       "probs": [
-        37,
-        30,
-        33
-       ]
+       "team": "home",
+       "position": "GK",
+       "status": "out"
       }
      },
      {
-      "headline": "Celta still chasing first away win",
-      "summary": "Celta are six games without a win and have not won away this season. Aspas, Núñez and Cáceres are out until January; Hugo González and Starfelt are close to returning.",
-      "source": "Atlántico",
-      "url": "https://www.atlantico.net/celtismo/celta-visita-hoy-espanyol_1_20261214-4530230.html",
-      "publishedAt": "14 Dec 07:35",
+      "headline": "Kessie off with hamstring worry in Genoa win",
+      "summary": "Franck Kessie came off after 74 minutes of the 3-0 win over Genoa with a hamstring problem; Sarri hoped it was only a passing tightness. Gaetano is also sidelined with flu symptoms.",
+      "source": "TuttoAtalanta",
+      "url": "https://www.tuttoatalanta.com/conference-league/atalanta-europa-vicina-mjallby-vittoria-143651",
+      "publishedAt": "12 Dec 09:30",
+      "type": "team-news",
+      "affects": [],
+      "video": "",
+      "graphic": {
+       "team": "home",
+       "position": "CM",
+       "status": "doubtful"
+      }
+     },
+     {
+      "headline": "Mjällby arrive with a lame-duck coach",
+      "summary": "Andreas Brännström, appointed in September, will not be kept on and takes charge of his last European game in Bergamo. Mjällby are 20th in the league phase with 7 points after a 1-0 home loss to Pafos.",
+      "source": "TuttoAtalanta",
+      "url": "https://www.tuttoatalanta.com/conference-league/mjallby-avversaria-giovedi-tecnico-passo-addio-143676",
+      "publishedAt": "12 Dec 20:00",
+      "type": "preview",
+      "affects": [],
+      "video": "",
+      "graphic": {}
+     },
+     {
+      "headline": "A win sends Atalanta straight to the last 16",
+      "summary": "Sixth on 10 points after a 6-1 win in Riga, Atalanta reach Sarri's 13-point target and a top-eight place by beating Mjällby.",
+      "source": "TuttoAtalanta",
+      "url": "https://www.tuttoatalanta.com/conference-league/conference-atalanta-sesta-mjallby-inciampa-bergamo-ottavi-143604",
+      "publishedAt": "11 Dec 15:00",
+      "type": "preview",
+      "affects": [],
+      "video": "",
+      "graphic": {}
+     },
+     {
+      "headline": "Odds make Atalanta favourites",
+      "summary": "Best UK prices collected by StatsHub imply roughly 81% Atalanta, 13% draw and 7% Mjällby (bookmaker margin removed). Kick-off 20:00 UK on Thursday.",
+      "source": "StatsHub",
+      "url": "https://www.statshub.com/fixture/atalanta-vs-mjallby-aif-mvzz63/587287",
+      "publishedAt": "15 Dec 07:50",
+      "type": "preview",
+      "affects": [],
+      "video": "",
+      "graphic": {
+       "probs": [
+        81,
+        13,
+        7
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "fixture": "AS Monaco v Lincoln Red Imps",
+    "competition": "UEFA Conference League",
+    "kickoff": "2026-12-17 20:00",
+    "home": {
+     "name": "AS Monaco",
+     "color": "#E2001A",
+     "color2": "#FFFFFF"
+    },
+    "away": {
+     "name": "Lincoln Red Imps",
+     "color": "#960103",
+     "color2": "#222226"
+    },
+    "stories": [
+     {
+      "headline": "Vanderson listed out with calf injury",
+      "summary": "StatsHub's records, updated today, have Monaco right-back Vanderson out with a calf problem picked up on 10 December, return date unknown. Paris Brunner (hamstring) is out until late February.",
+      "source": "StatsHub",
+      "url": "https://www.statshub.com/fixture/as-monaco-vs-lincoln-red-imps-mvzz66/587291",
+      "publishedAt": "15 Dec 05:09",
       "type": "injury",
+      "affects": [],
+      "video": "",
+      "graphic": {
+       "team": "home",
+       "position": "RB",
+       "status": "out"
+      }
+     },
+     {
+      "headline": "Eersteling tipped to start in Lincoln back line",
+      "summary": "Sports Mole's predicted XI has Eersteling at right-back for Lincoln, with Ethan Jolley a fitness call and Golovin doubtful for Monaco. It predicts a 4-0 Monaco win.",
+      "source": "Sports Mole",
+      "url": "https://www.sportsmole.co.uk/football/as-monaco/europa-conference-league/preview/monaco-vs-lincoln-prediction-team-news-lineups_611213.html",
+      "publishedAt": "14 Dec 23:35",
+      "type": "team-news",
       "affects": [
-       "Celta u1.5 goals"
+       "Julliani Eersteling fouls won o1.5"
       ],
       "video": "",
       "graphic": {
        "team": "away",
+       "position": "RB",
+       "status": "fit"
+      }
+     },
+     {
+      "headline": "Odds make Monaco favourites",
+      "summary": "Best UK prices collected by StatsHub imply roughly 92% Monaco, 5% draw and 2% Lincoln Red Imps (bookmaker margin removed). Kick-off 20:00 UK on Thursday.",
+      "source": "StatsHub",
+      "url": "https://www.statshub.com/fixture/as-monaco-vs-lincoln-red-imps-mvzz66/587291",
+      "publishedAt": "15 Dec 07:50",
+      "type": "preview",
+      "affects": [],
+      "video": "",
+      "graphic": {
+       "probs": [
+        92,
+        5,
+        2
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "fixture": "FC Twente v Kairat Almaty",
+    "competition": "UEFA Conference League",
+    "kickoff": "2026-12-17 20:00",
+    "home": {
+     "name": "FC Twente",
+     "color": "#E30613",
+     "color2": "#FFFFFF"
+    },
+    "away": {
+     "name": "Kairat Almaty",
+     "color": "#FFD200",
+     "color2": "#000000"
+    },
+    "stories": [
+     {
+      "headline": "Van den Belt still missing for Twente",
+      "summary": "StatsHub lists midfielder Thomas van den Belt (undisclosed) as Twente's only absentee; Kairat are without long-term casualty Jorginho (knee).",
+      "source": "StatsHub",
+      "url": "https://www.statshub.com/fixture/fc-twente-vs-kairat-almaty-mvzz68/587292",
+      "publishedAt": "15 Dec 05:20",
+      "type": "injury",
+      "affects": [],
+      "video": "",
+      "graphic": {
+       "team": "home",
+       "position": "CM",
+       "status": "out"
+      }
+     },
+     {
+      "headline": "Kairat travel by scheduled flight via Istanbul",
+      "summary": "Kairat, 24th on 5 points and clinging to the last play-off place, fly Almaty–Istanbul–Düsseldorf and bus to Enschede rather than charter, according to a local insider.",
+      "source": "Sports.kz",
+      "url": "https://www.sports.kz/news/kayrat-prinyal-reshenie-po-zaklyuchitelnomu-matchu-ligi-konferentsii",
+      "publishedAt": "14 Dec 19:02",
+      "type": "team-news",
+      "affects": [],
+      "video": "",
+      "graphic": {}
+     },
+     {
+      "headline": "Twente must win to keep top-eight hopes alive",
+      "summary": "After defeats at Randers and AGF, 12th-placed Twente need a win over Kairat, and help elsewhere, to avoid the February play-offs.",
+      "source": "Twenteinsite",
+      "url": "https://www.twenteinsite.nl/fc-twente-nieuws/zo-maakt-fc-twente-alsnog-kans-op-de-top-acht-in-europa-deze-wedstrijden-zijn-cruciaal",
+      "publishedAt": "11 Dec 17:55",
+      "type": "preview",
+      "affects": [],
+      "video": "",
+      "graphic": {}
+     },
+     {
+      "headline": "Odds make Twente favourites",
+      "summary": "Best UK prices collected by StatsHub imply roughly 80% Twente, 13% draw and 7% Kairat (bookmaker margin removed). Kick-off 20:00 UK on Thursday.",
+      "source": "StatsHub",
+      "url": "https://www.statshub.com/fixture/fc-twente-vs-kairat-almaty-mvzz68/587292",
+      "publishedAt": "15 Dec 07:50",
+      "type": "preview",
+      "affects": [],
+      "video": "",
+      "graphic": {
+       "probs": [
+        80,
+        13,
+        7
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "fixture": "FK Jablonec v FC Iberia 1999",
+    "competition": "UEFA Conference League",
+    "kickoff": "2026-12-17 20:00",
+    "home": {
+     "name": "FK Jablonec",
+     "color": "#00A651",
+     "color2": "#000000"
+    },
+    "away": {
+     "name": "FC Iberia 1999",
+     "color": "#EE1717",
+     "color2": "#222226"
+    },
+    "stories": [
+     {
+      "headline": "Snow forced Jablonec's last league game off",
+      "summary": "Sunday's home game with Bohemians was postponed because snow and frost left the Střelnice pitch unplayable despite undersoil heating — the same ground hosts Iberia on Thursday.",
+      "source": "Deník",
+      "url": "https://jablonecky.denik.cz/fotbal-prvni-liga/jablonec-bohemians-odlozeno-snih-strelnice-chance-liga",
+      "publishedAt": "13 Dec 09:47",
+      "type": "preview",
+      "affects": [
+       "Jablonec u2.5 goals",
+       "Jablonec u6.5 corners"
+      ],
+      "video": "",
+      "graphic": {}
+     },
+     {
+      "headline": "Milla still out for Jablonec",
+      "summary": "StatsHub lists forward Kevin-Prince Milla (undisclosed) as out. It has no absence records for Iberia, which may mean they are not tracked.",
+      "source": "StatsHub",
+      "url": "https://www.statshub.com/fixture/fk-jablonec-vs-fc-iberia-1999-mvzz6f/587303",
+      "publishedAt": "15 Dec 05:40",
+      "type": "injury",
+      "affects": [],
+      "video": "",
+      "graphic": {
+       "team": "home",
        "position": "ST",
        "status": "out"
       }
      },
      {
-      "headline": "Soto Grado gets the whistle",
-      "summary": "César Soto Grado referees at the RCDE Stadium. StatsHub has him at 5.23 cards per game over his recorded matches.",
-      "source": "El 1900",
-      "url": "https://el1900.com/rcd-espanol-celta-vigo-rcde-stadium-previa",
-      "publishedAt": "14 Dec 00:07",
-      "type": "referee",
+      "headline": "Odds make Jablonec favourites",
+      "summary": "Best UK prices collected by StatsHub imply roughly 67% Jablonec, 19% draw and 14% Iberia (bookmaker margin removed). Kick-off 20:00 UK on Thursday.",
+      "source": "StatsHub",
+      "url": "https://www.statshub.com/fixture/fk-jablonec-vs-fc-iberia-1999-mvzz6f/587303",
+      "publishedAt": "15 Dec 07:50",
+      "type": "preview",
       "affects": [],
       "video": "",
       "graphic": {
-       "referee": "César Soto Grado",
-       "refCardsPerGame": 5.23
+       "probs": [
+        67,
+        19,
+        14
+       ]
       }
+     }
+    ]
+   },
+   {
+    "fixture": "FC Lugano v Sint-Truidense VV",
+    "competition": "UEFA Conference League",
+    "kickoff": "2026-12-17 20:00",
+    "home": {
+     "name": "FC Lugano",
+     "color": "#000000",
+     "color2": "#FFFFFF"
+    },
+    "away": {
+     "name": "Sint-Truidense VV",
+     "color": "#FFD700",
+     "color2": "#00338D"
+    },
+    "stories": [
+     {
+      "headline": "No absentees on record for either side",
+      "summary": "StatsHub lists nobody expected to miss the game for Lugano or STVV; that is not a guarantee both squads are fully fit.",
+      "source": "StatsHub",
+      "url": "https://www.statshub.com/fixture/fc-lugano-vs-sint-truidense-vv-mvzz6f/587302",
+      "publishedAt": "15 Dec 05:37",
+      "type": "team-news",
+      "affects": [],
+      "video": "",
+      "graphic": {}
      },
      {
-      "headline": "Sports Mole backs a narrow Espanyol win",
-      "summary": "The preview expects Espanyol in a 3-5-2 and Celta in a 3-4-3, and predicts a 1-0 home win. El Hilali is suspended for Espanyol.",
-      "source": "Sports Mole",
-      "url": "https://www.sportsmole.co.uk/football/espanyol/preview/espanyol-vs-celta-vigo-prediction-team-news-lineups_611082.html",
-      "publishedAt": "13 Dec 20:42",
-      "type": "lineup",
-      "affects": [
-       "Celta u1.5 goals"
-      ],
+      "headline": "STVV's tough finish ends in Lugano",
+      "summary": "Unbeaten STVV were third after four games; their run-in was Ajax at home and this trip to Lugano, both top-eight sides at the time.",
+      "source": "Voetbalprimeur.be",
+      "url": "https://www.voetbalprimeur.be/nieuws/2163502/het-resterende-programma-voor-sint-truiden-in-de-conference-league.html",
+      "publishedAt": "27 Nov 00:00",
+      "type": "preview",
+      "affects": [],
+      "video": "",
+      "graphic": {}
+     },
+     {
+      "headline": "Odds make Lugano favourites",
+      "summary": "Best UK prices collected by StatsHub imply roughly 44% Lugano, 25% draw and 30% STVV (bookmaker margin removed). Kick-off 20:00 UK on Thursday.",
+      "source": "StatsHub",
+      "url": "https://www.statshub.com/fixture/fc-lugano-vs-sint-truidense-vv-mvzz6f/587302",
+      "publishedAt": "15 Dec 07:50",
+      "type": "preview",
+      "affects": [],
+      "video": "",
+      "graphic": {
+       "probs": [
+        44,
+        25,
+        30
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "fixture": "FK Borac Banja Luka v Riga FC",
+    "competition": "UEFA Conference League",
+    "kickoff": "2026-12-17 20:00",
+    "home": {
+     "name": "FK Borac Banja Luka",
+     "color": "#FF0033",
+     "color2": "#0000CC"
+    },
+    "away": {
+     "name": "Riga FC",
+     "color": "#002B5B",
+     "color2": "#FFFFFF"
+    },
+    "stories": [
+     {
+      "headline": "Borac give Riga gate receipts to Barič families",
+      "summary": "Borac, on 3 points with slim hopes of progressing, will donate all ticket revenue from the Riga game to residents who lost their homes in the Barič tragedy.",
+      "source": "TV Arena Sport",
+      "url": "https://www.tvarenasport.com/fudbal/uefa-liga-konferencije/84666/borac-donira-sav-prihod-od-ulaznica-za-pomoc-stanovnicima-barica/news",
+      "publishedAt": "14 Dec 14:07",
+      "type": "preview",
+      "affects": [],
+      "video": "",
+      "graphic": {}
+     },
+     {
+      "headline": "Herrera suspended for Borac",
+      "summary": "Defender Sebastian Herrera serves a one-match Conference League ban for a red card, per StatsHub (whose Borac record may be out of date). Riga's Renārs Varslavāns is out with a knee injury.",
+      "source": "StatsHub",
+      "url": "https://www.statshub.com/fixture/fk-borac-banja-luka-vs-riga-fc-mvzz6d/587298",
+      "publishedAt": "15 Dec 05:04",
+      "type": "team-news",
+      "affects": [],
       "video": "",
       "graphic": {
        "team": "home",
-       "formation": "3-5-2"
+       "status": "out"
       }
      },
      {
-      "headline": "Giráldez: Borja Iglesias won't last 90 minutes",
-      "summary": "Celta's coach said Iglesias's minutes stay limited until the break and admitted the team's scoring numbers are not good enough.",
-      "source": "La Grada",
-      "url": "https://lagrada.org/claudio-giraldez-rueda-prensa-previa-espanyol-celta-eder-sarabia-borja-iglesias/",
-      "publishedAt": "13 Dec 12:56",
-      "type": "press",
-      "affects": [
-       "Celta u1.5 goals"
-      ],
+      "headline": "Odds make Borac favourites",
+      "summary": "Best UK prices collected by StatsHub imply roughly 46% Borac, 26% draw and 28% Riga (bookmaker margin removed). Kick-off 20:00 UK on Thursday.",
+      "source": "StatsHub",
+      "url": "https://www.statshub.com/fixture/fk-borac-banja-luka-vs-riga-fc-mvzz6d/587298",
+      "publishedAt": "15 Dec 07:50",
+      "type": "preview",
+      "affects": [],
       "video": "",
       "graphic": {
-       "quote": "Borja's minutes are restricted until the break, and our goal numbers aren't where we want them."
+       "probs": [
+        46,
+        26,
+        28
+       ]
       }
      }
     ]
