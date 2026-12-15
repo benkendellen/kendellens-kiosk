@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T08:30:43Z",
+ "updatedAt": "2026-12-15T10:30:59Z",
  "picks": [
   {
    "scout": "Matchday",
@@ -77,21 +77,6 @@
    "pl": null
   },
   {
-   "scout": "Early Market",
-   "color": "#c084fc",
-   "fixture": "Juventus v Monza",
-   "kickoff": "2026-12-14 19:45",
-   "who": "Monza",
-   "market": "Team shots on target over",
-   "line": "2.5",
-   "price": 1.73,
-   "result": "",
-   "reason": "SEEN (1.73 WATCH 11 Dec, 1.73 KEEP 12 Dec - unchanged). Best: All British Casino 1.73 (B365 1.73; avg 1.68, 3 books). L10 10/10 and L15 100% all comps; Juve concede 3+ SoT in 50% of L10. Monza without Birindelli (broken foot), Lucchesi; Juve played Hapoel Beer Sheva Thu, Kolo Muani banned. Index: NEUTRAL (MON NEC 68 MID/Pace 83 HIGH; JUV Pace 5 LOW)",
-   "stake": "",
-   "book": "Bet365",
-   "pl": null
-  },
-  {
    "scout": "Cards & Fouls",
    "color": "#f5c84b",
    "fixture": "Espanyol v Celta Vigo (LaLiga)",
@@ -109,21 +94,6 @@
   {
    "scout": "Early Market",
    "color": "#c084fc",
-   "fixture": "Espanyol v Celta Vigo",
-   "kickoff": "2026-12-14 20:00",
-   "who": "Celta Vigo",
-   "market": "Team goals under",
-   "line": "1.5",
-   "price": 1.46,
-   "result": "",
-   "reason": "SEEN (1.46 BetMGM UK on 12 Dec; -1.4%). Best: BetMGM UK 1.44 (B365 1.40). 6/6 in LaLiga (avg 0.5), L10 9/10 all comps; Espanyol keep opponents under 2 in 60% of L10. Celta without Aspas, Nunez, Caceres; played Marseille Thu. Index: SUPPORTS (CEL NEC 2 LOW/Pace 2 LOW; ESP Pace 6 LOW)",
-   "stake": "",
-   "book": "Bet365",
-   "pl": null
-  },
-  {
-   "scout": "Early Market",
-   "color": "#c084fc",
    "fixture": "FK Jablonec v FC Iberia 1999",
    "kickoff": "2026-12-17 20:00",
    "who": "FK Jablonec",
@@ -131,7 +101,7 @@
    "line": "2.5",
    "price": 1.57,
    "result": "",
-   "reason": "NEW. Best: Bet365 1.57 (avg 1.53, 3 books). 11/11 in Conference League (avg 1.27), L10 10/10 all comps; Iberia allow under 2.5 in 90% of L10. Market has Jablonec O1.5 at 1.44. Milla out. Index: NEUTRAL (JAB NO INDEX; IBE NO INDEX)",
+   "reason": "SEEN (1.57 Bet365 on 14 Dec; now shorter -4.5%). Best: Bet365 1.50 (avg 1.47, 3 books). 11/11 in UECL, L10 10/10 all comps; Iberia keep opponents under 3 in 90% of L10. Milla out. Index: NEUTRAL (JAB NO INDEX; IBE NO INDEX)",
    "stake": "",
    "book": "Bet365",
    "pl": null
@@ -176,7 +146,7 @@
    "line": "6.5",
    "price": 1.67,
    "result": "",
-   "reason": "NEW. Best: BetMGM UK 1.67 (only book quoting; B365 not quoting). 9/9 in Conference League (avg 3.44); Iberia allow under 7 in 60% of last 5 (no L10 on record). Same team as Jablonec goals under. Index: NEUTRAL (JAB NO INDEX; IBE NO INDEX)",
+   "reason": "SEEN (1.67 BetMGM UK on 14 Dec; now shorter -2.4%). Best: BetMGM UK 1.63 (only book; no B365). 9/9 in UECL (avg 3.44); Iberia allow under 7 in 60% of last 5. U5.5 also 9/9 at 2.05 (BetMGM UK). Index: NEUTRAL (JAB NO INDEX; IBE NO INDEX)",
    "stake": "",
    "book": "Bet365",
    "pl": null
@@ -191,7 +161,7 @@
    "line": "0.5",
    "price": 1.47,
    "result": "",
-   "reason": "NEW. Best: Winamax 1.47 (BetMGM UK 1.42; no B365). Kairat draw 11.5 fouls/g away v 12.77 avg (mild under, 2 games). No XI yet; started 5/5; L40 67.5% v 68% implied. Index: SUPPORTS (TWE PPDA 93.5 HIGH; KAI NO INDEX)",
+   "reason": "SEEN (1.47 Winamax on 14 Dec; +0.7%). Best: Winamax 1.48 (BetMGM UK 1.42, within 5%; no B365). L40 67.5% v 67.6% implied - thin edge. Kairat draw 11.5 fouls/g away v 12.77 (mild under, 2 games). Started 5/5; no XI yet. Index: SUPPORTS (TWE PPDA 93.5 HIGH; KAI NO INDEX)",
    "stake": "",
    "book": "Bet365",
    "pl": null
@@ -206,10 +176,70 @@
    "line": "Over 2.5",
    "price": 1.58,
    "result": "",
-   "reason": "Core 81.0 (UECL tie, whole-file: LUG Pace 69.2/NEC 98.2; STV Pace 80.6/NEC 76.1); both 7/10, L10 avg 3.0 / 3.6 match goals; Bet365 1.53, Paddy Power 1.50 (not stale); no Euro/cup tie within 3 days (both play league Sun 20 Dec); risk: no XIs yet, Lugano rotate, UECL MD6 stakes unknown",
+   "reason": "Core 81.0 (UECL, whole-file: LUG Pace 69.2/NEC 98.2; STV Pace 80.6/NEC 76.1); both 7/10, L10 avg 3.0 / 3.6 match goals; Bet365 1.53 within 5% (not stale); StatsHub lists no absences; risk: no XIs yet, MD6 stakes, repeat of 14 Dec KEEP",
    "stake": "",
    "book": "BetMGM UK",
    "pl": null
+  },
+  {
+   "scout": "Early Market",
+   "color": "#c084fc",
+   "fixture": "Frosinone v Lazio",
+   "kickoff": "2026-12-18 17:30",
+   "who": "Frosinone",
+   "market": "Team corners over",
+   "line": "4.5",
+   "price": 1.54,
+   "result": "",
+   "reason": "NEW. Best: BetMGM UK 1.54 (only book at 4.5; B365 O5.5 2.10). 9/9 in Serie A (avg 8.22), L10 9/10 all comps; Lazio allow 5+ in 40% of L10 (at the floor). Monterisi banned, Birligea out; Lazio without Sutalo. Index: SUPPORTS (FRO NEC 84 HIGH/Pace 100 HIGH; LAZ Pace 25 LOW)",
+   "stake": "",
+   "book": "Bet365",
+   "pl": null
+  },
+  {
+   "scout": "Early Market",
+   "color": "#c084fc",
+   "fixture": "FC Bayern München v SV Werder Bremen",
+   "kickoff": "2026-12-18 19:30",
+   "who": "Dayot Upamecano (Bayern München)",
+   "market": "Player fouls committed over",
+   "line": "0.5",
+   "price": 1.6,
+   "result": "",
+   "reason": "NEW. Best: Winamax 1.60 (BetMGM UK 1.52, within 5%; no B365). L40 75% v 62.5% implied. Werder draw 9.67 fouls/g away v 10.5 avg (mild under, not bottom quartile). Fit; started last game; no XI yet. Bremen 9 out. Index: SUPPORTS (FCB PPDA 83 HIGH; SVW TCIX 51 MID)",
+   "stake": "",
+   "book": "Bet365",
+   "pl": null
+  },
+  {
+   "scout": "Early Market",
+   "color": "#c084fc",
+   "fixture": "Espanyol v Celta Vigo",
+   "kickoff": "2026-12-14 20:00",
+   "who": "Celta Vigo",
+   "market": "Team goals under",
+   "line": "1.5",
+   "price": 1.46,
+   "result": "won",
+   "reason": "SEEN (1.46 BetMGM UK on 12 Dec; -1.4%). Best: BetMGM UK 1.44 (B365 1.40). 6/6 in LaLiga (avg 0.5), L10 9/10 all comps; Espanyol keep opponents under 2 in 60% of L10. Celta without Aspas, Nunez, Caceres; played Marseille Thu. Index: SUPPORTS (CEL NEC 2 LOW/Pace 2 LOW; ESP Pace 6 LOW) (P/L counted on first KEEP line)",
+   "stake": "",
+   "book": "Bet365",
+   "pl": 0.46
+  },
+  {
+   "scout": "Early Market",
+   "color": "#c084fc",
+   "fixture": "Juventus v Monza",
+   "kickoff": "2026-12-14 19:45",
+   "who": "Monza",
+   "market": "Team shots on target over",
+   "line": "2.5",
+   "price": 1.73,
+   "result": "lost",
+   "reason": "SEEN (1.73 WATCH 11 Dec, 1.73 KEEP 12 Dec - unchanged). Best: All British Casino 1.73 (B365 1.73; avg 1.68, 3 books). L10 10/10 and L15 100% all comps; Juve concede 3+ SoT in 50% of L10. Monza without Birindelli (broken foot), Lucchesi; Juve played Hapoel Beer Sheva Thu, Kolo Muani banned. Index: NEUTRAL (MON NEC 68 MID/Pace 83 HIGH; JUV Pace 5 LOW) (P/L counted on first KEEP line)",
+   "stake": "",
+   "book": "Bet365",
+   "pl": -1.0
   },
   {
    "scout": "Matchday",
@@ -1080,36 +1110,6 @@
    "stake": "",
    "book": "Bet365",
    "pl": 0.57
-  },
-  {
-   "scout": "Matchday",
-   "color": "#60a5fa",
-   "fixture": "Newcastle United v Sunderland",
-   "kickoff": "2026-12-06 14:00",
-   "who": "Sunderland",
-   "market": "Team corners under",
-   "line": "4.5",
-   "price": 1.53,
-   "result": "won",
-   "reason": "NEW. Best: Sky Bet 1.53 (a day old; BetMGM UK 1.48; PP 1.45; avg 1.49, 8 books). 7/7 in PL (avg 2.57); Newcastle allow under 5 in 80% of L5. Sunderland without Xhaka, Le Fee, Brobbey, Diarra, Mundle. Correlated with Newcastle corners under. Index: SUPPORTS (SUN NEC 4.9 LOW/Pace 32 LOW; NEW Pace 36 MID) Settled: 0 corners.",
-   "stake": "",
-   "book": "Bet365",
-   "pl": 0.53
-  },
-  {
-   "scout": "Matchday",
-   "color": "#60a5fa",
-   "fixture": "AS Monaco v Angers",
-   "kickoff": "2026-12-05 19:45",
-   "who": "AS Monaco",
-   "market": "Team shots on target under",
-   "line": "7.5",
-   "price": 1.53,
-   "result": "won",
-   "reason": "Best: Bet365 1.53 (BetMGM UK 1.50; avg 1.51, 3 books). Early 1.53 B365 unchanged. Angers allow 7 or fewer in 50% of L10. Monaco without Brunner, Fati, Golovin, Kohn. Risk: Angers concede 2.75/away game. Index: NEUTRAL (MON NEC 52 MID/Pace 16 LOW; ANG Pace 60 HIGH) Settled: 4 SoT. (settled at first-flagged price 1.53)",
-   "stake": "",
-   "book": "Bet365",
-   "pl": 0.53
   }
  ],
  "news": {
